@@ -1,0 +1,13 @@
+/* The buyer's Holiday Gift Shopper Kit page. Reuses the Prompt Library look. */
+.page-library {
+  .kit-section { padding: 0 24px 40px; }
+  .kit-section h2 { font-family: 'Outfit', sans-serif; font-size: clamp(1.6em, 4vw, 2.1em); font-weight: 900; letter-spacing: -0.02em; color: var(--navy); margin-bottom: 14px; }
+  .kit-section > .lib-inner > p { font-size: 16px; line-height: 1.6; color: var(--navy); margin-bottom: 12px; }
+  .kit-steps { margin: 0 0 16px 22px; padding: 0; display: grid; gap: 10px; font-size: 16px; line-height: 1.55; color: var(--navy); }
+  .kit-copy { display: grid; gap: 14px; justify-items: start; }
+  .kit-pre { width: 100%; max-height: 420px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; padding: 18px; background: #fff; border: 1px solid var(--gray-200); border-radius: 12px; font-family: 'Be Vietnam Pro', sans-serif; font-size: 13.5px; line-height: 1.55; color: var(--navy); }
+  .kit-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; color: var(--navy); }
+  .kit-table td { padding: 12px 10px; border-top: 1px solid var(--gray-200); vertical-align: top; }
+  .kit-table td:first-child { font-weight: 700; width: 46%; }
+  .kit-underline { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 0.18em; text-underline-offset: 0.08em; }
+}

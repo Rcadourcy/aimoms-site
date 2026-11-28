@@ -6,7 +6,7 @@ import { useState, type FormEvent } from 'react';
 const KIT_FORM = 10155811;
 
 /** Sends her the library link by email, so she still has it after this tab is gone. */
-export default function LibraryLinkForm() {
+export default function LibraryLinkForm({ formId = KIT_FORM, what = 'library' }: { formId?: number; what?: string } = {}) {
   const [email, setEmail] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'check' | 'failed'>('idle');
   const [checkUrl, setCheckUrl] = useState('');
@@ -16,7 +16,7 @@ export default function LibraryLinkForm() {
     setState('sending');
     try {
       // Straight from her browser: Kit quarantines repeat sign-ups coming from one server address.
-      const res = await fetch(`https://app.kit.com/forms/${KIT_FORM}/subscriptions`, {
+      const res = await fetch(`https://app.kit.com/forms/${formId}/subscriptions`, {
         method: 'POST',
         headers: { Accept: 'application/json' },
         body: new URLSearchParams({ email_address: email.trim() }),
@@ -34,7 +34,7 @@ export default function LibraryLinkForm() {
   }
 
   if (state === 'sent') {
-    return <p className="date-sub">Sent. Check your inbox for your library link, and your spam folder if it isn&apos;t there in a few minutes.</p>;
+    return <p className="date-sub">Sent. Check your inbox for your {what} link, and your spam folder if it isn&apos;t there in a few minutes.</p>;
   }
   if (state === 'check') {
     return <p className="date-sub">One quick step: <a href={checkUrl} target="_blank" rel="noopener noreferrer">tap here to confirm you&apos;re a person</a>, and your link will be on its way.</p>;

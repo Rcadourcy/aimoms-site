@@ -17,6 +17,7 @@ export const STRIPE_LINKS = {
   courseGift: 'https://buy.stripe.com/8x2fZj6U83c98QV20WdZ60a',
   bundle: 'https://buy.stripe.com/14A7sN92gfYVffj350dZ60b',
   promptLibrary: 'https://buy.stripe.com/00w6oJ4M0fYV2sxdJEdZ60s',
+  giftShopperKit: 'https://buy.stripe.com/3cIdRb6U85khaZ3axsdZ60t',
 } as const;
 
 /**
@@ -45,4 +46,5 @@ export const PRICES = {
   workshop: 68,
   bundle: 297,
   promptLibrary: 27,
+  giftShopperKit: 17,
 } as const;
