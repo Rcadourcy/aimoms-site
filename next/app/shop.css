@@ -20,6 +20,7 @@
   .offer-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
   .product-card { grid-column: span 2; border-radius: 12px; padding: 24px; background: #fff; display: flex; flex-direction: column; }
   .product-card.wide { grid-column: span 3; }
+  .product-card.full { grid-column: span 6; }
   .product-card h3 { font-family: 'Outfit', sans-serif; font-size: 21px; font-weight: 800; line-height: 1.2; color: var(--navy); margin: 10px 0 8px; }
   .product-desc { font-size: 14px; line-height: 1.6; color: var(--gray-600); margin-bottom: 18px; flex: 1; }
   .product-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -45,7 +46,7 @@
 
   @media (max-width: 800px) {
     .offer-grid { grid-template-columns: 1fr; }
-    .product-card, .product-card.wide { grid-column: auto; }
+    .product-card, .product-card.wide, .product-card.full { grid-column: auto; }
     .hat-inner { grid-template-columns: 1fr; gap: 28px; }
   }
 }
