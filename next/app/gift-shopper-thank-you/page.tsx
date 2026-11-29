@@ -9,8 +9,8 @@ import '../workshop-thank-you.css';
 const GIFT_KIT_FORM = 10253572;
 
 export const metadata: Metadata = {
-  title: "You're in — Holiday Gift Shopper Kit | ai.moms™",
-  description: 'Your ai.moms™ Holiday Gift Shopper Kit is ready.',
+  title: "You're in: Holiday Gift Kit | ai.moms™",
+  description: 'Your ai.moms™ Holiday Gift Kit is ready.',
   alternates: { canonical: '/gift-shopper-thank-you' },
   robots: { index: false, follow: false },
 };
@@ -41,19 +41,19 @@ export default async function GiftShopperThankYouPage({
 
   return (
     <div className="page-workshop-thank-you">
-      <PurchasePixel event="Purchase" contentName="Holiday Gift Shopper Kit" value={PRICES.giftShopperKit} />
+      <PurchasePixel event="Purchase" contentName="Holiday Gift Kit" value={PRICES.giftShopperKit} />
 
       <section className="confirm-section">
         <div className="confirm-inner">
           <div className="confirm-kicker">You&apos;re in</div>
-          <h1 className="confirm-title">Your Holiday Gift Shopper Kit is ready.</h1>
+          <h1 className="confirm-title">Your Holiday Gift Kit is ready.</h1>
           <p className="confirm-sub">
             Set it up once in Claude, in about 5 minutes, and it finds the gifts, keeps the list and tells you what to order by when.
           </p>
 
           <div className="next-block">
             <div className="next-label">Step 1</div>
-            <div className="next-headline"><Link href="/gift-kit/f3099e3ecfd7" style={{ color: 'var(--pink)' }}>Open My Gift Shopper Kit &rarr;</Link></div>
+            <div className="next-headline"><Link href="/gift-kit/f3099e3ecfd7" style={{ color: 'var(--pink)' }}>Open My Gift Kit &rarr;</Link></div>
           </div>
 
           <div className="next-block">
