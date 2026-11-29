@@ -44,7 +44,7 @@ export default function StarterForm() {
   }
   return (
     <form onSubmit={onSubmit} className="sub-form">
-      <input type="text" required value={name} onChange={(e) => setName(e.target.value)} placeholder="First Name" className="sub-input" aria-label="First name" style={{ marginBottom: 12 }} />
+      <input type="text" required value={name} onChange={(e) => setName(e.target.value)} placeholder="First Name" className="sub-input" aria-label="First name" style={{ marginBottom: 12, width: "100%" }} />
       <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Your email" className="sub-input email-input" aria-label="Your email" />
       <button type="submit" className="sub-submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending…' : 'Send Me the Starter Kit'}
