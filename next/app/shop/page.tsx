@@ -9,7 +9,7 @@ import '../shop.css';
 export const metadata: Metadata = {
   title: 'Shop — ai.moms™',
   description:
-    'The Holiday Gift Kit, the Foundations Course, Build Aime and the ai.moms™ Plugin, the Prompt Library, The Top 3 Session, in-person experiences and the ai.moms™ hat.',
+    'The Holiday Gift Planner, the Foundations Course, Build Aime and the ai.moms™ Plugin, the Prompt Library, The Top 3 Session, in-person experiences and the ai.moms™ hat.',
   alternates: { canonical: '/shop' },
   openGraph: {
     title: 'ai moms™ — Retire from Chief Everything Officer.™',
@@ -46,8 +46,8 @@ export default function ShopPage() {
           <div className="offer-grid">
             <div className="product-card full">
               <span className="cat">Holiday &middot; through Dec 24</span>
-              <h3>The ai.moms&#8482; Holiday Gift Kit</h3>
-              <p className="product-desc">Hand your whole gift list to Claude. It finds real gifts with the store and the last day to order, keeps it even between the kids, tracks what shipped and writes the thank-you notes after. Sets up in 5 minutes.</p>
+              <h3>The ai.moms&#8482; Holiday Gift Planner</h3>
+              <p className="product-desc">Claude asks who you&rsquo;re gifting, your budget and the kids&rsquo; wish lists, then builds your own gift dashboard for Christmas, Hanukkah or both. Every idea in one place, a check that it&rsquo;s fair between the kids, and ordered, arrived and wrapped at a glance. Sets up in 5 minutes.</p>
               <div className="product-foot">
                 <span className="product-price">${PRICES.giftShopperKit}</span>
                 {/* Stripe Payment Link — verbatim from commerce.ts (giftShopperKit). External hosted checkout. */}
@@ -57,7 +57,7 @@ export default function ShopPage() {
                   event="InitiateCheckout"
                   params={{ content_name: 'shop-gift-kit', value: PRICES.giftShopperKit, currency: 'USD' }}
                 >
-                  Get the Kit
+                  Get the Planner
                 </TrackedLink>
               </div>
             </div>

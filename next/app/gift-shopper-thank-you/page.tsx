@@ -9,8 +9,8 @@ import '../workshop-thank-you.css';
 const GIFT_KIT_FORM = 10253572;
 
 export const metadata: Metadata = {
-  title: "You're in: Holiday Gift Kit | ai.moms™",
-  description: 'Your ai.moms™ Holiday Gift Kit is ready.',
+  title: "You're in: Holiday Gift Planner | ai.moms™",
+  description: 'Your ai.moms™ Holiday Gift Planner is ready.',
   alternates: { canonical: '/gift-shopper-thank-you' },
   robots: { index: false, follow: false },
 };
@@ -28,7 +28,7 @@ export default async function GiftShopperThankYouPage({
       <div className="page-workshop-thank-you">
         <section className="confirm-section">
           <div className="confirm-inner">
-            <h1 className="confirm-title">Looking for your gift kit?</h1>
+            <h1 className="confirm-title">Looking for your Gift Planner?</h1>
             <p className="confirm-sub">
               Your link is in the email we sent you. Can&apos;t find it? Write to{' '}
               <a href="mailto:hello@aimoms.ai">hello@aimoms.ai</a> and we&apos;ll send it again.
@@ -41,26 +41,26 @@ export default async function GiftShopperThankYouPage({
 
   return (
     <div className="page-workshop-thank-you">
-      <PurchasePixel event="Purchase" contentName="Holiday Gift Kit" value={PRICES.giftShopperKit} />
+      <PurchasePixel event="Purchase" contentName="Holiday Gift Planner" value={PRICES.giftShopperKit} />
 
       <section className="confirm-section">
         <div className="confirm-inner">
           <div className="confirm-kicker">You&apos;re in</div>
-          <h1 className="confirm-title">Your Holiday Gift Kit is ready.</h1>
+          <h1 className="confirm-title">Your Holiday Gift Planner is ready.</h1>
           <p className="confirm-sub">
-            Set it up once in Claude, in about 5 minutes, and it finds the gifts, keeps the list and tells you what to order by when.
+            Set it up once in Claude, in about 5 minutes. It asks about your family, finds the gifts and builds your own gift dashboard for Christmas, Hanukkah or both.
           </p>
 
           <div className="next-block">
             <div className="next-label">Step 1</div>
-            <div className="next-headline"><Link href="/gift-kit/f3099e3ecfd7" style={{ color: 'var(--pink)' }}>Open My Gift Kit &rarr;</Link></div>
+            <div className="next-headline"><Link href="/gift-kit/f3099e3ecfd7" style={{ color: 'var(--pink)' }}>Open My Gift Planner &rarr;</Link></div>
           </div>
 
           <div className="next-block">
             <div className="next-label">Step 2</div>
             <div className="next-headline">Send the link to your inbox.</div>
-            <p className="date-sub">Use the email you want to keep it in. We&apos;ll send one button that opens your kit any time this season.</p>
-            <LibraryLinkForm formId={GIFT_KIT_FORM} what="gift kit" />
+            <p className="date-sub">Use the email you want to keep it in. We&apos;ll send one button that opens your Gift Planner any time this season.</p>
+            <LibraryLinkForm formId={GIFT_KIT_FORM} what="Gift Planner" />
           </div>
 
           <div className="next-block">
