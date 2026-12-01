@@ -4,7 +4,7 @@
   "pillar": "Seasonal",
   "cluster": "Holidays",
   "title": "How to Use AI for Teacher Gifts, Cards and More",
-  "cardTitle": "Teacher Gifts and Cards",
+  "cardTitle": "How to Use AI for Teacher Gifts, Cards and More",
   "dek": "Give the best gifts to the special team that helps make life a little easier with our ready-to-copy teacher gift AI prompt.",
   "byline": "The ai.moms™ team",
   "date": "2026-11-23",
@@ -122,7 +122,7 @@
     },
     {
       "type": "p",
-      "text": "The `/aimoms-celebration` skill in the ai.moms™ plugin plans birthdays and holidays from start to finish, and it keeps a year-round gift ledger so you never repeat a gift. Next December, Aime already knows who got what."
+      "text": "The `/aimoms-celebration` skill in the [ai.moms™ plugin](/skill-guide) plans birthdays and holidays from start to finish, and it keeps a year-round gift ledger so you never repeat a gift. Next December, Aime already knows who got what."
     },
     {
       "type": "p",
@@ -164,8 +164,8 @@
     "title": "Moms, Thank Everyone Without Carrying the List",
     "paragraphs": [
       "With our teacher gift prompt, you save time and take the mental load of gifts off your plate, so thanking your kids’ teachers, the dream team that makes every school day a little easier, feels good again.",
-      "When you want help with every gift, birthday and holiday all year, [Build Aime](/build-aime), your AI Chief Everything Officer™. Aime remembers who got what, so next December starts with the list already made.",
-      "At ai.moms™, we’re on a mission to help moms get their time back, with the tools, resources and community to make it happen."
+      "Aime, your AI Chief Everything Officer™, keeps a running gift ledger for every teacher, coach and sitter, so next December starts with the list already made. Build Aime once, and she remembers who got what.",
+      "Fewer lists in your Notes app and more room for the people on them: that’s what we’re building at ai.moms™, with the tools, resources and community to get there."
     ]
   },
   "brief": {
