@@ -7,7 +7,12 @@
   .pl-wide { max-width: 1080px; }
   h2 { font-family: 'Outfit', sans-serif; font-size: clamp(1.8em, 4vw, 2.4em); font-weight: 900; letter-spacing: -0.025em; line-height: 1.1; color: var(--navy); margin-bottom: 20px; }
 
-  .pl-giving { background: var(--pink); color: var(--navy); text-align: center; padding: 14px 20px; font-size: 15px; line-height: 1.5; }
+  .pl-giving { background: #fff; color: var(--navy); text-align: center; padding: 18px 20px 16px; border-bottom: 1px solid #e6e7ec; }
+  .pl-giving-tag { display: inline-block; background: var(--navy); color: #fff; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; margin-bottom: 10px; }
+  .pl-giving-main { font-family: 'Be Vietnam Pro', sans-serif; font-weight: 600; font-size: 16px; line-height: 1.5; max-width: 720px; margin: 0 auto; }
+  .pl-giving-u { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  .pl-nowrap { white-space: nowrap; }
+  .pl-giving-fine { font-size: 13px; font-weight: 500; margin: 6px 0 0; color: var(--navy); }
 
   .pl-hero { background: var(--navy); color: #fff; padding: 72px 24px 64px; }
   .pl-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--pink); margin-bottom: 16px; }

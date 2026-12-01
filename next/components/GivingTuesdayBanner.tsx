@@ -11,7 +11,9 @@ export default function GivingTuesdayBanner() {
   if (!show) return null;
   return (
     <div className="pl-giving">
-      <b>Giving Tuesday &middot; today only.</b>{' '}Sign up today and we&rsquo;re giving you a free 30&#8209;minute private session with us on Zoom. Plus, for every 10 sign&#8209;ups today, we&rsquo;re giving a free course seat to a mom who can&rsquo;t afford one. First 15 moms, ends tonight at 11:59pm&nbsp;ET.
+      <span className="pl-giving-tag">Giving Tuesday &middot; Today only</span>
+      <p className="pl-giving-main">Sign up today and we&rsquo;re giving you a <span className="pl-giving-u">free 30&#8209;minute private session</span> with us. Plus, 10% of every purchase goes to <span className="pl-nowrap">Chamber of Mothers</span>&nbsp;🤍</p>
+      <p className="pl-giving-fine">First 15 moms &middot; Ends tonight at 11:59pm&nbsp;ET</p>
     </div>
   );
 }
