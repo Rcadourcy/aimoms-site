@@ -17,6 +17,7 @@ const ROUTES = [
   'membership',
   'workshop',
   'shop',
+  'prompt-library',
   'quiz',
   'theaim',
   'experiences',

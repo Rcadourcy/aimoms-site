@@ -26,7 +26,7 @@ export default function Footer() {
             <Link href="/membership" className="footer-link">The Membership</Link>
             <Link href="/workshop" className="footer-link">Monthly Workshop</Link>
             <Link href="/corporate" className="footer-link">ERG &amp; Corporate Programs</Link>
-            <Link href="/subscribe" className="footer-link">The Edit</Link>
+            <Link href="/subscribe" className="footer-link">The AIM Newsletter</Link>
           </div>
 
           <div>
@@ -45,6 +45,7 @@ export default function Footer() {
           <div>
             <div className="footer-heading">Shop</div>
             <Link href="/shop" className="footer-link">Shop</Link>
+            <Link href="/prompt-library" className="footer-link">Prompt Library</Link>
           </div>
 
           <div>

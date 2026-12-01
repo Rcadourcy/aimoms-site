@@ -93,8 +93,8 @@ export default function ShopPage() {
 
             <div className="product-card">
               <span className="cat">Prompts</span>
-              <h3>The ai.moms&#8482; Prompt Library</h3>
-              <p className="product-desc">100 prompts sorted for the mom at home, the mom at work and the mompreneur. Fill in the pink parts and paste.</p>
+              <h3><Link href="/prompt-library" style={{ color: 'inherit', textDecoration: 'none' }}>The ai.moms&#8482; Prompt Library</Link></h3>
+              <p className="product-desc">100 prompts sorted for the mom at home, the mom at work and the mompreneur. Fill in the pink parts and paste. <Link href="/prompt-library" className="gift-link" style={{ marginTop: 0 }}>See what&rsquo;s inside &rarr;</Link></p>
               <div className="product-foot">
                 <span className="product-price">${PRICES.promptLibrary}</span>
                 {/* Stripe Payment Link — verbatim from commerce.ts (promptLibrary). External hosted checkout. */}

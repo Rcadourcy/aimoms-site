@@ -7,6 +7,7 @@ const MOBILE_LINKS: { href: string; label: string }[] = [
   { href: '/#quiz', label: 'START HERE' },
   { href: '/build-aime', label: 'BUILD AIME · $97' },
   { href: '/foundations', label: 'FOUNDATIONS COURSE' },
+  { href: '/prompt-library', label: 'PROMPT LIBRARY' },
   { href: '/nyc', label: 'IN PERSON' },
   { href: '/theaim', label: 'THE AIM' },
   { href: '/membership', label: 'MEMBERSHIP' },
