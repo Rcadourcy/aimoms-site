@@ -14,7 +14,6 @@ const MOBILE_LINKS: { href: string; label: string }[] = [
   { href: '/skill-guide', label: 'SKILL GUIDE' },
   { href: '/experiences', label: 'HOST AN EXPERIENCE' },
   { href: '/corporate', label: 'ERG & CORPORATE' },
-  { href: '/workshop', label: 'MONTHLY WORKSHOP' },
   { href: '/shop', label: 'SHOP' },
 ];
 

@@ -79,8 +79,8 @@ export default function EventsClient() {
             <span className="italic-accent">Come find your people.</span>
           </h1>
           <p className="hero-sub">
-            Virtual, in person, and everywhere in between. Pick a room &mdash; RSVP to an event, save
-            your spot at the monthly workshop, or join the membership. There&rsquo;s always something
+            Virtual, in person, and everywhere in between. Pick a room &mdash; RSVP to an event or join
+            the membership. There&rsquo;s always something
             happening at ai.moms&#8482;.
           </p>
           <div className="filters">
@@ -117,16 +117,6 @@ export default function EventsClient() {
             <h2 className="section-title">Ongoing ways to gather</h2>
             <p className="section-sub">The rooms that are open every month, all year long.</p>
             <div className="prog-grid">
-              <CardLink href="/workshop" className="prog-card feature" type="virtual" hidden={!visible('virtual')}>
-                <span className="prog-badge">Most popular</span>
-                <span className="prog-tag">Virtual &middot; Monthly</span>
-                <h3>Monthly Virtual Workshop</h3>
-                <p>
-                  Our signature live session &mdash; and the easiest way in. Every month on Zoom, we walk
-                  you step-by-step into AI and build alongside you.
-                </p>
-                <span className="prog-cta">Save my spot &rarr;</span>
-              </CardLink>
               <CardLink href="/membership" className="prog-card" type="virtual" hidden={!visible('virtual')}>
                 <span className="prog-tag">Virtual &middot; Members</span>
                 <h3>Mom Member Get-Togethers</h3>
@@ -181,41 +171,6 @@ export default function EventsClient() {
                 <span className="event-cta">Join membership &rarr;</span>
               </CardLink>
 
-              <CardLink href="/workshop" className="event-row" type="virtual" hidden={!visible('virtual')}>
-                <span className="date-chip">
-                  <span className="m">AUG</span>
-                  <span className="d">6</span>
-                </span>
-                <span className="event-main">
-                  <span className="dow">Thu</span>
-                  <span className="event-city">Monthly Virtual Workshop</span>
-                  <span className="event-sub">10:00am ET &middot; 60 minutes live on Zoom &middot; $68</span>
-                  <span className="event-loc">&#9679; Live on Zoom</span>
-                  <span className="tagrow">
-                    <span className="tag virtual">Virtual</span>
-                    <span className="tag">Workshop</span>
-                  </span>
-                </span>
-                <span className="event-cta">Reserve your seat &rarr;</span>
-              </CardLink>
-
-              <CardLink href="/workshop" className="event-row" type="virtual" hidden={!visible('virtual')}>
-                <span className="date-chip">
-                  <span className="m">SEP</span>
-                  <span className="d">22</span>
-                </span>
-                <span className="event-main">
-                  <span className="dow">Tue</span>
-                  <span className="event-city">Monthly Virtual Workshop</span>
-                  <span className="event-sub">11:00am ET &middot; 60 minutes live on Zoom &middot; $68</span>
-                  <span className="event-loc">&#9679; Live on Zoom</span>
-                  <span className="tagrow">
-                    <span className="tag virtual">Virtual</span>
-                    <span className="tag">Workshop</span>
-                  </span>
-                </span>
-                <span className="event-cta">Reserve your seat &rarr;</span>
-              </CardLink>
 
               <CardLink href="https://rsvp.aimoms.ai/nj/" className="event-row" type="inperson" hidden={!visible('inperson')}>
                 <span className="date-chip">

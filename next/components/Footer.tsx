@@ -24,7 +24,6 @@ export default function Footer() {
             <Link href="/build-aime" className="footer-link">Build Aime</Link>
             <Link href="/nyc" className="footer-link">In-Person Experiences</Link>
             <Link href="/membership" className="footer-link">The Membership</Link>
-            <Link href="/workshop" className="footer-link">Monthly Workshop</Link>
             <Link href="/corporate" className="footer-link">ERG &amp; Corporate Programs</Link>
             <Link href="/subscribe" className="footer-link">The AIM Newsletter</Link>
           </div>

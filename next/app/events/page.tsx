@@ -5,7 +5,7 @@ import '../events.css';
 export const metadata: Metadata = {
   title: 'Events — ai.moms™',
   description:
-    'The ai.moms™ event schedule — upcoming in-person events across the country, plus our monthly virtual workshop, membership get-togethers, and mom-hosted experiences. See what is coming up and RSVP.',
+    'The ai.moms™ event schedule — upcoming in-person events across the country, plus membership get-togethers and mom-hosted experiences. See what is coming up and RSVP.',
   alternates: { canonical: '/events' },
   openGraph: {
     title: 'Events — ai.moms™',

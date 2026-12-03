@@ -15,7 +15,6 @@ const ROUTES = [
   'skill-guide',
   'your-town',
   'membership',
-  'workshop',
   'shop',
   'prompt-library',
   'quiz',

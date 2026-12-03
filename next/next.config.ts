@@ -30,6 +30,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/off-your-plate', destination: '/top3', permanent: false },
+      // Dec 3: no monthly virtual workshop anymore; old links go to Foundations.
+      { source: '/workshop', destination: '/foundations', permanent: false },
+      { source: '/workshop.html', destination: '/foundations', permanent: false },
+      { source: '/workshop-register', destination: '/foundations', permanent: false },
+      { source: '/workshop-register.html', destination: '/foundations', permanent: false },
+      { source: '/workshop-thank-you', destination: '/foundations', permanent: false },
       { source: '/curriculum', destination: '/foundations#curriculum', permanent: false },
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
