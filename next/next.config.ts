@@ -56,6 +56,8 @@ const nextConfig: NextConfig = {
         { source: '/nyc', destination: '/nyc.html' },
         // Private, unlisted (Jan 20 UES breakfast). Not in sitemap or any nav/footer.
         { source: '/ues-jan20-fgs5eu', destination: '/ues-jan20-fgs5eu.html' },
+        { source: '/aimomsues', destination: '/ues-jan20-fgs5eu.html' },
+        { source: '/ues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues-jan20-thanks-oy7tl3vb', destination: '/ues-jan20-thanks-oy7tl3vb.html' },
         { source: '/top3', destination: '/top3.html' },
         { source: '/off-your-plate-thank-you', destination: '/off-your-plate-thank-you.html' },
