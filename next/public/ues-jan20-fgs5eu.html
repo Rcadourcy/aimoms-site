@@ -287,7 +287,7 @@ body.lock{overflow:hidden}
 .c-k{font:600 11px 'Outfit',sans-serif;letter-spacing:.18em;text-transform:uppercase}
 .c-h{font:800 clamp(20px,5.6vw,30px)/1.15 'Outfit',sans-serif;letter-spacing:-.02em}
 .c-h u{text-decoration-color:#F4A1C6;text-decoration-thickness:.22em;text-underline-offset:.08em;text-decoration-skip-ink:none}
-.c-d{font-size:13px;color:#5d6578}
+.c-d{font-size:13px;color:#5d6578;margin-top:8px}
 .env-front{position:absolute;inset:0;background:#f4f5f9;border-radius:6px;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);z-index:2}
 .env-flap{position:absolute;left:0;right:0;top:0;height:62%;background:#e9ecf3;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:3;transition:transform .7s ease,z-index 0s linear .35s;border-radius:6px 6px 0 0}
 .seal{position:absolute;left:50%;top:62%;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;background:#060d26;color:#fff;box-shadow:0 0 0 4px #fff,0 0 0 5px #060d26;display:grid;place-items:center;z-index:4;transition:opacity .3s,transform .3s}
@@ -297,11 +297,21 @@ body.lock{overflow:hidden}
 .inv.open .env-card{transform:translateY(-62%)}
 .inv.open .env:hover{transform:none}
 .inv.open .inv-tap{display:none}
-.inv-msg{max-width:30em;opacity:0;transform:translateY(12px);transition:opacity .7s ease 1.5s,transform .7s ease 1.5s;pointer-events:none}
-.inv.open .inv-msg{opacity:1;transform:none;pointer-events:auto}
-.inv-msg h2{font:800 clamp(30px,6vw,44px)/1.05 'Outfit',sans-serif;letter-spacing:-.02em;margin:0 0 12px}
-.inv-msg p{margin:0 0 20px;color:#dfe3ec;font-size:16px}
-.inv .btn.inv-go{background:#fff;color:#060d26}
+.inv.open .env{transition:transform .5s ease,opacity .6s ease}
+.inv.out .env{opacity:0;transform:translateY(40px) scale(.94);pointer-events:none}
+.inv.out .inv-tap{display:none}
+.invcard{position:absolute;left:50%;top:50%;width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:#fff;color:#060d26;border-radius:8px;padding:clamp(26px,5vw,44px) clamp(22px,5vw,40px);text-align:center;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);opacity:0;transform:translate(-50%,-38%) scale(.82);pointer-events:none;transition:opacity .6s ease .15s,transform .8s cubic-bezier(.2,.8,.2,1) .15s}
+.inv.out .invcard{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+.ic-k{margin:0 0 10px;font:700 12px 'Outfit',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.ic-h{margin:0 0 14px;font:800 clamp(26px,6.4vw,38px)/1.08 'Outfit',sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.ic-h u{text-decoration-color:#F4A1C6;text-decoration-thickness:.22em;text-underline-offset:.06em;text-decoration-skip-ink:none}
+.ic-p{margin:0 auto 22px;max-width:30em;color:#5d6578;font-size:15.5px;line-height:1.55}
+.ic-d{margin:0 0 20px;border-top:1px solid #e3e6ec;text-align:left}
+.ic-d div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid #e3e6ec}
+.ic-d dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5d6578;padding-top:2px}
+.ic-d dd{margin:0;font-weight:600;font-size:15px}
+.ic-b{margin:0 0 20px;font-size:14px;font-weight:600}
+.invcard .btn{width:100%;background:#060d26;color:#fff}
 @media (prefers-reduced-motion:reduce){.inv,.inv *{transition:none!important;animation:none!important}}
 @media (max-height:700px){.env{margin-top:40px;width:min(340px,78vw)}.inv{gap:16px}}
 </style>
@@ -319,18 +329,26 @@ body.lock{overflow:hidden}
     <span class="env-back"></span>
     <span class="env-card">
       <span class="c-k">You're invited</span>
-      <span class="c-h">A morning <u>just for you</u></span>
-      <span class="c-d">Wed, Jan 20 · Upper East Side</span>
+      <span class="c-h">An <u>AI breakfast</u> for moms</span>
+      <span class="c-d">Wed, Jan 20 · 9:00am · Upper East Side</span>
     </span>
     <span class="env-front"></span>
     <span class="env-flap"></span>
     <span class="seal" aria-hidden="true"><span class="bm"><span class="ai">ai.</span><span class="moms">moms</span><span class="tm">™</span></span></span>
   </button>
   <p class="inv-tap" id="invtap">Tap the envelope to open</p>
-  <div class="inv-msg" id="invmsg">
-    <h2>You're invited.</h2>
-    <p>Coffee, breakfast and a room of moms learning AI together, hosted at home by Vanessa Gad and Noga Cohen Harris. One morning to learn the foundations, get your time back and start building your dreams.</p>
-    <button class="btn inv-go" id="invgo" type="button">See the invitation</button>
+  <div class="invcard" id="invcard" aria-live="polite">
+    <p class="ic-k">You're invited</p>
+    <h2 class="ic-h">Learn the foundations of AI, <u>over breakfast</u></h2>
+    <p class="ic-p">A hands-on morning for moms to learn AI, get your time back and start building your dreams. Coffee, breakfast and a room of moms learning together.</p>
+    <dl class="ic-d">
+      <div><dt>When</dt><dd>Wednesday, January 20, 2027</dd></div>
+      <div><dt>Time</dt><dd>Doors 9:00am · we start at 9:30am</dd></div>
+      <div><dt>Where</dt><dd>A home on the Upper East Side</dd></div>
+      <div><dt>Hosted by</dt><dd>Vanessa Gad and Noga Cohen Harris</dd></div>
+    </dl>
+    <p class="ic-b" data-bonus>Register by Dec 31 to get a private 30-min 1:1 with us.</p>
+    <button class="btn" id="invgo" type="button">See the invitation</button>
   </div>
 </div>
 
@@ -543,7 +561,7 @@ body.lock{overflow:hidden}
   if(seen||location.hash){inv.remove();return}
   document.body.classList.add('lock');
   const reveal=()=>{inv.classList.add('gone');document.body.classList.remove('lock');try{sessionStorage.setItem('jan20_inv','1')}catch(x){}setTimeout(()=>inv.remove(),900)};
-  document.getElementById('envbtn').addEventListener('click',()=>{if(inv.classList.contains('open')){reveal();return}inv.classList.add('open');setTimeout(()=>document.getElementById('invgo').focus(),1600)});
+  document.getElementById('envbtn').addEventListener('click',()=>{if(inv.classList.contains('open')){reveal();return}inv.classList.add('open');setTimeout(()=>{inv.classList.add('out');setTimeout(()=>document.getElementById('invgo').focus({preventScroll:true}),900)},1700)});
   document.getElementById('invgo').addEventListener('click',reveal);
 })();
 // Stripe Payment Link (Dec 4): $265, 45-seat limit, success URL https://aimoms.ai/ues-jan20-thanks-oy7tl3vb
