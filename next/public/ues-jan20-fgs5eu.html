@@ -520,7 +520,7 @@ body.lock{overflow:hidden}
   function lay(){
     const vw=innerWidth,vh=innerHeight,r=env.getBoundingClientRect(),Hc=card.offsetHeight;
     const s0=Math.min(.9*r.height/Hc,.88*r.width/CW),x0=r.left+(r.width-CW*s0)/2,y0=r.top+.05*r.height;
-    const peek=.3*r.height,s1=Math.min(1,(vw-32)/CW,(vh-32-peek)/Hc),x1=(vw-CW*s1)/2,y1=Math.max(16,(vh-(Hc*s1+peek))/2);
+    const peek=.2*r.height,s1=Math.min(1,(vw-32)/CW,(vh-32-peek)/Hc),x1=(vw-CW*s1)/2,y1=Math.max(16,(vh-(Hc*s1+peek))/2);
     const envTop=y1+Hc*s1-(r.height-peek);
     return {r,Hc,s0,x0,y0,s1,x1,y1,envTop};
   }
