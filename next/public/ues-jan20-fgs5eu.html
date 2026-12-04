@@ -275,10 +275,11 @@ body.lock{overflow:hidden}
 .inv{position:fixed;inset:0;z-index:200;background:#060d26;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;text-align:center;transition:opacity .8s ease}
 .inv.gone{opacity:0;pointer-events:none}
 .inv-top{transition:opacity .3s}.inv.open .inv-top{opacity:0}
-.inv-top{margin:0;font:600 12px/1.4 'Outfit',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#b8bfd0}
+.inv.open .env{margin-top:14px}
+.inv-top{text-wrap:balance;margin:60px 0 0;font:700 clamp(17px,4.6vw,22px)/1.3 'Outfit',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b8bfd0}
 .inv-tap{margin:0;font-size:14px;color:#b8bfd0;animation:breathe 2.4s ease-in-out infinite}
 @keyframes breathe{50%{opacity:.45}}
-.env{position:relative;width:min(480px,90vw);aspect-ratio:3/2;background:none;border:0;padding:0;cursor:pointer;margin-top:70px;transition:transform .5s ease}
+.env{position:relative;width:min(480px,90vw);aspect-ratio:3/2;background:none;border:0;padding:0;cursor:pointer;margin-top:14px;transition:transform .5s ease}
 .env:hover{transform:translateY(-4px)}
 .env:focus-visible{outline:2px solid #F4A1C6;outline-offset:8px}
 .env-back{position:absolute;inset:0;background:#dfe3ec;border-radius:6px}
