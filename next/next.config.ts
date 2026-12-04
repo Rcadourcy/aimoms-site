@@ -37,6 +37,8 @@ const nextConfig: NextConfig = {
       { source: '/workshop-register.html', destination: '/foundations', permanent: false },
       { source: '/workshop-thank-you', destination: '/foundations', permanent: false },
       { source: '/curriculum', destination: '/foundations#curriculum', permanent: false },
+      { source: '/ues-jan20-fgs5eu', destination: '/aimomsues', permanent: true },
+      { source: '/ues-jan20-fgs5eu.html', destination: '/aimomsues', permanent: true },
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
@@ -55,7 +57,6 @@ const nextConfig: NextConfig = {
         { source: '/experience-thank-you', destination: '/experience-thank-you.html' },
         { source: '/nyc', destination: '/nyc.html' },
         // Private, unlisted (Jan 20 UES breakfast). Not in sitemap or any nav/footer.
-        { source: '/ues-jan20-fgs5eu', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/aimomsues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues-jan20-thanks-oy7tl3vb', destination: '/ues-jan20-thanks-oy7tl3vb.html' },
