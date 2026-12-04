@@ -276,7 +276,8 @@ section,.nh .s-nav{position:relative}
 .sh.center{text-align:center;margin-left:auto;margin-right:auto}
 .trio-note.center{text-align:center}
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.tm-card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:28px 24px;text-align:center}
+.tm-card{padding:12px 16px;text-align:center}
+.team-photo{margin:0 auto 40px;max-width:760px}.team-photo img{width:100%;display:block;border-radius:8px}
 .tm-card img{width:132px;height:132px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 16px}
 .tm-card h3{font-weight:800;font-size:20px;margin:0 0 2px;letter-spacing:-.02em}
 .tm-card .role{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
@@ -286,7 +287,7 @@ section,.nh .s-nav{position:relative}
 
 .card3.dark{background:#060d26;border-color:#060d26;color:#fff}
 .card3.dark h3{color:#fff}.card3.dark p{color:#b8bfd0}
-#who .card3{background:#060d26;border-color:#060d26;color:#fff}#who .card3 h3{color:#fff}#who .card3 p{color:#c9cedb}#who .card3 .ex{color:#fff;border-top-color:#2a3350}
+#who{background:#060d26}#who .sh h2{color:#fff}#who .sh p,#who .trio-note{color:#c9cedb}#who .kicker{color:#ff63d8!important}
 .bonusline{margin:18px 0 0;font-size:15px;color:var(--ink);border-left:2px solid var(--rose);padding-left:12px}
 body.lock{overflow:hidden}
 @media (min-width:721px){.facts{grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,1.1fr)}}
@@ -322,7 +323,64 @@ body.lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.inv,.inv *{transition:none!important;animation:none!important}}
 @media (max-height:700px){.env{margin-top:40px;width:min(340px,78vw)}.inv{gap:16px}}
 </style>
-<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"></head>
+<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"><style>/* homepage sections ported Dec 4 */
+.qtile{position:relative;aspect-ratio:9/16;border-radius:14px;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;background:#111a3a;border:1px solid #111a3a;color:#fff}
+.qtile .stars{letter-spacing:3px;font-size:14px;color:#ff63d8}
+.qtile q{font-family:'Outfit',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,32px);line-height:1.15}
+.qtile p{font-size:13.5px;line-height:1.5;color:#c9cedb;margin:0}
+.qtile p b{display:block;color:#fff;font-size:14px}
+.pc span .lc,.pc span span{display:inline;margin:0;color:inherit;font-size:inherit}
+#mission h2,#irl h2,#stories h2{font-family:'Outfit',sans-serif}
+#irl,#stories{background:#060d26;color:#fff;padding:88px 0}
+#irl .kicker,#stories .kicker{color:#ff63d8!important}
+#irl h2,#stories h2{color:#fff;font-weight:800;font-size:clamp(30px,4.4vw,46px);letter-spacing:-.03em;line-height:1.05;margin:0 0 32px}
+#irl .btn,#stories .btn{display:inline-block;background:#fff;color:#060d26;border-radius:100px;font-weight:700;text-decoration:none}
+#irl .igrow{margin:0}
+.proof-up .igrow{margin:0}
+.pc{background:#111a3a;border:1px solid #111a3a;border-radius:14px;padding:28px 24px;display:flex;flex-direction:column}
+.pc p{color:rgba(255,255,255,.92);font-size:15.2px;line-height:1.65;margin-bottom:18px;font-style:italic;flex:1}
+.pc b{font-size:14px}
+.pc span{display:block;font-size:12.5px;color:rgba(255,255,255,.45);margin-top:2px}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:56px}
+.reel{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#111a3a}
+.reel img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.82)}
+.reel .ph{position:absolute;inset:auto 12px 12px 12px;color:#fff;font-size:12.5px;line-height:1.35}
+.reel .ph b{display:block;font-size:13.5px}
+.reel .mute{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.5);color:#fff;font-size:11px;padding:5px 9px;border-radius:100px}
+.reel .ph-tag{position:absolute;top:10px;left:10px;background:#fffbe6;color:#3b3200;font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:6px}
+.proof8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:1000px){.proof8,.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.proof8{grid-template-columns:1fr}}
+a.reel{display:block;color:#fff}
+.igrow{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;margin:-28px 0 56px;color:rgba(255,255,255,.7);font-size:14.5px}
+.igrow .btn{padding:13px 24px;font-size:14.5px}
+.subhead{font-family:'Outfit',sans-serif;font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:14px}
+.vtests{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:48px}
+.reel .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);color:#060d26;display:flex;align-items:center;justify-content:center;font-size:18px;padding-left:3px}
+@media (max-width:1000px){.vtests{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.reel.live video{width:100%;height:100%;object-fit:cover;display:block}
+.reel.live .snd{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:#fff;font:600 11.5px 'Be Vietnam Pro',sans-serif;padding:6px 10px;border-radius:100px;border:0;cursor:pointer}
+.reel.live .ph{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.reel.live::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.55));pointer-events:none}
+.reel.live .ph,.reel.live .snd{z-index:2}
+button.reel{border:0;padding:0;cursor:pointer;text-align:left;font:inherit;color:#fff;width:100%}
+button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.vmodal{position:fixed;inset:0;z-index:100;background:rgba(6,13,38,.86);display:flex;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.vmodal[hidden]{display:none!important}
+.vbox{position:relative;width:min(420px,100%);max-height:100%;display:flex;flex-direction:column;gap:10px}
+.vbox video{width:100%;max-height:78vh;aspect-ratio:9/16;object-fit:contain;border-radius:14px;background:#000}
+.vclose{position:absolute;top:-6px;right:-6px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#060d26;font-size:16px;cursor:pointer}
+.vcap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:rgba(255,255,255,.75);font:13px 'Be Vietnam Pro',sans-serif}
+.vcap a{color:#fff;font-weight:700}
+#mission{background:#060d26;color:#fff;padding:88px 0}
+#mission .kicker{color:#ff63d8!important}
+#mission h2{color:#fff;font-weight:800;font-size:clamp(32px,5vw,56px);letter-spacing:-.03em;line-height:1.05;margin:0 0 40px;max-width:24ch}
+#mission h2 u{text-decoration-color:#ff63d8;text-decoration-thickness:.14em;text-underline-offset:.08em;text-decoration-skip-ink:none}
+#mission .card3{background:#111a3a;border-color:#111a3a;color:#fff}#mission .card3 h3{color:#fff}#mission .card3 p{color:#c9cedb}
+#irl,#stories{border-top:1px solid #111a3a}
+
+</style>
+</head>
 <body>
 <div class="nh stick"><nav class="s-nav pad"><div class="inner">
     <a class="brand" href="#top" style="color:inherit" aria-label="Back to the top of the invitation"><span class="bm"><span class="ai">ai.</span><span class="moms">moms</span><span class="tm">™</span></span><span class="tag">A private invitation · Wed, Jan 20</span></a>
@@ -388,6 +446,7 @@ body.lock{overflow:hidden}
 <section id="team">
   <div class="wrap">
     <div class="sh center"><div class="kicker">Who's leading the morning</div><h2>Hi, we're <span class="lc">ai.moms™</span></h2><p>The team that will be in the room with you, hands-on, the whole morning.</p></div>
+    <figure class="team-photo"><img src="/events/team/casa-tua-caps.jpg" alt="The ai.moms™ team in ai.moms™ caps at our Casa Tua experience on the Upper East Side" loading="lazy"></figure>
     <div class="team">
       <div class="tm-card"><img src="/events/team/raquel.jpg" alt="Raquel Cadourcy, founder of ai.moms™" loading="lazy"><h3>Raquel Cadourcy</h3><div class="role">Founder</div><p>20+ years of marketing leadership, from <b>LVMH</b> to <b>CMO of luxury and lifestyle brands</b>, turned AI systems architect. Mom of two (three, if you count my husband). On a quest to learn AI to eliminate the invisible load, she googled "AI for moms," found nothing, so she created it.</p></div>
       <div class="tm-card"><img src="/events/team/irene.jpg" alt="Irene Candela, Head of Community and Partnerships at ai.moms™" loading="lazy" style="object-position:center 8%"><h3>Irene Candela</h3><div class="role">Head of Community &amp; Partnerships</div><p>A career at the intersection of media, sports and brand partnerships: <b>Twitter, Amazon, Bleacher Report.</b> She builds our community and a safe space where moms learn AI together, ask anything and lift each other up. Mom of two.</p></div>
@@ -511,6 +570,40 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
+<section id="irl"><div class="wrap">
+    <div class="kicker">Moms, in real life</div>
+    <h2>Moms who stopped carrying it all.</h2>
+    <div class="reels" style="margin-bottom:40px"><div class="reel live"><video src="/home/vid/ues.mp4" poster="/home/vid/ues.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper East Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper East Side, NYC</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/pw.mp4" poster="/home/vid/pw.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Port Washington, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Port Washington, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/larch.mp4" poster="/home/vid/larch.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Larchmont, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Larchmont, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/uws.mp4" poster="/home/vid/uws.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper West Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper West Side, NYC</b>Mom-hosted experience</div></div></div>
+    <div class="igrow"><span>See more from our events</span><a class="btn qs" href="https://www.instagram.com/aimoms.ai/" target="_blank" rel="noopener">Follow @aimoms.ai on Instagram ↗</a></div>
+  </div></section>
+
+<section id="stories"><div class="wrap">
+    <div class="kicker">Member stories</div>
+    <h2>Real moms. Real results.</h2>
+    <div class="subhead">In their words</div>
+    <div class="vtests"><button class="reel vt" type="button" data-src="/home/vid/t-pw.mp4" data-place="Port Washington, NY"><img src="/home/vid/t-pw.jpg" alt=""><span class="play" aria-hidden="true">▶</span><div class="ph"><b>Port Washington, NY</b>Tap to play with sound</div></button><button class="reel vt" type="button" data-src="/home/vid/t-larch.mp4" data-place="Larchmont, NY"><img src="/home/vid/t-larch.jpg" alt=""><span class="play" aria-hidden="true">▶</span><div class="ph"><b>Larchmont, NY</b>Tap to play with sound</div></button><button class="reel vt" type="button" data-src="/home/vid/t-ues.mp4" data-place="Upper East Side, NYC"><img src="/home/vid/t-ues.jpg" alt=""><span class="play" aria-hidden="true">▶</span><div class="ph"><b>Upper East Side, NYC</b>Tap to play with sound</div></button><div class="qtile"><span class="stars" aria-label="5 stars">★★★★★</span><q>WOW. It's really life-changing.</q><p><b>Isabelle D.</b><span class="lc">ai.moms</span>™ member</p></div></div>
+    <div class="proof8">
+      <div class="pc"><p>"I found the session extremely helpful. Using the skills I learned, I created a summer learning program for my Kindergartener that is engaging and highly customized to his love of soldiers and Legos — in literally 60 seconds."</p><b>Colleen Lee</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"I just wanted to share I've been going through the <span class="lc">ai.moms</span>™ Foundations Course. WOW. It's so incredible!!!! I still have a lot to go but I am beyond impressed and love it, I can't wait to keep going with it! 💕"</p><b>Sara Joy</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"WOW! I had no idea how much I can and should be using AI to help save me so much time — you made it so easy to understand and get started! It's really life-changing."</p><b>Isabelle D.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"No stupid questions vibes. Doing it alongside other moms made such a difference. Raquel walked us through everything step by step — super easy and doable."</p><b>Lauren B.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"Such a rich and encouraging experience. I'm super excited to start automating, already feeling such a huge sense of accomplishment."</p><b>Greta P.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"I loved the format. Your passion is intoxicating — you literally light up when you talk about it. Also the community aspect and the fact that it's only for us women… extra points."</p><b>Isabelle D.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"So worth it! It helped me better understand the power of AI in my day-to-day, how to use it smarter, and how to really leverage it."</p><b>Charlotte P.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+      <div class="pc"><p>"THANK YOU for the <span class="lc">ai.moms</span>™ course! I've been feeling behind when it came to using AI in my personal life and this just made it all click! Aime has already been such a huge help. Seriously why didn't I do this sooner!"</p><b>Lauren B.</b><span><span class="lc">ai.moms</span>™ Member</span></div>
+    </div>
+  </div></section>
+
+<section id="mission"><div class="wrap">
+    <div class="kicker">Our mission</div>
+    <h2>To close the AI learning gap for women and moms, so every mom can get her time back and <u>build her dreams.</u></h2>
+    <div class="trio">
+      <div class="card3"><div class="num">01</div><h3>The Education</h3><p>Real foundation, not just tips and tricks. Skills that go beyond the household, and into the future.</p></div>
+      <div class="card3"><div class="num">02</div><h3>The Solution</h3><p>Build Aime, your AI Chief Everything Officer™, plus the tools, prompts and skills that turn her into a truly agentic partner who carries the load with you.</p></div>
+      <div class="card3"><div class="num">03</div><h3>The Community</h3><p>You are not alone. The invisible load thrives in isolation. Community starves it.</p></div>
+    </div>
+  </div></section>
+
 <section id="faq">
   <div class="wrap">
     <div class="sh"><div class="kicker">Good to know</div><h2>Questions moms ask.</h2></div>
@@ -633,6 +726,25 @@ f.addEventListener('submit',e=>{
       +'</div></div>';
     document.body.appendChild(cb);
   } else if(consent==='all'){ loadMetaPixel(); }
+})();
+</script>
+<div class="vmodal" id="vmodal" hidden role="dialog" aria-modal="true" aria-label="Video testimonial">
+  <div class="vbox"><button class="vclose" type="button" aria-label="Close">✕</button>
+    <video id="vplayer" controls playsinline preload="none"></video>
+    <div class="vcap"><span id="vplace"></span><a id="vig" href="https://www.instagram.com/aimoms.ai/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
+  </div>
+</div>
+<script>
+(function(){
+const vids=[...document.querySelectorAll('.reel.live video')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)vids.forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!reduce){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vids.forEach(v=>io.observe(v))}
+document.querySelectorAll('.reel.live .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const on=v.muted;vids.forEach(o=>{o.muted=true;o.parentElement.querySelector('.snd').textContent='🔇 Tap for sound'});if(on){v.muted=false;v.play().catch(()=>{});b.textContent='🔊 Sound on'}}));
+const vm=document.getElementById('vmodal'),vp=document.getElementById('vplayer');
+document.querySelectorAll('.reel.vt').forEach(b=>b.addEventListener('click',()=>{vids.forEach(o=>o.muted=true);vp.src=b.dataset.src;vp.poster=b.querySelector('img').src;document.getElementById('vplace').textContent=b.dataset.place+' · ai.moms™ member';vm.hidden=false;vp.muted=false;vp.play().catch(()=>{})}));
+function closeV(){vp.pause();vm.hidden=true}
+vm.querySelector('.vclose').addEventListener('click',closeV);vm.addEventListener('click',e=>{if(e.target===vm)closeV()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!vm.hidden)closeV()});
 })();
 </script>
 </body>
