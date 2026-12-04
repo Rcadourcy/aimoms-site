@@ -635,6 +635,10 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
   </footer></div>
 
 <script>
+// Reload: skip the envelope (same visit) and land at the top of the registration page.
+(function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual';const n=performance.getEntriesByType('navigation')[0];if(n&&n.type==='reload'){if(location.hash)history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0);addEventListener('load',()=>scrollTo(0,0))}}catch(x){}})();
+</script>
+<script>
 // Envelope intro: the card slides all the way out, then settles on top of the envelope. Skipped when returning in the same visit or linking to a section.
 (function(){
   const inv=document.getElementById('invite');
