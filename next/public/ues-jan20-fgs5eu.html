@@ -44,7 +44,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding-block:
 .logo em{color:var(--rose);font-family:var(--accent);font-weight:900}
 nav .meta{font-size:13px;color:var(--mute)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 28px;border-radius:100px;font-weight:700;font:700 15px/1 var(--sans);background:var(--ink);color:var(--on-ink);border:0;cursor:pointer;text-decoration:none}
-.btn:hover{opacity:.9}
+.btn:hover{opacity:1}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 
 /* hero */
@@ -395,6 +395,10 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 #stories .pc p{color:#fff}#stories .pc b{color:#fff}#stories .pc > span{color:#c9cedb}
 #stories .pc p span{display:inline;margin:0;color:inherit;font-size:inherit}
 #stories .qtile{background:#060d26;border-color:#060d26}
+
+/* pink hover Dec 4 */
+.btn,.navcta,.invcard .btn,#irl .btn,#stories .btn{transition:background-color .2s ease,color .2s ease}
+.btn:hover,.invcard .btn:hover,#irl .btn:hover,#stories .btn:hover,form .btn:hover,.navcta:hover{background:#ff63d8!important;color:#fff!important;opacity:1}
 </style>
 </head>
 <body>
