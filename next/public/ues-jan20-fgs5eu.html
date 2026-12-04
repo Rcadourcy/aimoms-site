@@ -26,7 +26,7 @@ window._fbq=window.fbq;
 <style>
 /* Layout: an evening invitation. Navy-led "Quiet Navy" direction; a receipt-style value stack is the centerpiece, RSVP card sticks beside the details on desktop. */
 :root{
-  --ink:#060d26; --paper:#ffffff; --wash:#f8f8f8; --rose:#ff63d8; --rose-soft:#fdf0f6; --mute:#5d6578; --line:#e3e6ec; --on-ink:#ffffff; --ink-mute:#b8bfd0; --ok:#2f7a55;
+  --ink:#060d26; --paper:#ffffff; --wash:#f8f8f8; --rose:#ff63d8; --rose-soft:#ffffff; --mute:#5d6578; --line:#e3e6ec; --on-ink:#ffffff; --ink-mute:#b8bfd0; --ok:#2f7a55;
   --serif:'Outfit',system-ui,sans-serif; --accent:'Outfit', 'Be Vietnam Pro', sans-serif;
   --sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
@@ -291,7 +291,7 @@ section,.nh .s-nav{position:relative}
 #who{background:#060d26}#who .sh h2{color:#fff}#who .sh p,#who .trio-note{color:#c9cedb}#who .kicker{color:#ff63d8!important}
 .bonusline{margin:18px 0 0;font-size:15px;color:var(--ink);border-left:2px solid var(--rose);padding-left:12px}
 body.lock{overflow:hidden}
-@media (min-width:721px){.facts{grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,1.1fr)}}
+@media (min-width:721px){.facts{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr)}}
 
 .inv{position:fixed;inset:0;z-index:200;background:#060d26;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;text-align:center;transition:opacity .8s ease}
 .inv.gone{opacity:0;pointer-events:none}
@@ -325,6 +325,13 @@ body.lock{overflow:hidden}
 @media (max-height:700px){.env{margin-top:40px;width:min(340px,78vw)}.inv{gap:16px}}
 </style>
 <style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"><style>/* homepage sections ported Dec 4 */
+.heroreel{position:relative;border-radius:8px}
+.heroreel .hsnd{position:absolute;top:12px;right:12px;background:#060d26;color:#fff;font:600 12px 'Be Vietnam Pro',sans-serif;padding:7px 12px;border-radius:100px;border:0;cursor:pointer}
+.rsvp-fig{margin:28px 0 0}.rsvp-fig img{width:100%;display:block;border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.rsvp-fig figcaption{font-size:13.5px;color:var(--mute);margin-top:10px}.rsvp-fig b{color:var(--ink)}
+.facts dd b{font-weight:inherit}
+@media (min-width:901px){.rsvp .side{position:sticky;top:96px}}
+#who .card3 .ex{color:#060d26}
 .tmsm{font-size:.32em;vertical-align:super;letter-spacing:0;line-height:0;margin-left:.04em}
 .qtile{position:relative;aspect-ratio:9/16;border-radius:14px;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;background:#111a3a;border:1px solid #111a3a;color:#fff}
 .qtile .stars{letter-spacing:3px;font-size:14px;color:#ff63d8}
@@ -414,7 +421,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
       <div><dt>When</dt><dd>Wednesday, January 20, 2027</dd></div>
       <div><dt>Time</dt><dd>Arrival 9:00am · session starts 9:30am</dd></div>
       <div><dt>Where</dt><dd>A private residence on the Upper East Side</dd></div>
-      <div><dt>Hosted by</dt><dd><b>Vanessa Gad</b> &amp; <b>Noga Cohen Harris</b></dd></div>
+      <div><dt>Hosted by</dt><dd>Vanessa Gad &amp;<br>Noga Cohen Harris</dd></div>
     </dl>
     <p class="ic-b" data-bonus>Register by Dec 31 to get a private 30-min 1:1 session with <span class="lc">ai.moms™</span>.</p>
     <button class="btn" id="invgo" type="button">Learn more and register</button>
@@ -428,15 +435,14 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
       <h1>One morning to learn AI and <em>get your time back</em></h1>
       <p class="lede">Join us for a hands-on morning to learn the foundations of AI, so you can get your time back and build your dreams. We teach you Claude from the ground up, the mom way, with live demos for the mom at home, the mom at work and the mompreneur. You leave with Aime, your AI Chief Everything Officer™, set up, plus the <span class="lc">ai.moms™</span> plugin (25 skills for home, work and business) and the full <span class="lc">ai.moms™</span> on-demand Foundations Course.</p>
       <dl class="facts">
-        <div><dt>Hosted by</dt><dd><b>Vanessa Gad</b> &amp; <b>Noga Cohen Harris</b></dd></div>
-        <div><dt>When</dt><dd>Wed, Jan 20<small style="display:block;font-size:13px;font-weight:400;line-height:1.4;margin:2px 0 10px;opacity:.75">Arrival 9:00am, session starts 9:30am</small></dd></div>
-        <div><dt>Where</dt><dd>Upper East Side<small style="display:block;font-size:13px;font-weight:400;line-height:1.4;margin:2px 0 10px;opacity:.75">A private residence. Address shared after you register.</small></dd></div>
+        <div><dt>Hosted by</dt><dd>Vanessa Gad &amp;<br>Noga Cohen Harris</dd></div>
+        <div><dt>Date &amp; Time</dt><dd>Wed, Jan 20<small style="display:block;font-size:13px;font-weight:400;line-height:1.4;margin:2px 0 10px;opacity:.75">9:00 AM Arrivals<br>9:30 AM Session start</small></dd></div>
+        <div><dt>Where</dt><dd>Upper East Side<small style="display:block;font-size:13px;font-weight:400;line-height:1.4;margin:2px 0 10px;opacity:.75">A private residence. Address shared after registration.</small></dd></div>
       </dl>
       <div class="cta-row"><a class="btn" href="#rsvp">Reserve my seat · $265</a></div>
       <p class="bonusline" data-bonus><b>Register by Dec 31</b> to get a private 30-min 1:1 session with <span class="lc">ai.moms™</span>.</p>
     </div>
-    <div class="photo wide"><img src="/events/casa-tua-group.jpg" alt="Moms together at an ai.moms™ experience at Casa Tua on the Upper East Side">
-      <div class="tag"><b>Moms learning AI, together</b>Our <span class="lc">ai.moms™</span> experience at Casa Tua, Upper East Side.</div></div>
+    <div class="photo vidhero heroreel"><video src="/home/vid/ues-hd.mp4" poster="/home/vid/ues-hd.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Our ai.moms™ experience at Casa Tua, Upper East Side"></video><button class="hsnd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button></div>
   </header>
 </div>
 
@@ -476,9 +482,9 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
   <div class="wrap">
     <div class="sh center"><div class="kicker">Who we serve</div><h2>Three moms. One mission.</h2><p>Different lives. Different reasons for being here. Same load.</p></div>
     <div class="trio">
-      <div class="card3"><div class="num">01</div><h3>The Mom at Home</h3><p>She's drowning in the invisible load: the calendars, the meals, the school forms, the birthdays. She's here to put AI to work on the mental load no one else sees.</p></div>
-      <div class="card3 dark"><div class="num">02</div><h3>The Mom at Work</h3><p>She doesn't have hours to play with the new tools. Her colleagues without kids do. She's here to stay in the room, and not get left behind.</p></div>
-      <div class="card3"><div class="num">03</div><h3>The Mompreneur</h3><p>She's building something: a side project, a service, a real company. AI is the leverage that makes it possible alongside everything else.</p></div>
+      <div class="card3"><div class="num">01</div><h3>The Mom at Home</h3><p>She's drowning in the invisible load: the calendars, the meals, the school forms, the birthdays. She's here to put AI to work on the mental load no one else sees.</p><div class="ex">Weekly plans · dinners · school email · birthdays</div></div>
+      <div class="card3"><div class="num">02</div><h3>The Mom at Work</h3><p>She doesn't have hours to play with the new tools. Her colleagues without kids do. She's here to stay in the room, and not get left behind.</p><div class="ex">Inbox triage · meeting prep · your promotion case</div></div>
+      <div class="card3"><div class="num">03</div><h3>The Mompreneur</h3><p>She's building something: a side project, a service, a real company. AI is the leverage that makes it possible alongside everything else.</p><div class="ex">Content · client emails · SOPs · your own AI exec team</div></div>
     </div>
     <p class="trio-note center">And if you're all three, you're in good company. Most of us are.</p>
   </div>
@@ -512,6 +518,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
         <li>Membership at $29 a month (standard $59 a month)</li>
         <li data-bonus><b>Register by Dec 31 to get a private 30-min 1:1 session with <span class="lc">ai.moms™</span></b></li>
       </ul>
+      <figure class="rsvp-fig"><img src="/events/casa-tua-group.jpg" alt="Moms together at an ai.moms™ experience at Casa Tua on the Upper East Side" loading="lazy"><figcaption><b>Moms learning AI, together</b> at our <span class="lc">ai.moms™</span> experience at Casa Tua, Upper East Side.</figcaption></figure>
     </div>
     <div id="formbox">
       <form id="f" novalidate>
@@ -561,18 +568,6 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
             <label for="t5"><input type="checkbox" id="t5" name="tools" value="none">None yet</label>
           </div>
         </fieldset>
-        <label for="heard">How did you hear about <span style="text-transform:none">ai.moms™</span>?
-          <select id="heard" name="heard_about" required>
-            <option value="">Choose one</option>
-            <option>Vanessa or Noga invited me</option>
-            <option>A friend told me</option>
-            <option>Instagram</option>
-            <option>LinkedIn</option>
-            <option>An ai.moms™ experience or workshop</option>
-            <option>The AIM newsletter</option>
-            <option>Other</option>
-          </select>
-        </label>
         <div class="sum"><span>Breakfast · Upper East Side · Wed, Jan 20</span><b>$265</b></div>
         <p class="err" id="err" role="alert"></p>
         <button class="btn" type="submit">Continue to payment</button>
@@ -585,7 +580,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 <section id="irl"><div class="wrap">
     <div class="kicker">Moms, in real life</div>
     <h2>Moms who stopped carrying it all.</h2>
-    <div class="reels" style="margin-bottom:40px"><div class="reel live"><video src="/home/vid/ues.mp4" poster="/home/vid/ues.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper East Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper East Side, NYC</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/pw.mp4" poster="/home/vid/pw.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Port Washington, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Port Washington, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/larch.mp4" poster="/home/vid/larch.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Larchmont, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Larchmont, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/uws.mp4" poster="/home/vid/uws.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper West Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper West Side, NYC</b>Mom-hosted experience</div></div></div>
+    <div class="reels" style="margin-bottom:40px"><div class="reel live"><video src="/home/vid/ues-hd.mp4" poster="/home/vid/ues-hd.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper East Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper East Side, NYC</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/pw.mp4" poster="/home/vid/pw.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Port Washington, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Port Washington, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/larch.mp4" poster="/home/vid/larch.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Larchmont, NY event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Larchmont, NY</b>Mom-hosted experience</div></div><div class="reel live"><video src="/home/vid/uws.mp4" poster="/home/vid/uws.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Upper West Side, NYC event recap"></video><button class="snd" type="button" aria-label="Turn sound on">🔇 Tap for sound</button><div class="ph"><b>Upper West Side, NYC</b>Mom-hosted experience</div></div></div>
     <div class="igrow"><span>See more from our events</span><a class="btn qs" href="https://www.instagram.com/aimoms.ai/" target="_blank" rel="noopener">Follow @aimoms.ai on Instagram ↗</a></div>
   </div></section>
 
@@ -608,7 +603,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 
 <section id="mission"><div class="wrap">
     <div class="kicker">Our mission</div>
-    <h2>To close the AI learning gap for women and moms, so every mom can get her time back and <u>build her dreams.</u></h2>
+    <h2>We're on a mission to close the AI learning gap for women and moms, so every mom can get her time back and <u>build her dreams.</u></h2>
     <div class="trio">
       <div class="card3"><div class="num">01</div><h3>The Education</h3><p>Real foundation, not just tips and tricks. Skills that go beyond the household, and into the future.</p></div>
       <div class="card3"><div class="num">02</div><h3>The Solution</h3><p>Build Aime, your AI Chief Everything Officer™, plus the tools, prompts and skills that turn her into a truly agentic partner who carries the load with you.</p></div>
@@ -624,7 +619,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
       <div><h3>What should I bring?</h3><p>Your laptop and charger. Before the morning, we'll email you a simple, optional bit of homework. It includes the Aime onboarding, which is totally optional and not required to join in.</p></div>
       <div><h3>What time is it?</h3><p>Wednesday, January 20. Arrival is 9:00am and the session starts at 9:30am.</p></div>
       <div><h3>Will there be photos?</h3><p>Yes, we take photos and video during the morning and may share them on our website and social media. If you'd rather not be photographed, tell us at check-in or email hello@aimoms.ai and we'll make sure you're not featured.</p></div>
-      <div><h3>Where is it?</h3><p>At a private residence on the Upper East Side, hosted by <b>Vanessa Gad</b> &amp; <b>Noga Cohen Harris</b>. We email you the address after you register.</p></div>
+      <div><h3>Where is it?</h3><p>At a private residence on the Upper East Side, hosted by <b>Vanessa Gad</b> &amp; <b>Noga Cohen Harris</b>. We email you the address after registration.</p></div>
       <div data-bonus><h3>What's the 1:1 bonus?</h3><p>Register by December 31, 2026 to get a private 30-minute 1:1 session with <span class="lc">ai.moms™</span>. It's your time to go deeper on what's personal to you: we answer your questions and build what fits your life, your work or your business. We'll email you to pick a time.</p></div>
       <div><h3>Questions?</h3><p>Write to us at hello@aimoms.ai. We're happy to help.</p></div>
     </div>
@@ -684,7 +679,6 @@ f.addEventListener('submit',e=>{
   const fn=f.fn.value.trim(),em=f.em.value.trim();
   if(!fn||!f.ln.value.trim()){err.textContent='Add your first and last name so we can put you on the list.';return}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='Enter an email like name@example.com so we can send your details.';return}
-  if(!f.heard.value){err.textContent='Tell us how you heard about ai.moms™ so we can find more moms like you.';return}
   err.textContent='';
   const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='One moment…';
   const fd=new FormData(f);fd.append('form-name','experience-signup');fd.append('event',EVENT);
@@ -760,5 +754,6 @@ function closeV(){vp.pause();vm.hidden=true}
 vm.querySelector('.vclose').addEventListener('click',closeV);vm.addEventListener('click',e=>{if(e.target===vm)closeV()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!vm.hidden)closeV()});
 })();
 </script>
+<script>(function(){const w=document.querySelector('.heroreel');if(!w)return;const v=w.querySelector('video'),b=w.querySelector('.hsnd');if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}b.addEventListener('click',()=>{const on=v.muted;document.querySelectorAll('video').forEach(o=>{o.muted=true});document.querySelectorAll('.reel.live .snd').forEach(x=>x.textContent='🔇 Tap for sound');if(on){v.muted=false;v.play().catch(()=>{});b.textContent='🔊 Sound on'}else{b.textContent='🔇 Tap for sound'}})})();</script>
 </body>
 </html>
