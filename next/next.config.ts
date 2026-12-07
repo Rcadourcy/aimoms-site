@@ -71,6 +71,8 @@ const nextConfig: NextConfig = {
         { source: '/claude-duet', destination: '/claude-duet.html' },
         { source: '/corporate', destination: '/corporate-v2.html' },
         { source: '/membership', destination: '/membership-v2.html' },
+        // Hidden ERG pitch deck for corporate outreach emails (noindex, not linked from the site).
+        { source: '/erg-workshop', destination: '/erg-workshop.html' },
         { source: '/theaim', destination: '/editorial/index.html' },
         { source: '/theaim/:slug([a-z0-9-]+)', destination: '/editorial/:slug.html' },
       ],
