@@ -36,7 +36,7 @@ function Card({ p, paid }: { p: Attendee; paid: boolean }) {
         <span className="hosts-when">{nyTime(p.created)}</span>
       </div>
       {paid && p.bonus && <p className="hosts-bonus">Free 30-min private session · registered by Dec 31</p>}
-      {!paid && <p className="hosts-open">Filled out the form · hasn’t paid yet</p>}
+      {!paid && <p className="hosts-open">Started registration · didn’t complete checkout</p>}
       <p className="hosts-contact">{p.email}{p.phone ? ` · ${p.phone}` : ''}</p>
       <dl>
         <dt>She is a</dt><dd>{p.who || '—'}</dd>
@@ -82,7 +82,8 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
       <section className="hosts-explain">
         <h2>How registration works</h2>
         <p>Signing up takes two steps. First, a mom fills out the registration form on our event page. Then she goes to Stripe to pay for her seat.</p>
-        <p><b>Started registration</b> counts everyone who filled out the form. <b>Paid</b> counts everyone who finished paying, and only paid moms are counted in sales. If someone has started but not paid, she may have closed the payment page or gotten interrupted, so a quick, friendly nudge from you can help her finish. 🤍</p>
+        <p><b>Started registration</b> counts everyone who filled out the form. <b>Paid</b> counts everyone who finished checkout, and only paid moms are counted in sales.</p>
+        <p>Some moms start registration but don’t complete the checkout process. This happens often, and most come back to finish on their own. If someone still hasn’t completed checkout after a few days, she’s a good person to follow up with. 🤍</p>
       </section>
 
       <section className="hosts-stats hosts-stats-4">
@@ -97,8 +98,8 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
       {paid.length === 0 && !failed && <p className="hosts-empty">No payments yet.</p>}
       <section className="hosts-cards">{paid.map((p) => <Card key={p.id} p={p} paid />)}</section>
 
-      <h2 className="hosts-h2">Started registration, not paid yet ({notPaid.length})</h2>
-      {notPaid.length === 0 && !failed && <p className="hosts-empty">Everyone who started has paid.</p>}
+      <h2 className="hosts-h2">Started registration, didn’t complete checkout ({notPaid.length})</h2>
+      {notPaid.length === 0 && !failed && <p className="hosts-empty">Everyone who started registration has completed checkout.</p>}
       <section className="hosts-cards">{notPaid.map((p) => <Card key={p.id} p={p} paid={false} />)}</section>
 
       <p className="hosts-foot">Times are New York time.</p>
