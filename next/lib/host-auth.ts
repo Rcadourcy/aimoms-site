@@ -15,7 +15,8 @@ const PASSWORD_SHA256 = '8fff9b05abbb605c59b4013f558c1ca7eb785a257a9abe3a7a8c11d
 const sha = (s: string) => createHash('sha256').update(s).digest('hex');
 export const normalize = (s: string) => s.toLowerCase().replace(/[^a-z]/g, '');
 export const passwordMatches = (input: string) => sha(normalize(input)) === PASSWORD_SHA256;
-export const hostToken = () => sha('ues-hosts:' + PASSWORD_SHA256);
+// The cookie value also mixes in a server-only secret, so it can't be worked out from this (public) code.
+export const hostToken = () => sha(`ues-hosts:${PASSWORD_SHA256}:${process.env.SUPABASE_SERVICE_ROLE_KEY ?? ''}`);
 
 export async function isHostAuthed(): Promise<boolean> {
   const jar = await cookies();

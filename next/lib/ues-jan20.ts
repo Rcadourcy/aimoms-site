@@ -8,8 +8,6 @@ import { createServiceClient } from '@/lib/supabase/server';
 
 export const PAYMENT_LINK = 'plink_1Uiz0RQla4s4LgSSaGOjiZnj';
 export const SEATS = 45;
-export const ALERT_TO = 'toimoinow@gmail.com';
-const ALERT_LEDGER = 'ues-jan20-sale-alert';
 const HIDDEN_EMAILS = new Set(['raquel@aimoms.ai', 'raquelcadourcy@gmail.com']);
 const HIDDEN_NAMES = new Set(['raquel cadourcy']);
 const WHO: Record<string, string> = { home: 'Mom at home', work: 'Mom at work', biz: 'Mompreneur' };
@@ -86,61 +84,5 @@ export async function loadAttendees(): Promise<Attendee[]> {
     .sort((a, b) => b.created - a.created);
 }
 
-const esc = (s: string) => s.replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' })[c]!);
 export const nyTime = (unix: number) =>
   new Date(unix * 1000).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
-
-async function sendAlert(a: Attendee, total: number) {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.RESEND_FROM_EMAIL;
-  if (!apiKey || !from) throw new Error('Resend env missing');
-  const row = (k: string, v: string) =>
-    `<tr><td style="padding:6px 16px 6px 0;font-weight:700;vertical-align:top;white-space:nowrap">${k}</td><td style="padding:6px 0">${esc(v || '—')}</td></tr>`;
-  const html = `<div style="font-family:Arial,sans-serif;font-size:15px;color:#060D26;line-height:1.5">
-<p style="font-size:18px;font-weight:700;margin:0 0 4px">New registration for the Jan 20 breakfast 🤍</p>
-<p style="margin:0 0 16px">${esc(a.name || 'Someone')} just registered and paid. That makes <b>${total}</b> registered and paid, with ${Math.max(SEATS - total, 0)} of ${SEATS} seats left.</p>
-<table style="border-collapse:collapse">${row('Name', a.name)}${row('Email', a.email)}${row('Mobile', a.phone)}${row('Registered', nyTime(a.created))}${row('She is a', a.who)}${row('AI level', a.level)}${row('Tools she uses', a.tools)}${row('Hoping to learn', a.hope)}${row('Wants off her plate', a.pain)}</table>
-<p style="margin:20px 0 0">See everyone: <a href="https://aimoms.ai/ues-hosts" style="color:#060D26;font-weight:700">aimoms.ai/ues-hosts</a></p>
-<p style="margin:16px 0 0;color:#565663;font-size:13px">ai.moms™ · Wed, Jan 20, 2027 · Upper East Side</p></div>`;
-  const res = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      from: `ai.moms™ <${from}>`,
-      to: [ALERT_TO],
-      subject: `New Jan 20 registration: ${a.name || 'a new mom'} (${total} so far)`,
-      html,
-    }),
-  });
-  if (!res.ok) throw new Error(`Resend ${res.status}`);
-}
-
-/**
- * Emails ALERT_TO once per new Jan 20 sale. Sent sales are logged in Supabase (form_name
- * ues-jan20-sale-alert) so nobody is emailed twice. The very first run only logs the sales
- * that already existed (Dec 9, 2026), so alerts start with the next sale.
- */
-export async function runSaleAlerts(): Promise<{ sent: number; seeded: number }> {
-  const supabase = createServiceClient();
-  const { data: done, error } = await supabase.from('submissions').select('data').eq('form_name', ALERT_LEDGER).limit(5000);
-  if (error) throw new Error(error.message);
-  const sentIds = new Set((done ?? []).map((r) => str((r.data as Record<string, unknown>)?.session_id)));
-  const attendees = await loadAttendees();
-  const fresh = attendees.filter((a) => !sentIds.has(a.id)).sort((a, b) => a.created - b.created);
-  if (!fresh.length) return { sent: 0, seeded: 0 };
-  const seeding = sentIds.size === 0;
-  let sent = 0;
-  for (const a of fresh) {
-    // Log first, so two checks running at once can't both send.
-    const { error: insErr } = await supabase.from('submissions').insert({
-      form_name: ALERT_LEDGER, email: null, name: a.name,
-      data: { session_id: a.id, seeded: seeding ? 'yes' : 'no' },
-    });
-    if (insErr) throw new Error(insErr.message);
-    if (seeding) continue;
-    const total = attendees.filter((x) => x.created <= a.created).length;
-    await sendAlert(a, total);
-    sent++;
-  }
-  return { sent, seeded: seeding ? fresh.length : 0 };
-}

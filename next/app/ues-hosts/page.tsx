@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { isHostAuthed } from '@/lib/host-auth';
-import { loadAttendees, runSaleAlerts, nyTime, SEATS, type Attendee } from '@/lib/ues-jan20';
+import { loadAttendees, nyTime, SEATS, type Attendee } from '@/lib/ues-jan20';
 import './hosts.css';
 
 export const metadata: Metadata = {
@@ -30,8 +30,6 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
   const { e } = await searchParams;
   if (!(await isHostAuthed())) return <Login error={e === '1'} />;
 
-  // Catch any sale the thank-you page missed, then load everyone.
-  await runSaleAlerts().catch(() => null);
   let people: Attendee[] = [];
   let failed = false;
   try {
