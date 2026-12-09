@@ -16,7 +16,7 @@ window.fbq=function(){window._fbqQueue.push(arguments);};
 window._fbq=window.fbq;
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@1,900&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
 :root{--ink:#060d26;--paper:#fff;--wash:#f8f8f8;--rose:#ff63d8;--mute:#5d6578;--line:#e3e6ec}
 *{box-sizing:border-box}
@@ -25,10 +25,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Be Vietnam P
 a{color:inherit}
 .tm{font-size:.5em;vertical-align:.8em;margin-left:1px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.logo{font-weight:800;font-size:22px;text-decoration:none;text-transform:none}
+.logo{font-size:24px;text-decoration:none;text-transform:none;line-height:1}.logo .ai{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;color:var(--rose)}.logo .moms{font-weight:800}
 nav .meta{font-size:13px;color:var(--mute)}
 .hero{padding:64px 0 40px;text-align:center}
-.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mute)}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--rose)}
 .kicker .b{text-transform:none;letter-spacing:.02em}
 h1{font-family:'Outfit',sans-serif;font-weight:800;font-size:clamp(36px,5.2vw,64px);line-height:1.04;letter-spacing:-.02em;margin:16px auto 18px;max-width:14em;text-wrap:balance}
 .lede{font-size:18px;color:var(--mute);max-width:36em;margin:0 auto}
@@ -42,7 +42,7 @@ h1{font-family:'Outfit',sans-serif;font-weight:800;font-size:clamp(36px,5.2vw,64
 .card ul{margin:0 0 20px;padding-left:20px}
 .card li{margin:4px 0}
 .bonus{background:var(--wash);border-left:4px solid var(--ink);border-radius:8px;padding:14px 16px;margin:auto 0 22px;font-size:15px}
-.bonus b{display:block;font-family:'Outfit',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.bonus b{display:block;color:var(--rose);font-family:'Outfit',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
 .btn{display:flex;align-items:center;justify-content:center;padding:16px 24px;border-radius:100px;font:700 15px/1 'Be Vietnam Pro',sans-serif;background:var(--ink);color:#fff;text-decoration:none;text-align:center}
 .btn:hover{opacity:.9}
 .sub{display:block;text-align:center;margin-top:12px;font-size:14px;color:var(--mute)}
@@ -50,14 +50,29 @@ h1{font-family:'Outfit',sans-serif;font-weight:800;font-size:clamp(36px,5.2vw,64
 .explore h3{font-family:'Outfit',sans-serif;font-weight:800;font-size:24px;margin:0 0 8px}
 .explore p{color:var(--mute);margin:0 0 20px}
 .ghost{display:inline-flex;padding:14px 26px;border-radius:100px;border:1.5px solid var(--ink);font-weight:700;text-decoration:none}
-footer{background:var(--ink);color:#fff;text-align:center;padding:28px 20px;font-size:13.5px}
-footer a{color:#fff}
+.nh{font-family:'Be Vietnam Pro',sans-serif;-webkit-font-smoothing:antialiased}.nh a{text-decoration:none;color:inherit}.nh *{box-sizing:border-box}.nh ul{margin:0;padding:0}.nh h5{margin:0}
+.nh .pad{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.nh .tm{font-size:.42em;vertical-align:.6em;font-weight:600;margin-left:1px;opacity:.85}
+.nh .brand{display:flex;flex-direction:column;line-height:1}.nh .brand .ai{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;color:#ff63d8}.nh .brand .moms{font-weight:800}
+.lc{text-transform:none;letter-spacing:.04em}
+.nh .ffoot{background:#060d26;color:rgba(255,255,255,.65);padding-block:72px 40px;font-size:14px}
+.nh .ffoot .grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:2fr 1.3fr 1fr 1fr 1.2fr;gap:32px}
+.nh .ffoot .brand .bm{font-size:30px;color:#fff}
+.nh .ffoot .lead2{font-family:'Outfit',sans-serif;font-weight:800;font-size:20px;color:#fff;line-height:1.2;margin-top:16px}
+.nh .soc{display:flex;gap:12px;margin-top:18px;color:#fff}
+.nh .ffoot h5{font-family:'Outfit',sans-serif;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ff63d8;margin-bottom:14px}
+.nh .ffoot ul{list-style:none;display:grid;gap:9px}
+.nh .ffoot .legal{max-width:1180px;margin:48px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px}
+.nh .ffoot .legal span a{margin-left:18px;text-decoration:underline;text-underline-offset:3px}
+.nh .ffoot .disc{max-width:1180px;margin:18px auto 0;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.4)}
+@media (max-width:1000px){.nh .ffoot .grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.nh .ffoot .grid{grid-template-columns:1fr}}
 @media (max-width:760px){nav .meta{font-size:11.5px;text-align:right;max-width:9.5em}.bonus-note{font-size:13.5px}.cards{grid-template-columns:1fr}.hero{padding:44px 0 28px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="logo" href="/">ai.moms<span class="tm">™</span></a><span class="meta">For The Mom Project community</span></nav>
+<nav><a class="logo" href="/"><span class="ai">ai.</span><span class="moms">moms</span><span class="tm">™</span></a><span class="meta">For The Mom Project community</span></nav>
 <section class="hero">
   <div class="kicker"><span class="b">ai.moms™</span> × The Mom Project · Lived Intelligence</div>
   <h1>Thank you for learning with us. Here’s your next step.</h1>
@@ -92,7 +107,17 @@ footer a{color:#fff}
   <a class="ghost" href="/">Explore aimoms.ai</a>
 </section>
 </div>
-<footer><span style="text-transform:none">ai.moms™</span> · We teach moms how to use AI so they can get their time back and build their dreams · <a href="mailto:hello@aimoms.ai">hello@aimoms.ai</a></footer>
+<div class="nh"><footer class="ffoot pad">
+    <div class="grid">
+      <div><div class="brand"><span class="bm"><span class="ai">ai.</span><span class="moms">moms</span><span class="tm">™</span></span></div><div class="lead2">Retire from<br>Chief Everything Officer™.</div><span class="soc big"><a href="https://www.instagram.com/aimoms.ai/" target="_blank" rel="noopener" aria-label="ai.moms™ on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/ai-moms/" target="_blank" rel="noopener" aria-label="ai.moms™ on LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a></span></div>
+      <div><h5>Learning experiences</h5><ul><li><a href="/foundations">Foundations Course</a></li><li><a href="/top3">Private Session</a></li><li><a href="/experiences">Host an Experience</a></li><li><a href="/membership">The Membership</a></li><li><a href="/corporate">ERG &amp; Corporate Programs</a></li><li><a href="/subscribe">The Edit</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="/community">Community</a></li><li><a href="/science">The Science</a></li><li><a href="/press">Press</a></li><li><a href="/careers">Careers</a></li><li><a href="/your-town">Host or Ambassador</a></li></ul></div>
+      <div><h5>Shop</h5><ul><li><a href="/shop">Shop</a></li></ul></div>
+      <div><h5>Connect</h5><ul><li>hello@aimoms.ai</li><li><a href="https://www.instagram.com/aimoms.ai/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/ai-moms/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/press">Partnerships, Press &amp; Media</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 <span class="lc">ai.moms</span>™ All rights reserved.</span><span><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></span></div>
+    <p class="disc"><span class="lc">ai.moms</span>™ is an educational platform. All content is for informational and educational purposes only and does not constitute professional, legal, financial, medical, or therapeutic advice. Individual results vary. AI tools referenced are third-party products not owned or operated by <span class="lc">ai.moms</span>™. Use of third-party AI tools is at your own risk. Please review our full Terms &amp; Conditions and Privacy Policy before using this site or enrolling in any program.</p>
+  </footer></div>
 <script>
 document.getElementById('buy-foundations').addEventListener('click',function(){try{window.gtag&&gtag('event','begin_checkout',{content_name:'Foundations · The Mom Project'})}catch(x){}try{fbq('track','InitiateCheckout',{content_name:'Foundations · The Mom Project',value:247,currency:'USD'})}catch(x){}});
 document.getElementById('book-top3').addEventListener('click',function(){try{window.gtag&&gtag('event','select_item',{content_name:'Top 3 · The Mom Project'})}catch(x){}});
