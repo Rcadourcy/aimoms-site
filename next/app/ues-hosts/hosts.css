@@ -40,3 +40,4 @@
 .hosts-card dt{font-weight:700}
 .hosts-card dd{margin:0}
 @media (max-width:760px){.hosts-cards{grid-template-columns:1fr}.hosts-card dl{grid-template-columns:1fr;gap:2px}.hosts-card dd{margin-bottom:8px}}
+.hosts-bonus{display:inline-block;margin:10px 0 0;background:#FF63D8;color:#060D26;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}

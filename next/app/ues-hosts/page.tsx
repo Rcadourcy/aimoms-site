@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { isHostAuthed } from '@/lib/host-auth';
-import { loadAttendees, nyTime, SEATS, type Attendee } from '@/lib/ues-jan20';
+import { loadAttendees, nyTime, type Attendee } from '@/lib/ues-jan20';
 import './hosts.css';
 
 export const metadata: Metadata = {
@@ -54,7 +54,7 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
 
       <section className="hosts-stats">
         <div><b>{people.length}</b><span>registered and paid</span></div>
-        <div><b>{Math.max(SEATS - people.length, 0)}</b><span>of {SEATS} seats left</span></div>
+        <div><b>{people.filter((p) => p.bonus).length}</b><span>get a free 30-min private session</span></div>
       </section>
 
       {people.length === 0 && !failed && (
@@ -67,6 +67,7 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
               <h2>{p.name || 'Name not given'}</h2>
               <span className="hosts-when">{nyTime(p.created)}</span>
             </div>
+            {p.bonus && <p className="hosts-bonus">Free 30-min private session · registered by Dec 31</p>}
             <p className="hosts-contact">{p.email}{p.phone ? ` · ${p.phone}` : ''}</p>
             <dl>
               <dt>She is a</dt><dd>{p.who || '—'}</dd>
@@ -78,7 +79,7 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
           </article>
         ))}
       </section>
-      <p className="hosts-foot">Everyone here has registered and paid. Times are New York time.</p>
+      <p className="hosts-foot">Everyone here has registered and paid. Anyone who registered by Dec 31 gets a free 30-minute private session. Times are New York time.</p>
     </main>
   );
 }

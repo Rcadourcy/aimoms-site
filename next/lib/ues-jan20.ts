@@ -7,7 +7,6 @@ import 'server-only';
 import { createServiceClient } from '@/lib/supabase/server';
 
 export const PAYMENT_LINK = 'plink_1Uiz0RQla4s4LgSSaGOjiZnj';
-export const SEATS = 45;
 const HIDDEN_EMAILS = new Set(['raquel@aimoms.ai', 'raquelcadourcy@gmail.com']);
 const HIDDEN_NAMES = new Set(['raquel cadourcy']);
 const WHO: Record<string, string> = { home: 'Mom at home', work: 'Mom at work', biz: 'Mompreneur' };
@@ -16,7 +15,9 @@ const TOOLS: Record<string, string> = { chatgpt: 'ChatGPT', claude: 'Claude', co
 export type Attendee = {
   id: string; created: number; name: string; email: string; phone: string;
   who: string; level: string; tools: string; hope: string; pain: string;
+  bonus: boolean; // registered by Dec 31, 2026 (NY time): gets a free 30-minute private session
 };
+const BONUS_END = Date.parse('2027-01-01T00:00:00-05:00') / 1000;
 
 const str = (v: unknown) => (Array.isArray(v) ? v.filter(Boolean).join(', ') : v == null ? '' : String(v).trim());
 const list = (v: unknown, map: Record<string, string>) =>
@@ -67,6 +68,7 @@ function fromForm(d: Record<string, unknown>, created: number, id: string, fallb
     phone: str(d.ph) || fallback?.phone || '',
     who: list(d.who, WHO), level: str(d.lvl), tools: list(d.tools, TOOLS),
     hope: str(d.hope_to_learn), pain: str(d.pain_point),
+    bonus: str(d.bonus_1on1).toLowerCase().startsWith('yes') || created < BONUS_END,
   };
 }
 
@@ -97,8 +99,8 @@ export async function loadAttendees(): Promise<Attendee[]> {
     .map((s) => {
       const a = people.get(s.email) ?? byName.get(key(s.name));
       return a
-        ? { ...a, id: s.id, created: s.created, name: s.name || a.name, phone: a.phone || s.phone }
-        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '' };
+        ? { ...a, id: s.id, name: s.name || a.name, phone: a.phone || s.phone }
+        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '', bonus: s.created < BONUS_END };
     })
     .sort((a, b) => b.created - a.created);
 }
