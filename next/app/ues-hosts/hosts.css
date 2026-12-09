@@ -29,3 +29,14 @@
   .hosts-row{grid-template-columns:1fr;gap:4px}
   .hosts-head{flex-direction:column}
 }
+.hosts-stats{grid-template-columns:repeat(2,1fr);max-width:560px}
+.hosts-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.hosts-card{background:#FFFFFF;border:1px solid #e2e2df;border-top:6px solid #060D26;border-radius:14px;padding:22px 24px}
+.hosts-card-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.hosts-card h2{font-family:'Outfit',sans-serif;font-size:22px;font-weight:800;margin:0}
+.hosts-when{font-size:13px;color:#565663;white-space:nowrap}
+.hosts-contact{font-size:14px;color:#565663;margin:4px 0 14px;word-break:break-all}
+.hosts-card dl{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;margin:0;font-size:14px}
+.hosts-card dt{font-weight:700}
+.hosts-card dd{margin:0}
+@media (max-width:760px){.hosts-cards{grid-template-columns:1fr}.hosts-card dl{grid-template-columns:1fr;gap:2px}.hosts-card dd{margin-bottom:8px}}

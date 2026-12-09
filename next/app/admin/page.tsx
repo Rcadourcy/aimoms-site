@@ -36,6 +36,7 @@ export default async function AdminPage({
     const { data, error } = await supabase
       .from('submissions')
       .select('id, form_name, email, name, data, created_at')
+      .neq('form_name', 'ues-jan20-sale-alert')
       .order('created_at', { ascending: false })
       .limit(5000);
     if (error) loadError = error.message;
