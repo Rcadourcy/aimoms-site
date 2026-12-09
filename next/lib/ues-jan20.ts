@@ -57,29 +57,48 @@ async function loadRegistrations() {
   return (data ?? []) as { created_at: string; email: string | null; data: Record<string, unknown> }[];
 }
 
-/** Everyone who registered and paid, newest first. */
+const key = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+
+function fromForm(d: Record<string, unknown>, created: number, id: string, fallback?: { name: string; email: string; phone: string }): Attendee {
+  const formName = `${str(d.first_name ?? d.fn)} ${str(d.last_name ?? d.ln)}`.trim();
+  return {
+    id, created,
+    name: formName || fallback?.name || '', email: str(d.email ?? d.em).toLowerCase() || fallback?.email || '',
+    phone: str(d.ph) || fallback?.phone || '',
+    who: list(d.who, WHO), level: str(d.lvl), tools: list(d.tools, TOOLS),
+    hope: str(d.hope_to_learn), pain: str(d.pain_point),
+  };
+}
+
+/**
+ * Everyone who registered and paid, newest first. Registrations come from the site's own
+ * database (like /admin). When the Stripe read key is set, the list is limited to people
+ * Stripe shows as paid; without it, every registration is listed (Raquel: everyone who
+ * registers pays).
+ */
 export async function loadAttendees(): Promise<Attendee[]> {
-  const [sales, regs] = await Promise.all([loadSales(), loadRegistrations().catch(() => [])]);
-  const byEmail = new Map<string, Record<string, unknown>>();
-  const byName = new Map<string, Record<string, unknown>>();
+  const regs = await loadRegistrations();
+  // One entry per person: latest registration wins.
+  const people = new Map<string, Attendee>();
   for (const r of regs) {
     const d = r.data ?? {};
-    const email = str(d.email ?? d.em ?? r.email).toLowerCase();
-    const name = `${str(d.first_name ?? d.fn)} ${str(d.last_name ?? d.ln)}`.toLowerCase().replace(/\s+/g, ' ').trim();
-    if (email) byEmail.set(email, d); // latest registration wins
-    if (name) byName.set(name, d);
+    const a = fromForm(d, Math.floor(new Date(r.created_at).getTime() / 1000), r.created_at, { name: '', email: str(r.email).toLowerCase(), phone: '' });
+    if (hidden(a.email, a.name)) continue;
+    people.set(a.email || key(a.name) || r.created_at, a);
   }
+
+  let sales: Awaited<ReturnType<typeof loadSales>> | null = null;
+  if (process.env.STRIPE_READ_KEY) sales = await loadSales().catch(() => null);
+  if (!sales) return [...people.values()].sort((a, b) => b.created - a.created);
+
+  const byName = new Map([...people.values()].map((a) => [key(a.name), a]));
   return sales
     .filter((s) => !hidden(s.email, s.name))
     .map((s) => {
-      const d = byEmail.get(s.email) ?? byName.get(s.name.toLowerCase().replace(/\s+/g, ' ').trim()) ?? {};
-      const formName = `${str(d.first_name ?? d.fn)} ${str(d.last_name ?? d.ln)}`.trim();
-      return {
-        id: s.id, created: s.created,
-        name: s.name || formName, email: s.email || str(d.email), phone: str(d.ph) || s.phone,
-        who: list(d.who, WHO), level: str(d.lvl), tools: list(d.tools, TOOLS),
-        hope: str(d.hope_to_learn), pain: str(d.pain_point),
-      };
+      const a = people.get(s.email) ?? byName.get(key(s.name));
+      return a
+        ? { ...a, id: s.id, created: s.created, name: s.name || a.name, phone: a.phone || s.phone }
+        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '' };
     })
     .sort((a, b) => b.created - a.created);
 }
