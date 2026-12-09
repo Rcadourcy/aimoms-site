@@ -1,0 +1,31 @@
+.hosts-wrap{max-width:1100px;margin:0 auto;padding:48px 24px 96px;font-family:'Be Vietnam Pro',Arial,sans-serif;color:#060D26}
+.hosts-wrap .lc{text-transform:none}
+.hosts-brand{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#060D26;margin:0 0 8px}
+.hosts-wrap h1{font-family:'Outfit',sans-serif;font-size:40px;font-weight:800;margin:0 0 6px}
+.hosts-sub{font-size:15px;color:#565663;margin:0}
+.hosts-err{background:#FFFFFF;border:2px solid #FF63D8;color:#060D26;padding:12px 16px;border-radius:10px;margin:16px 0}
+.hosts-login{max-width:420px;margin:80px auto;background:#FFFFFF;border:1px solid #e2e2df;border-radius:16px;padding:40px;text-align:center}
+.hosts-login form{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.hosts-login input{font:inherit;font-size:16px;padding:14px 16px;border:1px solid #c9c9cf;border-radius:10px}
+.hosts-login button,.hosts-ghost{font:inherit;font-weight:700;font-size:15px;padding:14px 18px;border-radius:10px;border:0;background:#060D26;color:#FFFFFF;cursor:pointer}
+.hosts-ghost{background:#FFFFFF;color:#060D26;border:1px solid #060D26;padding:10px 16px;font-size:13px}
+.hosts-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:28px}
+.hosts-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+.hosts-stats div{background:#060D26;color:#FFFFFF;border-radius:14px;padding:22px}
+.hosts-stats b{display:block;font-family:'Outfit',sans-serif;font-size:44px;line-height:1}
+.hosts-stats span{font-size:14px;color:#FFFFFF}
+.hosts-table{background:#FFFFFF;border:1px solid #e2e2df;border-radius:14px;overflow:hidden}
+.hosts-row{display:grid;grid-template-columns:1.2fr 1.6fr 1fr 1.2fr 1.3fr;gap:12px;padding:14px 18px;border-top:1px solid #eeeeec;font-size:14px;align-items:center}
+.hosts-th{border-top:0;background:#060D26;color:#FFFFFF;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hosts-name{font-weight:700}
+.hosts-email{word-break:break-all}
+.hosts-paid{font-style:normal;font-weight:700;color:#060D26;background:#FF63D8;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.hosts-pending{font-style:normal;color:#565663}
+.hosts-empty{padding:24px 18px;margin:0;color:#565663}
+.hosts-foot{font-size:13px;color:#565663;margin-top:16px}
+@media (max-width:760px){
+  .hosts-stats{grid-template-columns:repeat(2,1fr)}
+  .hosts-th{display:none}
+  .hosts-row{grid-template-columns:1fr;gap:4px}
+  .hosts-head{flex-direction:column}
+}
