@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import '../app/role.css';
 
-/* Shared layout for the six Careers role/role-detail pages (certified-teacher +
-   five intern pages). All six were the same static HTML template with only the copy
+/* Shared layout for the Careers role/role-detail pages (the
+   intern pages). They were the same static HTML template with only the copy
    differing, so the structure is data-driven here and the copy lives in each page's
    ROLE object. Source <nav>/<footer> dropped — global Header/Footer come from layout. */
 

@@ -31,7 +31,6 @@ const ROUTES = [
   'host-application',
   'out-of-office-waitlist',
   'careers',
-  'certified-teacher',
   'mom-ambassador',
   'social-intern',
   'marketing-intern',
