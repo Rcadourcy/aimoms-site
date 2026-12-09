@@ -1,6 +1,6 @@
 /**
  * Jan 20, 2027 UES breakfast (hosts Vanessa Gad + Noga Cohen Harris).
- * Buyers come from the Jan 20 Stripe Payment Link (read only, never changed); each buyer is
+ * Registrations come from the site database; paid status from Stripe or the paid marks. Each buyer is
  * matched to her registration form answers by email. Raquel's own test sign-ups are hidden.
  */
 import 'server-only';
@@ -76,15 +76,21 @@ function fromForm(d: Record<string, unknown>, created: number, id: string, fallb
   };
 }
 
+async function loadPaidEmails(): Promise<Set<string>> {
+  const { data, error } = await createServiceClient()
+    .from('submissions').select('email, data').eq('form_name', 'ues-jan20-paid').limit(5000);
+  if (error) throw new Error(error.message);
+  return new Set((data ?? []).map((r) => str(r.email ?? (r.data as Record<string, unknown>)?.email).toLowerCase()).filter(Boolean));
+}
+
 /**
- * Everyone who registered and paid, newest first. Registrations come from the site's own
- * database (like /admin). When the Stripe read key is set, the list is limited to people
- * Stripe shows as paid; without it, every registration is listed (Raquel: everyone who
- * registers pays).
+ * started: everyone who filled out the registration form (one card per person).
+ * paid: everyone who finished paying on Stripe. With the Stripe read key this comes straight
+ * from Stripe; without it, from the paid marks the thank-you page and Raquel's Stripe check
+ * save (form ues-jan20-paid).
  */
-export async function loadAttendees(): Promise<Attendee[]> {
+export async function loadAttendees(): Promise<{ started: Attendee[]; paid: Attendee[] }> {
   const regs = await loadRegistrations();
-  // One entry per person: latest registration wins.
   const people = new Map<string, Attendee>();
   for (const r of regs) {
     const d = r.data ?? {};
@@ -92,21 +98,25 @@ export async function loadAttendees(): Promise<Attendee[]> {
     if (hidden(a.email, a.name)) continue;
     people.set(a.email || key(a.name) || r.created_at, a);
   }
+  const started = [...people.values()].sort((a, b) => b.created - a.created);
+  const byName = new Map(started.map((a) => [key(a.name), a]));
 
   let sales: Awaited<ReturnType<typeof loadSales>> | null = null;
   if (process.env.STRIPE_READ_KEY) sales = await loadSales().catch(() => null);
-  if (!sales) return [...people.values()].sort((a, b) => b.created - a.created);
-
-  const byName = new Map([...people.values()].map((a) => [key(a.name), a]));
-  return sales
-    .filter((s) => !hidden(s.email, s.name))
-    .map((s) => {
-      const a = people.get(s.email) ?? byName.get(key(s.name));
-      return a
-        ? { ...a, id: s.id, name: s.name || a.name, phone: a.phone || s.phone, amount: s.amount }
-        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '', amount: s.amount, bonus: s.created < BONUS_END };
-    })
-    .sort((a, b) => b.created - a.created);
+  if (sales) {
+    const paid = sales
+      .filter((s) => !hidden(s.email, s.name))
+      .map((s) => {
+        const a = people.get(s.email) ?? byName.get(key(s.name));
+        return a
+          ? { ...a, id: s.id, name: s.name || a.name, phone: a.phone || s.phone, amount: s.amount }
+          : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '', amount: s.amount, bonus: s.created < BONUS_END };
+      })
+      .sort((a, b) => b.created - a.created);
+    return { started, paid };
+  }
+  const marks = await loadPaidEmails().catch(() => new Set<string>());
+  return { started, paid: started.filter((a) => a.email && marks.has(a.email)) };
 }
 
 export const nyTime = (unix: number) =>

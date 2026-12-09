@@ -28,19 +28,42 @@ function Login({ error }: { error: boolean }) {
   );
 }
 
+function Card({ p, paid }: { p: Attendee; paid: boolean }) {
+  return (
+    <article className={paid ? 'hosts-card' : 'hosts-card hosts-card-open'}>
+      <div className="hosts-card-top">
+        <h2>{p.name || 'Name not given'}</h2>
+        <span className="hosts-when">{nyTime(p.created)}</span>
+      </div>
+      {paid && p.bonus && <p className="hosts-bonus">Free 30-min private session · registered by Dec 31</p>}
+      {!paid && <p className="hosts-open">Filled out the form · hasn’t paid yet</p>}
+      <p className="hosts-contact">{p.email}{p.phone ? ` · ${p.phone}` : ''}</p>
+      <dl>
+        <dt>She is a</dt><dd>{p.who || '—'}</dd>
+        <dt>AI level</dt><dd>{p.level || '—'}</dd>
+        <dt>Tools she uses</dt><dd>{p.tools || '—'}</dd>
+        <dt>Hoping to learn</dt><dd>{p.hope || '—'}</dd>
+        <dt>Wants off her plate</dt><dd>{p.pain || '—'}</dd>
+      </dl>
+    </article>
+  );
+}
+
 export default async function HostsPage({ searchParams }: { searchParams: Promise<{ e?: string }> }) {
   const { e } = await searchParams;
   if (!(await isHostAuthed())) return <Login error={e === '1'} />;
 
-  let people: Attendee[] = [];
+  let started: Attendee[] = [];
+  let paid: Attendee[] = [];
   let failed = false;
   try {
-    people = await loadAttendees();
+    ({ started, paid } = await loadAttendees());
   } catch {
     failed = true;
   }
-
-  const total = people.reduce((sum, p) => sum + p.amount, 0);
+  const paidIds = new Set(paid.map((p) => p.email || p.id));
+  const notPaid = started.filter((p) => !paidIds.has(p.email || p.id));
+  const total = paid.reduce((sum, p) => sum + p.amount, 0);
 
   return (
     <main className="hosts-wrap">
@@ -56,40 +79,29 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
 
       {failed && <p className="hosts-err">We couldn’t load the list just now. Refresh in a minute.</p>}
 
-      <section className="hosts-money">
-        <div><b>{usd(total)}</b><span>total sales</span></div>
-        <div><b>{usd(total * HOST_SHARE)}</b><span>estimated 45% host share</span></div>
-        <p>Your share is 45% of profit, not of total sales. This estimate is 45% of total sales before costs, so the final number will be lower once event costs come out.</p>
+      <section className="hosts-explain">
+        <h2>How registration works</h2>
+        <p>Signing up takes two steps. First, a mom fills out the registration form on our event page. Then she goes to Stripe to pay for her seat.</p>
+        <p><b>Started registration</b> counts everyone who filled out the form. <b>Paid</b> counts everyone who finished paying, and only paid moms are counted in sales. If someone has started but not paid, she may have closed the payment page or gotten interrupted, so a quick, friendly nudge from you can help her finish. 🤍</p>
       </section>
 
-      <section className="hosts-stats">
-        <div><b>{people.length}</b><span>registered and paid</span></div>
-        <div><b>{people.filter((p) => p.bonus).length}</b><span>get a free 30-min private session</span></div>
+      <section className="hosts-stats hosts-stats-4">
+        <div><b>{started.length}</b><span>started registration</span></div>
+        <div><b>{paid.length}</b><span>paid</span></div>
+        <div className="hosts-stat-light"><b>{usd(total)}</b><span>total sales</span></div>
+        <div className="hosts-stat-light"><b>{usd(total * HOST_SHARE)}</b><span>estimated 45% host share</span></div>
       </section>
+      <p className="hosts-note">Your share is 45% of profit, not of total sales. This estimate is 45% of total sales before costs, so the final number will be lower once event costs come out. Moms who paid and registered by Dec 31 get a free 30-minute private session.</p>
 
-      {people.length === 0 && !failed && (
-        <p className="hosts-empty">No one yet. Every mom who registers and pays shows up here.</p>
-      )}
-      <section className="hosts-cards">
-        {people.map((p) => (
-          <article className="hosts-card" key={p.id}>
-            <div className="hosts-card-top">
-              <h2>{p.name || 'Name not given'}</h2>
-              <span className="hosts-when">{nyTime(p.created)}</span>
-            </div>
-            {p.bonus && <p className="hosts-bonus">Free 30-min private session · registered by Dec 31</p>}
-            <p className="hosts-contact">{p.email}{p.phone ? ` · ${p.phone}` : ''}</p>
-            <dl>
-              <dt>She is a</dt><dd>{p.who || '—'}</dd>
-              <dt>AI level</dt><dd>{p.level || '—'}</dd>
-              <dt>Tools she uses</dt><dd>{p.tools || '—'}</dd>
-              <dt>Hoping to learn</dt><dd>{p.hope || '—'}</dd>
-              <dt>Wants off her plate</dt><dd>{p.pain || '—'}</dd>
-            </dl>
-          </article>
-        ))}
-      </section>
-      <p className="hosts-foot">Everyone here has registered and paid. Anyone who registered by Dec 31 gets a free 30-minute private session. Times are New York time.</p>
+      <h2 className="hosts-h2">Paid ({paid.length})</h2>
+      {paid.length === 0 && !failed && <p className="hosts-empty">No payments yet.</p>}
+      <section className="hosts-cards">{paid.map((p) => <Card key={p.id} p={p} paid />)}</section>
+
+      <h2 className="hosts-h2">Started registration, not paid yet ({notPaid.length})</h2>
+      {notPaid.length === 0 && !failed && <p className="hosts-empty">Everyone who started has paid.</p>}
+      <section className="hosts-cards">{notPaid.map((p) => <Card key={p.id} p={p} paid={false} />)}</section>
+
+      <p className="hosts-foot">Times are New York time.</p>
     </main>
   );
 }

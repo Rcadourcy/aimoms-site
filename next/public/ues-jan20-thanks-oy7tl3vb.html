@@ -228,5 +228,6 @@ if(!(new Date()<new Date('2027-01-01T00:00:00-05:00')))document.querySelectorAll
   } else if(consent==='all'){ loadMetaPixel(); }
 })();
 </script>
+<script>try{var e=localStorage.getItem('ues_jan20_email');if(e){fetch('/api/forms/ues-jan20-paid',{method:'POST',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({email:e,source:'thank-you page'}).toString()})}}catch(x){}</script>
 </body>
 </html>

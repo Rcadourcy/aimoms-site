@@ -28,6 +28,9 @@ const ALLOWED_FORMS = new Set([
   'gift-purchase',
   'experience-signup',
   'session-signup',
+  // Jan 20 UES breakfast: marks an email as paid (sent by the thank-you page after Stripe, and by
+  // Raquel's Stripe check). Read by the /ues-hosts dashboard; no notification email.
+  'ues-jan20-paid',
 ]);
 
 // Fields that are never part of the lead payload.
@@ -160,10 +163,12 @@ export async function POST(
     console.error('[forms] Supabase insert threw', form, err);
   }
 
-  try {
-    await sendNotification(form, payload);
-  } catch (err) {
-    console.error('[forms] notification threw', form, err);
+  if (form !== 'ues-jan20-paid') {
+    try {
+      await sendNotification(form, payload);
+    } catch (err) {
+      console.error('[forms] notification threw', form, err);
+    }
   }
 
   return NextResponse.json({ ok: stored }, { status: stored ? 200 : 500 });

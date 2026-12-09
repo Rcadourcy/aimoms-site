@@ -691,6 +691,7 @@ f.addEventListener('submit',e=>{
   if(!fn||!f.ln.value.trim()){err.textContent='Add your first and last name so we can put you on the list.';return}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='Enter an email like name@example.com so we can send your details.';return}
   err.textContent='';
+  try{localStorage.setItem('ues_jan20_email',em.toLowerCase())}catch(x){}
   const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='One moment…';
   const fd=new FormData(f);fd.append('form-name','experience-signup');fd.append('event',EVENT);
   fd.append('first_name',fn);fd.append('last_name',f.ln.value.trim());fd.append('email',em);
