@@ -15,8 +15,11 @@ const TOOLS: Record<string, string> = { chatgpt: 'ChatGPT', claude: 'Claude', co
 export type Attendee = {
   id: string; created: number; name: string; email: string; phone: string;
   who: string; level: string; tools: string; hope: string; pain: string;
+  amount: number; // dollars paid: from Stripe when the key is set, else the $265 ticket price
   bonus: boolean; // registered by Dec 31, 2026 (NY time): gets a free 30-minute private session
 };
+export const TICKET_PRICE = 265;
+export const HOST_SHARE = 0.45; // of profit, not gross sales
 const BONUS_END = Date.parse('2027-01-01T00:00:00-05:00') / 1000;
 
 const str = (v: unknown) => (Array.isArray(v) ? v.filter(Boolean).join(', ') : v == null ? '' : String(v).trim());
@@ -26,7 +29,7 @@ const hidden = (email: string, name: string) =>
   HIDDEN_EMAILS.has(email.toLowerCase()) || HIDDEN_NAMES.has(name.toLowerCase().trim());
 
 async function loadSales() {
-  const out: { id: string; created: number; email: string; name: string; phone: string }[] = [];
+  const out: { id: string; created: number; email: string; name: string; phone: string; amount: number }[] = [];
   let after = '';
   for (let page = 0; page < 10; page++) {
     const res = await fetch(
@@ -38,7 +41,7 @@ async function loadSales() {
     for (const s of page_.data) {
       if (s.payment_status !== 'paid' && s.payment_status !== 'no_payment_required') continue;
       const d = s.customer_details ?? {};
-      out.push({ id: s.id, created: s.created, email: str(d.email).toLowerCase(), name: str(d.individual_name ?? d.name), phone: str(d.phone) });
+      out.push({ id: s.id, created: s.created, email: str(d.email).toLowerCase(), name: str(d.individual_name ?? d.name), phone: str(d.phone), amount: (s.amount_total ?? 0) / 100 });
     }
     if (!page_.has_more) break;
     after = `&starting_after=${page_.data[page_.data.length - 1].id}`;
@@ -68,6 +71,7 @@ function fromForm(d: Record<string, unknown>, created: number, id: string, fallb
     phone: str(d.ph) || fallback?.phone || '',
     who: list(d.who, WHO), level: str(d.lvl), tools: list(d.tools, TOOLS),
     hope: str(d.hope_to_learn), pain: str(d.pain_point),
+    amount: TICKET_PRICE,
     bonus: str(d.bonus_1on1).toLowerCase().startsWith('yes') || created < BONUS_END,
   };
 }
@@ -99,8 +103,8 @@ export async function loadAttendees(): Promise<Attendee[]> {
     .map((s) => {
       const a = people.get(s.email) ?? byName.get(key(s.name));
       return a
-        ? { ...a, id: s.id, name: s.name || a.name, phone: a.phone || s.phone }
-        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '', bonus: s.created < BONUS_END };
+        ? { ...a, id: s.id, name: s.name || a.name, phone: a.phone || s.phone, amount: s.amount }
+        : { id: s.id, created: s.created, name: s.name, email: s.email, phone: s.phone, who: '', level: '', tools: '', hope: '', pain: '', amount: s.amount, bonus: s.created < BONUS_END };
     })
     .sort((a, b) => b.created - a.created);
 }

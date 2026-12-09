@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { isHostAuthed } from '@/lib/host-auth';
-import { loadAttendees, nyTime, type Attendee } from '@/lib/ues-jan20';
+import { loadAttendees, nyTime, HOST_SHARE, type Attendee } from '@/lib/ues-jan20';
 import './hosts.css';
 
 export const metadata: Metadata = {
@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 export const dynamic = 'force-dynamic';
+
+const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 
 function Login({ error }: { error: boolean }) {
   return (
@@ -38,6 +40,8 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
     failed = true;
   }
 
+  const total = people.reduce((sum, p) => sum + p.amount, 0);
+
   return (
     <main className="hosts-wrap">
       <meta httpEquiv="refresh" content="60" />
@@ -51,6 +55,12 @@ export default async function HostsPage({ searchParams }: { searchParams: Promis
       </header>
 
       {failed && <p className="hosts-err">We couldn’t load the list just now. Refresh in a minute.</p>}
+
+      <section className="hosts-money">
+        <div><b>{usd(total)}</b><span>total sales</span></div>
+        <div><b>{usd(total * HOST_SHARE)}</b><span>estimated 45% host share</span></div>
+        <p>Your share is 45% of profit, not of total sales. This estimate is 45% of total sales before costs, so the final number will be lower once event costs come out.</p>
+      </section>
 
       <section className="hosts-stats">
         <div><b>{people.length}</b><span>registered and paid</span></div>
