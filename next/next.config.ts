@@ -74,6 +74,7 @@ const nextConfig: NextConfig = {
         { source: '/build-aime', destination: '/build-aime.html' },
         { source: '/build-aime-thank-you', destination: '/build-aime-thank-you.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
+        { source: '/assistant-builder', destination: '/assistant-builder.html' },
         { source: '/experiences', destination: '/experiences-v2.html' },
         { source: '/your-town', destination: '/your-town.html' },
         { source: '/claude-duet', destination: '/claude-duet.html' },
