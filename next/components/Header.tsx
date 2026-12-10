@@ -22,7 +22,7 @@ const TOP_LINKS: { href: string; label: string; sub?: string }[] = [
   { href: '/build-aime', label: 'BUILD AIME' },
   { href: '/foundations', label: 'FOUNDATIONS COURSE' },
   { href: '/nyc', label: 'IN PERSON' },
-  { href: '/top3', label: 'PRIVATE SESSION' },
+  { href: '/ai-coaching-for-moms', label: 'PRIVATE SESSION' },
   { href: '/theaim', label: 'THE AIM' },
 ];
 

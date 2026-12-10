@@ -115,7 +115,7 @@ export default function ShopPage() {
               <p className="product-desc">90 minutes with us, on Zoom or in person in NYC. Bring your 3 biggest headaches or wishes, and we get them done together.</p>
               <div className="product-foot">
                 <span className="product-price">$500</span>
-                <a href="/top3" className="btn btn-pink">Pick Your Time</a>
+                <a href="/ai-coaching-for-moms" className="btn btn-pink">Pick Your Time</a>
               </div>
             </div>
 

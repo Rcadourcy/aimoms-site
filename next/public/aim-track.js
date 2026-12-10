@@ -71,7 +71,7 @@
     if (el.closest('section.nl')) return 'newsletter';
     return 'inline';
   }
-  var CTA = { '/build-aime': 'build_aime', '/top3': 'top3', '/foundations': 'foundations', '/prompt-library': 'prompt_library', '/membership': 'membership', '/experiences': 'experiences', '/nyc': 'nyc', '/skill-guide': 'skill_guide', '/community': 'community' };
+  var CTA = { '/build-aime': 'build_aime', '/top3': 'top3', '/ai-coaching-for-moms': 'top3', '/foundations': 'foundations', '/prompt-library': 'prompt_library', '/membership': 'membership', '/experiences': 'experiences', '/nyc': 'nyc', '/skill-guide': 'skill_guide', '/community': 'community' };
 
   // ---- Clicks (one delegated listener) ----
   d.addEventListener('click', function (e) {

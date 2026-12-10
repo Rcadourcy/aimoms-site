@@ -30,10 +30,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/tmp-lived-intelligence', destination: '/themomproject-deck', permanent: false },
-      { source: '/off-your-plate', destination: '/oneononeaicoachingformoms', permanent: false },
-      // Dec 10: the private session page's main address is now /oneononeaicoachingformoms; old links keep working
-      { source: '/top3', destination: '/oneononeaicoachingformoms', permanent: false },
-      { source: '/top3.html', destination: '/oneononeaicoachingformoms', permanent: false },
+      { source: '/off-your-plate', destination: '/ai-coaching-for-moms', permanent: false },
+      // Dec 10: the private session page's main address is /ai-coaching-for-moms (readable for people + search); every old address forwards there
+      { source: '/oneononeaicoachingformoms', destination: '/ai-coaching-for-moms', permanent: true },
+      { source: '/top3', destination: '/ai-coaching-for-moms', permanent: true },
+      { source: '/top3.html', destination: '/ai-coaching-for-moms', permanent: true },
       // Dec 3: no monthly virtual workshop anymore; old links go to Foundations.
       { source: '/workshop', destination: '/foundations', permanent: false },
       { source: '/workshop.html', destination: '/foundations', permanent: false },
@@ -64,7 +65,7 @@ const nextConfig: NextConfig = {
         { source: '/aimomsues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues-jan20-thanks-oy7tl3vb', destination: '/ues-jan20-thanks-oy7tl3vb.html' },
-        { source: '/oneononeaicoachingformoms', destination: '/top3.html' },
+        { source: '/ai-coaching-for-moms', destination: '/top3.html' },
         // Private, unlisted (The Mom Project webinar). Not in sitemap or any nav/footer.
         { source: '/themomproject', destination: '/themomproject.html' },
         { source: '/TheMomProject', destination: '/themomproject.html' },
