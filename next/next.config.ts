@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
   // Old page addresses that now live elsewhere. The quiz is on the homepage.
   async redirects() {
     return [
+      { source: '/tmp-lived-intelligence', destination: '/themomproject-deck', permanent: false },
       { source: '/off-your-plate', destination: '/top3', permanent: false },
       // Dec 3: no monthly virtual workshop anymore; old links go to Foundations.
       { source: '/workshop', destination: '/foundations', permanent: false },
@@ -79,7 +80,7 @@ const nextConfig: NextConfig = {
         { source: '/erg-workshop', destination: '/erg-workshop.html' },
         // Public ERG deck for LinkedIn (no pricing, no brand partners).
         { source: '/erg', destination: '/erg.html' },
-        { source: '/tmp-lived-intelligence', destination: '/tmp-lived-intelligence.html' },
+        { source: '/themomproject-deck', destination: '/themomproject-deck.html' },
         { source: '/theaim', destination: '/editorial/index.html' },
         { source: '/theaim/:slug([a-z0-9-]+)', destination: '/editorial/:slug.html' },
       ],
