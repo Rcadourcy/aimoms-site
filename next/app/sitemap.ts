@@ -11,7 +11,7 @@ const ROUTES = [
   '',
   'foundations',
   'build-aime',
-  'top3',
+  'oneononeaicoachingformoms',
   'skill-guide',
   'your-town',
   'membership',
