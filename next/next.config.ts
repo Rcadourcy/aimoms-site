@@ -30,7 +30,10 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/tmp-lived-intelligence', destination: '/themomproject-deck', permanent: false },
-      { source: '/off-your-plate', destination: '/top3', permanent: false },
+      { source: '/off-your-plate', destination: '/oneononeaicoachingformoms', permanent: false },
+      // Dec 10: the private session page's main address is now /oneononeaicoachingformoms; old links keep working
+      { source: '/top3', destination: '/oneononeaicoachingformoms', permanent: false },
+      { source: '/top3.html', destination: '/oneononeaicoachingformoms', permanent: false },
       // Dec 3: no monthly virtual workshop anymore; old links go to Foundations.
       { source: '/workshop', destination: '/foundations', permanent: false },
       { source: '/workshop.html', destination: '/foundations', permanent: false },
@@ -61,7 +64,7 @@ const nextConfig: NextConfig = {
         { source: '/aimomsues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues', destination: '/ues-jan20-fgs5eu.html' },
         { source: '/ues-jan20-thanks-oy7tl3vb', destination: '/ues-jan20-thanks-oy7tl3vb.html' },
-        { source: '/top3', destination: '/top3.html' },
+        { source: '/oneononeaicoachingformoms', destination: '/top3.html' },
         // Private, unlisted (The Mom Project webinar). Not in sitemap or any nav/footer.
         { source: '/themomproject', destination: '/themomproject.html' },
         { source: '/TheMomProject', destination: '/themomproject.html' },
