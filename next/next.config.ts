@@ -47,6 +47,8 @@ const nextConfig: NextConfig = {
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
+      // Dec 13: "Course login" (bottom of the menu) opens the current Foundations course. Switch to 2.0 at the January launch.
+      { source: '/course-login', destination: 'https://aimomsfoundationscourse.netlify.app', permanent: false },
       { source: '/article', destination: '/theaim', permanent: true },
       { source: '/article.html', destination: '/theaim', permanent: true },
       { source: '/editorial.html', destination: '/theaim', permanent: true },
@@ -86,6 +88,9 @@ const nextConfig: NextConfig = {
         // Public ERG deck for LinkedIn (no pricing, no brand partners).
         { source: '/erg', destination: '/erg.html' },
         { source: '/themomproject-deck', destination: '/themomproject-deck.html' },
+        // Dec 13: Foundations 2.0 review copy. Hidden, password protected (Basic Auth on the Netlify host), noindex.
+        { source: '/foundations-2', destination: 'https://aimoms-foundations2-preview.netlify.app/' },
+        { source: '/foundations-2/:path*', destination: 'https://aimoms-foundations2-preview.netlify.app/:path*' },
         { source: '/theaim', destination: '/editorial/index.html' },
         { source: '/theaim/:slug([a-z0-9-]+)', destination: '/editorial/:slug.html' },
       ],
