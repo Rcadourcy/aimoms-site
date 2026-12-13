@@ -253,3 +253,13 @@ NEXT STEP:
   with the workshop page and nobody noticed until Raquel spotted it on mobile). Also still pending: fix WorkshopRegisterForm InitiateCheckout
   content_name leftover ("Foundations - Form Complete"); run cutover STEP 5b; Raquel to
   set a real ADMIN_PASSWORD in Vercel (currently TEMP 1234).
+
+## Session — 2026-12-13 (pending: build from Instagram reel)
+- Raquel shared an Instagram reel (instagram.com/reel/Dg1pTRVA6Jj) and asked to "build it all."
+  Couldn't view it: instagram.com is blocked by the session network and reels are login-walled.
+- No code changed this session. (Also answered a general tax question: shooting-club dues are
+  generally non-deductible under IRC §274(a)(3).)
+NEXT STEP:
+- Raquel to bring the reel's content tomorrow: upload the video file, paste the caption, or
+  attach screenshots. Then identify what it builds and build it end to end. If it adds a new
+  page/feature to aimoms.ai, confirm with Raquel before it goes live (CLAUDE.md non-negotiable).
