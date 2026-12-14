@@ -31,6 +31,8 @@ const ALLOWED_FORMS = new Set([
   // Jan 20 UES breakfast: marks an email as paid (sent by the thank-you page after Stripe, and by
   // Raquel's Stripe check). Read by the /ues-hosts dashboard; no notification email.
   'ues-jan20-paid',
+  // Dec 14: the survey built into the Foundations course (2.0). Shows as its own tab in /admin.
+  'course-survey',
 ]);
 
 // Fields that are never part of the lead payload.

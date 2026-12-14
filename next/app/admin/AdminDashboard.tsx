@@ -31,6 +31,30 @@ const FORM_LABELS: Record<string, string> = {
   press: 'Press',
   'self-purchase': 'Article — Buy Course',
   'gift-purchase': 'Article — Gift Course',
+  'course-survey': 'Course Survey',
+};
+
+// Readable names for the Course Survey answers (keys sent by the course's built-in survey).
+const FIELD_LABELS: Record<string, string> = {
+  moms: 'Which mom',
+  finished: 'Finished',
+  stopped_why: 'What got in the way',
+  modules: 'Most helpful modules',
+  walkthroughs: 'Walkthroughs',
+  pace: 'Pace',
+  missed: 'What we missed',
+  built: 'Built / learned that saves the most time',
+  aha: 'Aha moment',
+  time_saved: 'Time saved / week',
+  confidence: 'Confidence with Claude',
+  nps: 'Recommend (0–10)',
+  tell_friend: 'Would tell a mom friend',
+  share_ok: 'OK to share words',
+  help_share: 'Would help share',
+  next: 'Wants next',
+  keep: 'Keep',
+  change: 'Change / add',
+  birthday: 'Birthday',
 };
 
 function labelFor(form: string): string {
@@ -67,7 +91,7 @@ function displayName(r: Submission): string {
 function detailPairs(r: Submission): Array<[string, string]> {
   return Object.entries(r.data ?? {})
     .filter(([k]) => !HIDDEN_DETAIL_KEYS.has(k))
-    .map(([k, v]) => [k, Array.isArray(v) ? v.join(', ') : String(v ?? '')] as [string, string])
+    .map(([k, v]) => [FIELD_LABELS[k] ?? k, Array.isArray(v) ? v.join(', ') : String(v ?? '')] as [string, string])
     .filter(([, v]) => v !== '');
 }
 
