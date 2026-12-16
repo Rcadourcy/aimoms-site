@@ -85,6 +85,8 @@ const nextConfig: NextConfig = {
         { source: '/membership', destination: '/membership-v2.html' },
         // Hidden ERG pitch deck for corporate outreach emails (noindex, not linked from the site).
         { source: '/erg-workshop', destination: '/erg-workshop.html' },
+        // Dec 16: Copilot version of the ERG deck for LVMH (Louise). Private, unlisted.
+        { source: '/erg-workshop-copilot', destination: '/erg-workshop-copilot.html' },
         // Public ERG deck for LinkedIn (no pricing, no brand partners).
         { source: '/erg', destination: '/erg.html' },
         { source: '/themomproject-deck', destination: '/themomproject-deck.html' },
