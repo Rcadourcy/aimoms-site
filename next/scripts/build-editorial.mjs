@@ -25,8 +25,11 @@ const NAV = cut(SG, '<nav class="s-nav pad">', '</nav>')
   // Nov 13 (Raquel): The AIM sits after Private Session, where Membership was; Membership stays in the hamburger menu.
   .replace(/<a class="tnl"[^>]*href="\/(?:editorial|theaim)">The AIM<\/a>/g, '').replace(/<a href="\/(?:editorial|theaim)">The AIM<\/a>/g, '')
   .replace('<a class="tnl" href="/membership">Membership</a>', '')
-  .replace('<a class="tnl" href="/top3">Private Session</a>', '<a class="tnl" href="/top3">Private Session</a><a class="tnl on" href="/editorial">The AIM</a>')
-  .replace('<a href="/membership">Membership</a>', '<a href="/editorial">The AIM</a><a href="/membership">Membership</a>');
+  // Dec 18: match Private Session by its text, not its href (it moved from /top3 to /ai-coaching-for-moms),
+  // so The AIM always goes back in right after it. Fail the build rather than ship a menu without The AIM.
+  .replace(/(<a class="tnl"[^>]*>Private Session<\/a>)/, '$1<a class="tnl on" href="/editorial">The AIM</a>')
+  .replace(/(<a href="[^"]*">Private Session<\/a>)/, '$1<a href="/editorial">The AIM</a>');
+if ((NAV.match(/>The AIM<\/a>/g) || []).length !== 2) throw new Error('build-editorial: could not place The AIM in the site menu (check the Private Session links in skill-guide.html)');
 const FOOTER = cut(SG, '<footer class="ffoot pad">', '</footer>');
 const FBQ_STUB = cut(SG, '<script>\nwindow._fbqQueue', '</script>');
 const PIXEL = cut(SG, '<script>\n(function(){\n  function loadMetaPixel', '</script>');
