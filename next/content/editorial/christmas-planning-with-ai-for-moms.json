@@ -22,7 +22,7 @@
     "**Start with the Christmas countdown prompt.** Tell Claude what’s left to buy, wrap, cook and pack, and how much time you have each day, and Claude builds a day-by-day plan to Christmas morning.",
     "**Put the ordering deadline at the top.** Ask Claude to check each store’s last day to order, then confirm it on the store’s site.",
     "**Wrap in short sessions, not one marathon.** One wrapping station and a simple tracker keep it moving.",
-    "**Hosting? Reuse the Thanksgiving Method.** Change the date, and the Thanksgiving Method plans Christmas dinner the same way.",
+    "**Hosting? Plan dinner back from serving time.** Give Claude your headcount and the time you want to eat, and it builds the menu, shopping list and oven schedule.",
     "**Put one small thing for you on every day.** The Christmas countdown prompt builds that in."
   ],
   "jumpLinks": true,
@@ -174,7 +174,7 @@
     },
     {
       "type": "p",
-      "text": "If you’re hosting, the ai.moms™ Thanksgiving Method works for Christmas dinner too. Change the date in [the Thanksgiving prompt](/editorial/thanksgiving-planning-with-ai-for-moms), and the Thanksgiving Method will plan the guest list, the menu and quantities, the shopping, the oven schedule and the day-of timeline. For the timeline alone, our [menu and cooking timeline guide](/editorial/ai-thanksgiving-menu-timeline-grocery-list) shows how to work back from serving time."
+      "text": "If you’re hosting, ask Claude to plan Christmas dinner back from the time you want to eat. Give it your headcount, any allergies and how many hours you have to cook, and it builds the guest list, the menu and quantities, the shopping list, the oven schedule and a day-of timeline around them."
     },
     {
       "type": "h2",
@@ -278,8 +278,6 @@
     "metaDescription": "Copy one free AI prompt and get the week before Christmas planned day by day: gifts left to buy, wrapping, dinner and travel, sized to the time you have.",
     "slugPath": "/editorial/christmas-planning-with-ai-for-moms",
     "internalLinks": [
-      "aimoms.ai/editorial/thanksgiving-planning-with-ai-for-moms (hosting)",
-      "aimoms.ai/editorial/ai-thanksgiving-menu-timeline-grocery-list (hosting)",
       "aimoms.ai/editorial/ai-travel-prompts-for-moms (travel)",
       "aimoms.ai/editorial/winter-break-planning-with-ai-for-moms (end)",
       "aimoms.ai/editorial/ai-prompts-for-moms-holiday-gifts (closing)",

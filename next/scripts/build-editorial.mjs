@@ -520,7 +520,7 @@ q.addEventListener('input',run);var u=new URLSearchParams(location.search).get('
 const files = fs.readdirSync(SRC).filter((f) => f.endsWith('.json') && !f.startsWith('_'));
 const cfg0 = JSON.parse(fs.readFileSync(path.join(SRC, '_index.json'), 'utf8'));
 const loaded = files.map((f) => JSON.parse(fs.readFileSync(path.join(SRC, f), 'utf8')))
-  .filter((a) => !a.archived && (LAUNCH ? (cfg0.launch || []).includes(a.slug) : (ALL || a.status !== 'draft')));
+  .filter((a) => !a.archived && !(cfg0.archived || []).includes(a.slug) && (LAUNCH ? (cfg0.launch || []).includes(a.slug) : (ALL || a.status !== 'draft')));
 // Mockups get a page for review but stay out of the home page, section pages and Keep reading.
 const list = loaded.filter((a) => !a.mockup);
 // Every section keeps its tab and page; a section with no live articles yet says they're coming soon.
