@@ -29,7 +29,7 @@ export default function TermsPage() {
       <div className="legal-head">
         <Link href="/" className="back-link">&larr; Back to Home</Link>
         <h1>Terms &amp; Conditions.</h1>
-        <p className="head-date">Last updated: November 2026</p>
+        <p className="head-date">Last updated: December 2026</p>
       </div>
 
       <section className="legal-section">
@@ -37,7 +37,7 @@ export default function TermsPage() {
           <Link href="/" className="btn-navy">&larr; Back to Home</Link>
 
           <h1>TERMS &amp; CONDITIONS</h1>
-          <p className="last-updated">Last Updated: November 5, 2026</p>
+          <p className="last-updated">Last Updated: December 20, 2026</p>
 
           <p>Welcome to ai moms&trade;. By purchasing, enrolling in, or participating in any of our programs, services, or experiences (&ldquo;Services&rdquo;), you agree to these Terms &amp; Conditions. Please read them carefully.</p>
 
@@ -86,7 +86,7 @@ export default function TermsPage() {
           <p><strong>No refunds after accessing program content or attending a live session.</strong> All sales are final once you have engaged with the material.</p>
 
           <h3>Top 3 Private Sessions:</h3>
-          <p>We will talk through your top 3 with you and agree on what done looks like for each one. If they are not done, or started and far enough along that you feel confident finishing them, email <a href="mailto:hello@aimoms.ai">hello@aimoms.ai</a> within 7 days of your session and we will refund your session fee in full. This guarantee applies to Top 3 Sessions and takes priority over the no-refund terms above and Section 10 for those sessions. To reschedule, reply to your confirmation email at least 24 hours before your session.</p>
+          <p>We will talk through your top 3 with you and agree on what done looks like for each one. If they are not done, or started and far enough along that you feel confident finishing them, email <a href="mailto:hello@aimoms.ai">hello@aimoms.ai</a> within 7 days of your session and we will refund your session fee in full. If you choose to use your session for the foundations instead and you do not leave feeling up to speed, email us within the same 7 days and we will refund your session fee in full. This guarantee applies to Top 3 Sessions and takes priority over the no-refund terms above and Section 10 for those sessions. To reschedule, reply to your confirmation email at least 24 hours before your session.</p>
 
           <h3>In-Person Experiences:</h3>
           <p>Refund and cancellation policies for in-person events may vary and will be communicated at the time of registration. In general, refunds for in-person events must be requested at least 14 days before the event date.</p>
@@ -226,7 +226,7 @@ export default function TermsPage() {
 
           <p style={{ marginTop: 30 }}><strong>By purchasing, enrolling in, or participating in any ai moms&trade; program or service, you acknowledge that you have read, understood, and agree to be bound by these Terms &amp; Conditions.</strong></p>
 
-          <p style={{ marginTop: 40, textAlign: 'center' }}><em>Last Updated: November 5, 2026</em></p>
+          <p style={{ marginTop: 40, textAlign: 'center' }}><em>Last Updated: December 20, 2026</em></p>
 
           <div className="end-cta"><Link href="/" className="btn-navy">Back to Home</Link></div>
         </div>

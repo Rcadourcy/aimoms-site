@@ -112,7 +112,7 @@ export default function ShopPage() {
             <div className="product-card">
               <span className="cat">Private session</span>
               <h3>The Top 3 Session</h3>
-              <p className="product-desc">90 minutes with us, on Zoom or in person in NYC. Bring your 3 biggest headaches or wishes, and we get them done together.</p>
+              <p className="product-desc">90 minutes, one on one, on Zoom or in person in NYC. Get up to speed on the foundations, or bring your biggest pain points or wishes and we’ll get them done.</p>
               <div className="product-foot">
                 <span className="product-price">$500</span>
                 <a href="/ai-coaching-for-moms" className="btn btn-pink">Pick Your Time</a>
