@@ -569,7 +569,7 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 .s-nav .inner{position:relative}
 .mmenu{position:absolute;left:0;right:0;top:100%;background:#060d26;padding:4px max(24px,env(safe-area-inset-left,0px)) 14px;z-index:70;box-shadow:0 18px 30px -18px rgba(0,0,0,.5)}
 </style>
-<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"></head>
+<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"><style>.sendbox{margin-top:18px;padding-top:18px;border-top:1px solid var(--g200)}.sendbox p{margin-bottom:10px}.sendform{display:flex;gap:10px;flex-wrap:wrap}.sendform input{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--g200);border-radius:10px;font:inherit;font-size:16px}.sendform .btn{padding:14px 24px;font-size:15px;background:#060D26;border-color:#060D26;color:#fff;box-shadow:none}.sendmsg{font-weight:600;color:var(--navy)}</style></head>
 <body>
 <div class="site" id="site" data-v="today">
 <nav class="s-nav pad"><div class="inner">
@@ -585,10 +585,14 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 <section class="pad" style="padding-bottom:40px"><div class="wrap narrow">
   <div class="need"><div><b>Claude on your computer</b><span>The desktop app or claude.ai in your browser.</span></div><div><b>About an hour</b><span>For Aime's family interview. Pause any time.</span></div><div><b>Optional: Calendar + Gmail</b><span>Connect them for the daily brief and weekly plan.</span></div></div>
   <div style="display:grid;gap:16px">
-    <div class="st" style="border-color:var(--navy)"><div class="n">1</div><div class="when">Arrives by email · two minutes to add</div><h3>Get your ai.moms™ plugin, then add it to Claude</h3>
-      <p><b>Check your email.</b> We'll share the ai.moms™ plugin with you from Google Drive shortly. Open the link while signed in with the email you used at checkout. Google Drive will show what's inside the file (a skills folder and two documents). Don't click into those. Click the <b>download arrow in the top-left corner</b> (or File → Download) to get one file called <b>ai-moms.plugin</b>. Then in Claude go to:</p>
+    <div class="st" style="border-color:var(--navy)"><div class="n">1</div><div class="when">Right now · two minutes to add</div><h3>Download your ai.moms™ plugin, then add it to Claude</h3>
+      <div style="margin:4px 0 18px"><a class="btn" href="/downloads/ai-moms-a2eb25373c12.plugin" download="ai-moms.plugin">Download My Plugin</a></div>
+      <p>You'll get one file called <b>ai-moms.plugin</b>. Then in Claude go to:</p>
       <div class="path"><span>Customize</span>→<span>Plugins</span>→<span>+</span>→<span>Add plugin</span>→<span>Choose the file</span></div>
-      <div class="warn">⚠️ <b>Don't unzip it.</b> Upload the file exactly as it downloaded. It goes in whole.</div></div>
+      <div class="warn">⚠️ <b>Don't unzip it.</b> Upload the file exactly as it downloaded. It goes in whole.</div>
+      <div class="sendbox"><p><b>Send it to your inbox too,</b> so you have the download and these steps if you lose this page.</p>
+        <form id="aimeSend" class="sendform"><input type="email" required placeholder="your@email.com" aria-label="Your email"><button type="submit" class="btn">Email Me My Link</button></form>
+        <p class="sendmsg" id="aimeMsg" hidden></p></div></div>
     <div class="st"><div class="n">2</div><div class="when">About an hour · pause any time</div><h3>Meet Aime</h3>
       <p>Create a new project in Claude and name it <b>Aime, Chief Everything Officer</b>. Open a new chat inside it and type:</p>
       <div><span class="cmd"><code>/aimoms-start</code><button type="button">Copy</button></span></div>
@@ -664,6 +668,16 @@ document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',(
     document.body.appendChild(cb);
   } else if(consent==='all'){ loadMetaPixel(); }
 })();
+</script>
+<script>
+(function(){var f=document.getElementById('aimeSend');if(!f)return;var m=document.getElementById('aimeMsg');
+function say(h){m.innerHTML=h;m.hidden=false;}
+f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button'),em=f.querySelector('input').value.trim();b.disabled=true;b.textContent='Sending';
+// Straight from her browser: Kit quarantines repeat sign-ups coming from one server address.
+fetch('https://app.kit.com/forms/10361525/subscriptions',{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams({email_address:em})}).then(function(r){return r.json()}).then(function(d){
+if(d.status==='quarantined'&&d.url){say('One quick step: <a href="'+encodeURI(d.url)+'" target="_blank" rel="noopener noreferrer">tap here to confirm you\'re a person</a>, and your link will be on its way.');f.hidden=true;}
+else if(d.status==='success'){say('Sent. Check your inbox for your plugin link, and your spam folder if it isn\'t there in a few minutes.');f.hidden=true;}
+else throw 0;}).catch(function(){b.disabled=false;b.textContent='Email Me My Link';say('That didn\'t go through. Email hello@aimoms.ai and we\'ll send it to you.');});});})();
 </script>
 </body>
 </html>

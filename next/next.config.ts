@@ -79,6 +79,8 @@ const nextConfig: NextConfig = {
         { source: '/foundations', destination: '/foundations-v2.html' },
         { source: '/build-aime', destination: '/build-aime.html' },
         { source: '/build-aime-thank-you', destination: '/build-aime-thank-you.html' },
+        // Private, unlisted: the button in the Build Aime delivery email (Kit form 10361525) lands here.
+        { source: '/aime-plugin/7c4e19a2b05d', destination: '/aime-plugin-7c4e19a2b05d.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
         { source: '/experiences', destination: '/experiences-v2.html' },
