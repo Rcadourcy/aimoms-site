@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai.moms//Jan 20 breakfast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ues-jan20-2027@aimoms.ai
+DTSTAMP:20261220T210000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T170000Z
+SUMMARY:ai.moms™ breakfast · Upper East Side
+LOCATION:Private residence\, Upper East Side\, New York (address by email)
+DESCRIPTION:Arrival 9:00am\, session starts 9:30am. Bring your laptop and charger. Hosted by Vanessa Gad & Noga Cohen Harris. Questions? hello@aimoms.ai
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:ai.moms™ breakfast tomorrow at 9:00am
+END:VALARM
+END:VEVENT
+END:VCALENDAR
