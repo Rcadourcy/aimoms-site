@@ -263,7 +263,7 @@ section,.nh .s-nav{position:relative}
 /* Pink underline accent replaces the serif (Raquel, Nov 19, 2026) */
 .italic-accent,.serif-accent,.serif,h1 .accent,h2 .accent,h3 .accent,h1 .ia,h2 .ia,h1 em,h2 em,h1 i,h2 i{font-family:inherit!important;font-style:normal!important;font-weight:inherit!important;color:inherit!important;letter-spacing:inherit!important;text-decoration:underline!important;text-decoration-color:#FF63D8!important;text-decoration-thickness:.28em!important;text-underline-offset:-.12em!important;text-decoration-skip-ink:none!important}
 </style>
-<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"></head>
+<style>/* Tighter logo (Nov 19, 2026) */.brand .bm,.bm{letter-spacing:-.04em}.brand .bm .tm,.bm .tm{letter-spacing:0}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&display=swap"><style>.earlybonus{margin-top:16px;font-size:15px;line-height:1.5;border-left:4px solid #FF63D8;padding:2px 0 2px 12px;max-width:34em}</style></head>
 <body>
 <div class="nh stick"><nav class="s-nav pad"><div class="inner">
     <a class="brand" href="/" style="color:inherit"><span class="bm"><span class="ai">ai.</span><span class="moms">moms</span><span class="tm">™</span></span><span class="tag">Retire from Chief Everything Officer™.</span></a>
@@ -285,6 +285,7 @@ section,.nh .s-nav{position:relative}
         <div><dt>Seats</dt><dd>40</dd></div>
       </dl>
       <div class="cta-row"><a class="btn" href="#rsvp">Reserve my seat · $265</a><small><s>$2,073</s> in total value</small></div>
+      <p class="earlybonus" data-bonus><b>Register by December 31</b> and get a free private 30-minute session with us. A great way to start 2027.</p>
     </div>
     <div class="photo vidhero"><video src="/home/vid/hands-up.mp4" poster="/home/vid/hands-up.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Moms at an ai.moms™ event raising their hands, ready to learn AI"></video>
       <div class="tag"><b>In person, in New York</b>Evening session at Playgarden Prep UES, 1366 Madison Ave.</div></div>
@@ -539,5 +540,6 @@ f.querySelectorAll('input[name=session]').forEach(r=>r.addEventListener('change'
   } else if(consent==='all'){ loadMetaPixel(); }
 })();
 </script>
+<script>if(!(new Date()<new Date('2027-01-01T00:00:00-05:00')))document.querySelectorAll('[data-bonus]').forEach(el=>el.remove());</script>
 </body>
 </html>
