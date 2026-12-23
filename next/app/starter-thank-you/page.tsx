@@ -4,7 +4,7 @@ import '../workshop-thank-you.css';
 
 export const metadata: Metadata = {
   title: "It's on its way: Starter Kit | ai.moms™",
-  description: 'Your Claude for Moms Starter Kit is on its way to your inbox.',
+  description: 'Your ai.moms™ 2027 Starter Kit is on its way to your inbox.',
   alternates: { canonical: '/starter-thank-you' },
   robots: { index: false, follow: false },
 };
