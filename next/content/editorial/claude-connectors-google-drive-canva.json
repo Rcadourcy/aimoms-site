@@ -1,0 +1,208 @@
+{
+  "slug": "claude-connectors-google-drive-canva",
+  "status": "published",
+  "pillar": "Education",
+  "cluster": "Getting Your Apps to Talk",
+  "title": "How to Connect Claude to Canva and Google Drive",
+  "cardTitle": "How to Connect Claude to Canva and Google Drive",
+  "dek": "Connectors let Claude read your Google Docs and build the Canva design from them. What they are, how to turn them on and one prompt that turns a doc into a design.",
+  "byline": "The ai.moms™ team",
+  "date": "2026-12-22",
+  "readTime": "6 min",
+  "hero": {
+    "src": "/editorial/img/claude-connectors-google-drive-canva-hero.jpg",
+    "alt": "A working mom connecting Claude to her Canva account",
+    "focus": "center"
+  },
+  "takeaways": [
+    "**Connectors link Claude to apps you already use.** Google Drive and Canva connect in a few clicks, from Claude on the web, desktop or phone.",
+    "**One chat can move work between apps.** Claude reads the doc in Drive and builds an editable design in your Canva account.",
+    "**Free plans can start.** As of December 2026, Claude’s Free plan includes connectors, and Canva Free can connect too.",
+    "**Use only the accounts your work allows.** Connect a work Drive only if your company approves Claude for work files."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "When we asked moms what they still want to learn about AI, one working mom told us she wants all her apps talking to each other, Google Drive and Canva in particular. What eats her time is the moving: copying from a doc, pasting into Canva and fixing the layout by hand."
+    },
+    {
+      "type": "p",
+      "text": "She isn’t the only one. Connecting accounts, especially Google, came up again in our December 2026 ai.moms™ community survey as something moms want to learn next."
+    },
+    {
+      "type": "p",
+      "text": "Connecting your accounts means you stop being the go-between. Instead of opening a doc, copying it, switching tabs and rebuilding it in Canva, you ask Claude once and it does the moving for you. Your project notes become the team slides, and your meeting recap becomes the one-page update, while you spend your time on the decisions only you can make. On a day that has to end at pickup, that’s the difference between finishing the project at your desk and finishing it after bedtime."
+    },
+    {
+      "type": "h2",
+      "text": "What Are Claude Connectors?"
+    },
+    {
+      "type": "p",
+      "text": "Claude connectors are secure links between Claude and the apps you already use, like Google Drive, Gmail, Google Calendar and Canva. Once one is connected, Claude can read from that app and put work back into it from a single chat, with you approving changes. You turn each connector on once, in Claude’s settings, and choose which ones a chat can use."
+    },
+    {
+      "type": "h2",
+      "text": "Which Connectors Should a Working Mom Turn On First?"
+    },
+    {
+      "type": "p",
+      "text": "Start with the two that match the moving you do most. For most moms that’s a document app and a design app."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Google Drive.** Claude can search your Drive, list your recent files and read Docs, Sheets, Slides and PDFs. It reads the text, not images inside a document.",
+        "**Canva.** Claude can create new designs, find the designs you already have and make supported edits like changing text, adding pages or resizing. Everything it makes is a normal, editable design saved in your Canva account.",
+        "**Gmail and Google Calendar.** These connect the same way, from Claude’s settings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Add Connectors in Claude"
+    },
+    {
+      "type": "p",
+      "text": "You can turn connectors on from Claude on the web, the desktop app or the phone app."
+    },
+    {
+      "type": "p",
+      "text": "**On the web or desktop app:**"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Click **Plugins** in the left sidebar.",
+        "Search for Google Drive in the search bar at the top, or click **Add** at the top right.",
+        "Choose Google Drive, click **Connect** and sign in with your Google account.",
+        "Do the same for Canva and sign in with your Canva account.",
+        "In a new chat, click **+**, hover over **Connectors** and check that Google Drive and Canva are on."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/claude-connectors-desktop-steps.png",
+      "alt": "Four Claude screenshots with each step outlined in pink: Plugins in the left sidebar, the search bar and Add button at the top of the Plugins page, Canva in the search results and the Connect button on Canva’s page",
+      "wide": "steps",
+      "caption": "These screenshots show connecting Canva. For Google Drive, search for Google Drive in step 2 instead."
+    },
+    {
+      "type": "p",
+      "text": "**On your phone:**"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Open the Claude app, tap the menu at the top left, then tap **Plugins**.",
+        "Tap **Search plugins** at the top, or tap the **+** at the top right to add a custom connector. The **Connectors** tab shows only connectors.",
+        "Find Canva or Google Drive and tap **Add**, then **Connect**.",
+        "Tap **Continue** to open the sign-in page, then sign in."
+      ]
+    },
+    {
+      "type": "video",
+      "src": "/editorial/img/claude-connectors-phone-steps.mp4",
+      "label": "Screen recording of the Claude phone app: opening the menu, tapping Plugins, searching, choosing the Connectors tab, adding Canva and tapping Continue to sign in, with each tap outlined in pink",
+      "caption": "Watch it: adding the Canva connector in the Claude phone app. The video shows Canva only; for Google Drive, search for Google Drive instead."
+    },
+    {
+      "type": "p",
+      "text": "On a Team or Enterprise plan, an owner has to turn connectors on for your organization first. On Canva, a team admin can also turn off AI connections."
+    },
+    {
+      "type": "h2",
+      "text": "The Doc-to-Design Prompt"
+    },
+    {
+      "type": "p",
+      "text": "This prompt turns a doc you already wrote into a Canva design you can edit. It needs the Google Drive and Canva connectors turned on in the chat."
+    },
+    {
+      "type": "prompt",
+      "label": "The doc-to-design prompt",
+      "lines": [
+        "**Role:** You’re my design assistant, and you work in my Google Drive and my Canva account.",
+        "**Context:** I wrote ==[insert what it is: a class newsletter, a team update, a lesson plan]== in a Google Doc called ==[insert the doc’s name]==. It’s for ==[insert who will see it]==.",
+        "**Task:** Find the doc, read it and make it into a ==[insert format: one-page flyer, 5 slides, an Instagram post]== in Canva. Keep my words, shorten anything that won’t fit and ask me before you cut a section.",
+        "**Format:** Give me the link to the Canva design and a short list of what you changed from the doc."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Open the design in Canva and fix anything that doesn’t look right. It’s yours to edit like any other design."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/claude-connectors-google-drive-canva-square.jpg",
+      "alt": "A smiling mom in glasses sits at her kitchen table with her laptop open and a notebook in her hands",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "Talk to It Like a Coworker, Then Check the Design"
+    },
+    {
+      "type": "p",
+      "text": "The first version won’t be perfect, and that’s fine. Tell Claude what to change the way you’d tell the coworker next to you: “Bigger headline.” “Put the dates first.” “That’s too much text for one slide.” Ask why it cut a section before you agree. You learn connectors fastest by trying a real doc this week and seeing what comes back."
+    },
+    {
+      "type": "h2",
+      "text": "Keep Work Files in the Tools Your Company Approves"
+    },
+    {
+      "type": "p",
+      "text": "If Claude isn’t approved at your job, keep work documents and student or client details out of your personal Claude. Practice the prompt on a home doc first, like the family calendar or a party invitation. Claude can only reach what the Google and Canva accounts you connected can see."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do Claude connectors cost extra?",
+      "a": "No. Connectors come with your Claude plan. As of December 2026, Claude’s pricing page lists “Connect your apps and tools” on the Free plan, and Canva says Canva Free can connect too. Some Canva features, like Brand Templates, need a paid Canva plan."
+    },
+    {
+      "q": "Can Claude change my Google Docs?",
+      "a": "Not the words inside them. The Drive connector lets Claude search and read your files, create folders and save files it makes to your Drive. It can share, move or trash only files it created, and by default it asks for your approval first. Editing a Google Doc directly takes Claude’s separate Google Docs connector."
+    },
+    {
+      "q": "Does it work in ChatGPT?",
+      "a": "ChatGPT has its own connected apps, including Google Drive and Canva, and the prompt works there with small changes. This guide follows the steps in Claude. Not sure which one to use? Start with [Which AI Should Moms Use?](/editorial/which-ai-should-moms-use)"
+    },
+    {
+      "q": "Can I use connectors on my phone?",
+      "a": "Yes. In the Claude phone app, go to Plugins and search for the connector at the top, or tap the + to add a custom connector."
+    }
+  ],
+  "closing": {
+    "title": "More Breathing Room in Your Day",
+    "paragraphs": [
+      "Working moms are always multitasking, switching between the work project and the family calendar all day long. Connecting your apps in Claude takes some of that switching off your plate and gives you a little breathing room. Whether you’re updating your child’s birthday party invitation in Canva or pulling together a work project from Google Drive, connectors can help you save time.",
+      "When you want Claude to carry the moving every week, [Build Aime](/build-aime), your AI Chief Everything Officer™, and connect the apps you already live in."
+    ]
+  },
+  "sources": [
+    "Canva, “Canva + Claude: Create editable, on-brand designs” (as of December 2026): [canva.com](https://www.canva.com/ai-connector/claude/)",
+    "Claude Help Center, “Use Google Workspace connectors” (as of December 2026): [support.claude.com](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)",
+    "Claude, Google Drive connector documentation (as of December 2026): [claude.com](https://claude.com/docs/connectors/google/drive)",
+    "Claude pricing (as of December 2026): [claude.com](https://claude.com/pricing)"
+  ],
+  "faqTitle": "Claude Connectors: Frequently Asked Questions",
+  "authorBio": "ai.moms™ teaches moms to use AI, mainly Claude, so they get their time back. We’re building the #1 destination for moms to learn AI, one workshop and one article at a time.",
+  "disclosure": "Disclosure: ai.moms™ is a listed partner in Anthropic’s Claude Partner Network. We’re an independent company with no relationship with Canva, and we cover tools across AI.",
+  "brief": {
+    "h1": "How to Connect Claude to Canva and Google Drive",
+    "metaDescription": "Claude connectors let AI read your Google Docs and build the Canva design from them. How to turn on Drive and Canva, plus a doc-to-design prompt for moms.",
+    "metaTitle": "Claude 101: Connecting Claude to Canva and Google Drive",
+    "primaryKeywords": [
+      "Claude connectors"
+    ],
+    "schema": "Article + HowTo + FAQPage",
+    "slugPath": "/editorial/claude-connectors-google-drive-canva",
+    "supportingTerms": [
+      "connect Claude to Google Drive",
+      "Claude Canva connector",
+      "connect Canva to AI",
+      "AI for working moms"
+    ]
+  },
+  "jumpLinks": false
+}

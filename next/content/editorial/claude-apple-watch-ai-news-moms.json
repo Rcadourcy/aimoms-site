@@ -1,0 +1,222 @@
+{
+  "slug": "claude-apple-watch-ai-news-moms",
+  "status": "published",
+  "pillar": "AI News",
+  "cluster": "Through a Mom’s Lens: What’s New",
+  "title": "Claude Is Now on Apple Watch: What It Means for Moms",
+  "cardTitle": "Claude Is Now on Apple Watch: What It Means for Moms",
+  "dek": "Claude now works from your wrist. What changed on Dec 1, who can use it and the one voice prompt worth trying at your next school pickup.",
+  "byline": "The ai.moms™ team",
+  "date": "2026-12-17",
+  "readTime": "4 min",
+  "hero": {
+    "src": "/editorial/img/claude-apple-watch-ai-news-moms-hero.jpg",
+    "alt": "A woman raising her wrist to check the Apple Watch she can now talk to Claude on",
+    "credit": {
+      "name": "Sabina",
+      "url": "https://unsplash.com/photos/silver-aluminum-case-apple-watch-with-white-nike-sport-band-0zAHoJ1gnGg",
+      "site": "Unsplash"
+    }
+  },
+  "takeaways": [
+    "**Claude is now on Apple Watch.** You can start a voice chat or approve Claude’s actions from your wrist.",
+    "**Every plan has it, including Free.** On Enterprise, a company owner has to turn it on first.",
+    "**Use it for the pickup brain dump.** Say everything in your head and let Claude sort it.",
+    "**Approve with care.** Choose “Allow once” while you learn, because “Always allow” applies everywhere you use Claude."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "If you have dozens of lists in your Notes app, 42 tabs open in Safari and hundreds of unseen saved posts on Instagram, you’re carrying a lot. There’s a good chance there’s a smartwatch on your wrist, too."
+    },
+    {
+      "type": "p",
+      "text": "Luckily, Claude came to [Apple Watch on Dec 1, 2026](https://claude.com/changelog/claude-comes-to-apple-watch), so you can now talk to Claude and approve what Claude does from your wrist, without pulling out your phone."
+    },
+    {
+      "type": "p",
+      "text": "The thought that lands at school pickup, with a backpack on one arm and the snack bag on the other, can go somewhere other than your head. And your phone can stay in your bag while you’re with your kids."
+    },
+    {
+      "type": "h2",
+      "text": "What Can Claude Do on Apple Watch?"
+    },
+    {
+      "type": "answer",
+      "text": "Claude on Apple Watch lets you talk with Claude by voice, in a new conversation or a recent chat, and approve the actions Claude asks permission for, all from your wrist. Anthropic’s own example is asking what to make for dinner while you walk. As of December 2026, the watch app is available on every Claude plan, including the free one."
+    },
+    {
+      "type": "p",
+      "text": "Approving an action means saying yes or no when Claude needs your permission to use a tool, such as sending a message. Your watch shows a card, and you tap “Allow once,” “Always allow” or “Decline.”"
+    },
+    {
+      "type": "h2",
+      "text": "Who Can Use Claude on Apple Watch and What You Need"
+    },
+    {
+      "type": "p",
+      "text": "Here’s what Anthropic lists, as of December 2026."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you need",
+        "Details"
+      ],
+      "rows": [
+        [
+          "**A Claude plan**",
+          "Free, Pro, Max, Ultra, Team or Enterprise"
+        ],
+        [
+          "**An Apple Watch**",
+          "watchOS 26 or later"
+        ],
+        [
+          "**An iPhone**",
+          "Paired with your watch, with the latest Claude app"
+        ],
+        [
+          "**At work, on Enterprise**",
+          "Off by default; an owner of your company’s Claude account has to turn it on"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Some organizations can’t use the watch app at all, including those that have turned on HIPAA. Once Claude is set up, the watch works on Wi-Fi or cellular even when your iPhone isn’t nearby."
+    },
+    {
+      "type": "h2",
+      "text": "What Changes for Your Family and Your Work?"
+    },
+    {
+      "type": "p",
+      "text": "Claude does the same things it did last month. You can now reach Claude in the moments when your phone is at the bottom of a bag and your hands are full."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**At pickup:** say the dinner question or the forgotten permission slip out loud before it slips away.",
+        "**At the office:** if your company uses Claude Enterprise, ask whoever runs it whether the watch app is turned on. Some companies can’t offer it.",
+        "**Between client calls:** when Claude asks permission to send a message through an app you’ve connected, you can answer from your wrist."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Get the Thought Out of Your Head at Pickup"
+    },
+    {
+      "type": "p",
+      "text": "The best first use for most moms is the brain dump: you say everything, and Claude sorts it. We teach moms to talk instead of type because saying it is quicker than typing it, and on a watch, talking is the whole point."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/claude-apple-watch-ai-news-moms-square.jpg",
+      "alt": "A smiling woman with a bag on her shoulder checks her watch on a city sidewalk, the kind of moment a voice brain dump fits",
+      "portrait": true,
+      "caption": "Photo: [Quynh Do](https://unsplash.com/photos/woman-in-black-jacket-holding-smartphone-NFRFe0QyAPQ) on Unsplash"
+    },
+    {
+      "type": "p",
+      "text": "Say this prompt to Claude on your watch or your phone. The highlighted part is yours to fill in out loud, and the whole thing takes about a minute."
+    },
+    {
+      "type": "prompt",
+      "label": "The pickup brain dump",
+      "lines": [
+        "**Role:** You’re my calm, organized helper.",
+        "**Context:** I’m talking with my hands full, so this will be messy. Here’s everything on my mind: ==[insert everything in your head, in any order]==.",
+        "**Task:** Sort it into today, this week and later. Pull out anything with a date or a deadline.",
+        "**Format:** Read me the three most urgent things first, in under 30 seconds. Then ask me one question if anything is unclear."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Talk to Claude like a friend. If Claude puts the dentist call under “later” and you need it today, say so, and Claude fixes the list in the same conversation. The prompt works in ChatGPT and Gemini too, by voice or typed."
+    },
+    {
+      "type": "h2",
+      "text": "AI Drafts, You Approve"
+    },
+    {
+      "type": "p",
+      "text": "The approval card is the part to set up with care. Claude does the drafting and asks before it acts, and you make the call. That’s how we teach every mom to work with AI."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/claude-apple-watch-approval-card.jpg",
+      "alt": "Illustration of an Apple Watch showing a Claude approval card that asks to send a message to Sarah, with Allow once, Always allow and Decline buttons",
+      "portrait": true,
+      "caption": "Illustration of a Claude approval card on Apple Watch, not a real screenshot. The wording on your watch may differ."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tap “Show details” first.** See exactly what Claude wants to do before you answer.",
+        "**Choose “Allow once” while you’re learning.** The Help Center says “Always allow” for a connected tool applies everywhere you use Claude, not only on the watch.",
+        "**Know what Auto means.** In chats set to Auto, some actions can run without asking you."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Set Up Claude on Apple Watch"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Update the Claude app on your iPhone and sign in.",
+        "If Claude isn’t on your watch, install it from the Watch app on your iPhone.",
+        "Open Claude on your watch with your iPhone nearby. The watch signs in by itself, and you get an email saying a new Apple Watch was added.",
+        "Tap “New session” and start talking."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Claude on Apple Watch free?",
+      "a": "Yes. Anthropic lists it on the Free plan as well as Pro, Max, Ultra, Team and Enterprise. On Enterprise, a company owner has to turn it on."
+    },
+    {
+      "q": "Do I need my iPhone with me?",
+      "a": "Not every time. You need the iPhone for setup, and [Claude’s Help Center](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch) says the watch needs it nearby about every 14 days to sign in again."
+    },
+    {
+      "q": "Can Claude add things to my calendar from the watch?",
+      "a": "No. Claude can read your calendar and reminders on the watch if you allow it, but the Help Center says it can’t create or change events or reminders there."
+    },
+    {
+      "q": "What if I’ve never used Claude?",
+      "a": "Start on your phone first. Our guide to [which AI moms should use](/editorial/which-ai-should-moms-use) shows you how to get started in Claude, and the watch works the same way, by voice."
+    }
+  ],
+  "closing": {
+    "title": "Your Next School Pickup, With a Lighter Head",
+    "paragraphs": [
+      "Try the brain dump once, at the moment things usually slip, like the walk out of school or the parked car before you head home. Say everything, then walk in the door with a lighter head. Dinner already has an answer, and the permission slip is on a list instead of on your mind.",
+      "When you’re ready to go from one voice note to Claude carrying more of your week, the [ai.moms™ Foundations Course](/foundations) teaches it step by step, starting from zero."
+    ]
+  },
+  "sources": [],
+  "faqTitle": "Claude on Apple Watch: Frequently Asked Questions",
+  "faqIntro": "Everything here comes from Anthropic’s announcement and Help Center, as of December 2026.",
+  "authorBio": "ai.moms™ teaches moms to use AI, mainly Claude, so they get their time back. We’re building the #1 destination for moms to learn AI, one workshop and one article at a time.",
+  "disclosure": "Disclosure: ai.moms™ is a listed partner in Anthropic’s Claude Partner Network. We’re an independent company, and we cover tools across AI.",
+  "brief": {
+    "h1": "Claude Is Now on Apple Watch: What It Means for Moms",
+    "metaDescription": "Claude is now on Apple Watch, free plan included. See what it does, what you need and try a one-minute voice prompt to clear your head at school pickup.",
+    "metaTitle": "Claude on Apple Watch: What It Does and How Moms Use It",
+    "primaryKeywords": [
+      "Claude Apple Watch"
+    ],
+    "schema": "Article + FAQPage",
+    "slugPath": "/editorial/claude-apple-watch-ai-news-moms",
+    "supportingTerms": [
+      "Claude app Apple Watch",
+      "AI on Apple Watch",
+      "voice AI for moms",
+      "Claude voice mode"
+    ]
+  },
+  "jumpLinks": false
+}

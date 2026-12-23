@@ -1,0 +1,226 @@
+{
+  "slug": "whats-free-in-ai-for-moms",
+  "status": "published",
+  "pillar": "Education",
+  "cluster": "Learn AI From Zero",
+  "title": "What’s Free in AI for Moms at Home, and What’s Worth Paying For",
+  "cardTitle": "What’s Free in AI for Moms at Home, and What’s Worth Paying For",
+  "dek": "Free plans from Claude, ChatGPT, Gemini and Canva cover most of a mom at home’s week. Where free runs out, what paid costs as of December 2026 and how to test before you pay.",
+  "byline": "The ai.moms™ team",
+  "date": "2026-12-22",
+  "readTime": "7 min",
+  "hero": {
+    "src": "/editorial/img/whats-free-in-ai-for-moms-hero.jpg",
+    "alt": "A mom sits cross-legged on her living room sofa with a coffee in one hand, checking her phone in the other",
+    "focus": "center"
+  },
+  "takeaways": [
+    "**Free plans cover most of a mom at home’s week.** Claude, ChatGPT, Gemini and Canva all start at $0, as of December 2026.",
+    "**Free runs out on volume and automation.** Usage limits, scheduled tasks and AI inside Gmail or Docs are where paid plans start.",
+    "**Test for one week before you pay.** Run your three most annoying weekly tasks on a free plan and count how often you hit a limit.",
+    "**If you pay, pay for one.** Choose the tool you already open every day."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "“Do I need to pay for this to really use it?” Maybe you’ve asked yourself that standing in the kitchen with ChatGPT open on your phone, between the school forms and the dinner plan. Another $20 a month is real money, and every subscription in the house gets weighed."
+    },
+    {
+      "type": "p",
+      "text": "If you’re the mom at home carrying the invisible load, your time is limited and the to-do list never stops. The good news: most of what you need from AI is free. The school email list, the dinner plan, the birthday invitation and the reply to the class parent all work on free plans. Pay only when the value is clear and you know you’ll use it often."
+    },
+    {
+      "type": "h2",
+      "text": "Can Moms Use AI for Free?"
+    },
+    {
+      "type": "answer",
+      "text": "Yes. Claude, ChatGPT, Gemini and Canva all have free plans that cost $0, as of December 2026, and the prompts we publish on The AIM are written to work on the free versions of Claude, ChatGPT and Gemini. Free plans cap how much you can use them, so the real question is whether you hit that cap often enough to pay for more."
+    },
+    {
+      "type": "h2",
+      "text": "What You Can Do for Free Today"
+    },
+    {
+      "type": "p",
+      "text": "Each free plan includes, as of December 2026:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Claude Free:** chat on the web, desktop and phone, web search, voice mode, memory across conversations, connected apps and up to 5 Projects (a saved space for one topic, like meal planning). Usage is limited every 5 hours and every week.",
+        "**ChatGPT Free:** everyday text chats that OpenAI calls unlimited, plus search, Projects and study mode, with limited uploads, image creation, voice chats and memory.",
+        "**Gemini Free:** Gemini with your Google account, Gemini Live for talking out loud, Deep Research and 15 GB of Google storage.",
+        "**Canva Free:** more than 1.6 million templates, more than 4.7 million photos, graphics and other elements, one Brand Kit and a limited allowance for Canva’s AI tools."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If the free answers feel generic, a better prompt usually fixes it. Tell the AI the ages, the schedule and what you’ve already tried."
+    },
+    {
+      "type": "h2",
+      "text": "Where Free Runs Out"
+    },
+    {
+      "type": "p",
+      "text": "Free plans cap how much and how often, and they keep a few features for paid plans."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**You hit the limit mid-task.** Claude’s pricing page says free usage is limited every 5 hours and every week, and that longer chats and larger files reach the limit faster.",
+        "**You want AI to run on its own.** Scheduled tasks are paid on both big chatbots: Claude lists “Hand off and schedule tasks” from Pro up, and ChatGPT lists scheduled tasks on Go and Plus, not Free.",
+        "**You want AI inside Gmail or Google Docs.** Gemini in Gmail starts with Google AI Plus, and Gemini in Docs, Sheets and Drive starts with Google AI Pro. Claude for Google Workspace (beta) starts with Claude Pro.",
+        "**You make a lot of images or designs.** ChatGPT and Canva limit image and AI design use on free plans, and Gemini’s comparison table leaves its newest image tool (Nano Banana 3) off the free plan."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is a Paid Plan Worth It for You?"
+    },
+    {
+      "type": "p",
+      "text": "Prices are U.S. monthly prices before tax, from each company’s pricing page, as of December 2026."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Tool",
+        "Free covers it",
+        "Worth paying when",
+        "First paid plans"
+      ],
+      "rows": [
+        [
+          "**Claude**",
+          "Everyday questions, school email lists, meal plans, up to 5 Projects, connected apps",
+          "You hit the limit most days, or want tasks to run on a schedule",
+          "Pro: $20 a month, or $17 a month billed yearly ($200 up front)"
+        ],
+        [
+          "**ChatGPT**",
+          "Everyday chats, search, Projects, quick voice questions",
+          "You want more uploads, images and voice chats, or scheduled tasks",
+          "Go: $8 a month (may include ads). Plus: $20 a month"
+        ],
+        [
+          "**Gemini**",
+          "Questions, Gemini Live by voice, Deep Research",
+          "You want Gemini inside Gmail (AI Plus) or Docs and Drive (AI Pro)",
+          "AI Plus: $4.99 a month. AI Pro: $19.99 a month"
+        ],
+        [
+          "**Canva**",
+          "Invitations, flyers and class party signs from free templates",
+          "You design every week and want premium templates or more AI",
+          "Pro: US$18 a month"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One AI chatbot is enough. If you pay, pay for the one you already open every day. Our guide to [which AI moms should use](/editorial/which-ai-should-moms-use) helps you pick."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/whats-free-in-ai-for-moms-square.jpg",
+      "alt": "A mom relaxes on a pink sofa at home, scrolling her phone while she decides which AI plan is worth paying for",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "Try This Before You Pay"
+    },
+    {
+      "type": "p",
+      "text": "Give the free plan one honest week with the three weekly tasks that annoy you most. Start with this prompt, which works in Claude, ChatGPT or Gemini."
+    },
+    {
+      "type": "prompt",
+      "label": "The free-plan test week",
+      "lines": [
+        "**Role:** You’re an organized family assistant who keeps things simple.",
+        "**Context:** I’m a mom at home with kids aged ==[insert ages]==. The three tasks that take the most of my week are ==[insert task 1]==, ==[insert task 2]== and ==[insert task 3]==. I’m testing the free version of this AI before I decide whether to pay for it.",
+        "**Task:** Help me do the first task right now. Then plan when I’ll try the other two this week, about 10 minutes each.",
+        "**Format:** Do task 1 first. Then give me a short list of days and tasks.",
+        "**Before you start, ask me any questions you need.**"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Then keep a simple tally for the week:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Day 1:** run the prompt and finish the first task.",
+        "**Days 2 to 6:** do the other two tasks, then repeat whichever one saved you the most time.",
+        "**Every time you hit a limit:** note the task and the time of day.",
+        "**Day 7:** read the tally. If you hit the limit twice or more on a task that matters, a paid plan may be worth it for you. If you didn’t, free covers your week."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Talk to it like a friend, and question anything that looks off. Don’t be afraid to ask it questions, even when you’re not sure what Claude or ChatGPT means. Ask it, “I don’t know what that means.” You can also ask where to find things inside the chat, like “Where can I find the skills area in this chat?”"
+    },
+    {
+      "type": "p",
+      "text": "There are no dumb questions when you chat with AI. When you don’t know something, just ask Claude or ChatGPT. It’s the mindset we teach moms at our in-person experiences and workshops."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the free version of ChatGPT enough for a mom at home?",
+      "a": "For most weekly tasks, yes. ChatGPT Free includes everyday text chats, search and Projects, with limited uploads, images and voice. Go ($8 a month) or Plus ($20 a month) makes sense only if you keep hitting those limits."
+    },
+    {
+      "q": "Is Claude Pro worth it?",
+      "a": "It is if you reach Claude’s free limit most days or want Claude to run tasks on a schedule. Claude Pro is $20 a month, or $17 a month billed yearly. If you hit the limit once in a while, free covers you."
+    },
+    {
+      "q": "Do I need to pay for more than one AI?",
+      "a": "No. Pick one chatbot and learn it well. Canva is a different kind of tool, and its free plan handles most invitations and flyers."
+    },
+    {
+      "q": "Will the prompts in The AIM work on a free plan?",
+      "a": "Yes. We write The AIM’s prompts to work on the free versions of Claude, ChatGPT and Gemini. Start a new chat for each new task, since long chats use up free limits faster."
+    }
+  ],
+  "closing": {
+    "title": "You Can Stop at Free",
+    "paragraphs": [
+      "If the test week turns Sunday night into one list instead of a scroll through 40 school emails, and dinner is decided before 5, you already have what you came for. The $20 can go to the haircut you keep moving, or stay right where it is.",
+      "AI can take the simple, everyday tasks off your plate and ease the overwhelm of the day. That leaves more time for the things you want to do: journaling, painting, going shopping or just resting. Freed-up time is how AI can help, and that’s gold for stay-at-home moms.",
+      "If you’d like to get more out of the free tools before you ever pay for one, the [ai.moms™ Foundations Course](/foundations) walks you through them step by step."
+    ]
+  },
+  "sources": [
+    "Claude plans and pricing (December 2026): [claude.com](https://claude.com/pricing)",
+    "ChatGPT plans and pricing (December 2026): [chatgpt.com](https://chatgpt.com/pricing)",
+    "Google AI plans for Gemini, United States (December 2026): [gemini.google](https://gemini.google/subscriptions/)",
+    "Canva pricing (December 2026): [canva.com](https://www.canva.com/pricing/)"
+  ],
+  "faqTitle": "Free vs. Paid AI: Frequently Asked Questions",
+  "faqIntro": "Prices and limits change often. Everything here comes from each company’s own pricing page, as of December 2026.",
+  "authorBio": "ai.moms™ teaches moms to use AI, mainly Claude, so they get their time back. We’re building the #1 destination for moms to learn AI, one workshop and one article at a time.",
+  "disclosure": "Disclosure: ai.moms™ is a listed partner in Anthropic’s Claude Partner Network. We’re an independent company, and we cover tools across AI.",
+  "brief": {
+    "h1": "What’s Free in AI for Moms at Home, and What’s Worth Paying For",
+    "metaDescription": "Free AI for moms: what Claude, ChatGPT, Gemini and Canva give you for $0, where free runs out and when a paid plan is worth it.",
+    "metaTitle": "Free AI for Moms at Home: What’s Worth Paying For",
+    "primaryKeywords": [
+      "free AI for moms"
+    ],
+    "schema": "Article + FAQPage + HowTo",
+    "slugPath": "/editorial/whats-free-in-ai-for-moms",
+    "supportingTerms": [
+      "is ChatGPT free",
+      "is Claude free",
+      "is ChatGPT Plus worth it",
+      "is Claude Pro worth it",
+      "free vs paid AI"
+    ]
+  },
+  "jumpLinks": false
+}

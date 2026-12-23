@@ -217,6 +217,9 @@ html,body{overflow-x:hidden;max-width:100%}#site{overflow-x:clip}
 .ed .fig{margin:8px 0 26px}
 .ed .fig img{width:100%;display:block}
 .ed .fig.portrait img{max-width:420px;margin:0 auto}
+.ed .fig figcaption{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.ed .fig.video{max-width:260px;margin:24px auto;text-align:center}
+.ed .fig.video video{width:100%;height:auto;max-height:520px;border-radius:18px;border:1px solid #e3e3e8;background:#fff;display:block}
 .ed .faq{margin-top:52px}
 .ed .faq details{border-top:1px solid var(--rule);padding:16px 0}
 .ed .faq details:last-child{border-bottom:1px solid var(--rule)}
@@ -373,7 +376,9 @@ function block(b) {
     case 'prompt': return `<div class="prompt"><span class="lbl">${inline(b.label || 'Copy this prompt')}</span><button class="copy" type="button">Copy</button><div class="ptext">${b.lines.map((l) => `<p>${inline(l)}</p>`).join('')}</div></div>`;
     case 'demo': return demoBlock(b);
     case 'aime': return aimeBlock(b);
-    case 'image': return `<figure class="fig${b.portrait ? ' portrait' : ''}"><img src="${esc(b.src)}" alt="${esc(b.alt)}" loading="lazy"></figure>`;
+    case 'image': return `<figure class="fig${b.portrait ? ' portrait' : ''}${b.wide ? ' ' + b.wide : ''}"><img src="${esc(b.src)}" alt="${esc(b.alt)}" loading="lazy">${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ''}</figure>`;
+    // Dec 22: short screen recordings (muted, with controls), sized small so they don't take over the screen on phones.
+    case 'video': return `<figure class="fig video"><video src="${esc(b.src)}" controls muted playsinline preload="metadata" aria-label="${esc(b.label)}"></video>${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ''}</figure>`;
     default: throw new Error('Unknown block type ' + b.type);
   }
 }

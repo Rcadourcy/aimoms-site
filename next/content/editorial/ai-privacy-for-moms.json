@@ -1,0 +1,281 @@
+{
+  "slug": "ai-privacy-for-moms",
+  "status": "published",
+  "pillar": "Education",
+  "cluster": "Privacy",
+  "title": "AI Privacy for Moms: What to Share and What to Keep Out",
+  "cardTitle": "AI Privacy for Moms: What to Share and What to Keep Out",
+  "dek": "What to keep out of any AI chat, how to talk about your kids without naming them and the one-minute settings that stop ChatGPT, Claude and Gemini from training on your chats.",
+  "byline": "The ai.moms™ team",
+  "date": "2026-12-20",
+  "readTime": "7 min",
+  "hero": {
+    "src": "/editorial/img/ai-privacy-for-moms-hero.jpg",
+    "alt": "A mom at her table holds her phone in one hand and writes in a pink planner with the other, keeping her family’s details on paper"
+  },
+  "takeaways": [
+    "**Some things never go in a chat.** Passwords, ID and account numbers, full medical or school records and your kids’ photos stay out of every AI app.",
+    "**AI can still help without names.** “My 7-year-old with a peanut allergy” gets you the same plan as her full name and birthday.",
+    "**One setting stops training on your chats.** ChatGPT, Claude and Gemini each have one, it works on the free plans and it takes about a minute.",
+    "**Work and connected apps need one more check.** Use the AI your company approves for work files, and connect only the apps a task needs."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Before: you paste the allergist’s letter into ChatGPT and ask for help with the school’s medication form. The letter has your daughter’s full name, her birthday, your home address and the name of her school."
+    },
+    {
+      "type": "p",
+      "text": "After: you type “my 7-year-old has a peanut allergy and carries an EpiPen; help me fill in a school medication form.” You get the same help, and none of those identifying details leave your phone."
+    },
+    {
+      "type": "p",
+      "text": "Most moms were never shown the second version. Only one in five mothers said they understood the privacy risks of AI tools and knew how to protect their child’s data, in a Count on Mothers survey of 2,290 U.S. mothers taken in the fall of 2025 and reported by [Education Week](https://www.edweek.org/technology/moms-across-the-political-spectrum-urge-caution-on-ai-in-schools/2026/03) in March 2026. When we asked moms in our December community survey what worries them about AI, one answered: “Where the information is stored and used.”"
+    },
+    {
+      "type": "h2",
+      "text": "Is It Safe to Share Family Information With AI?"
+    },
+    {
+      "type": "p",
+      "text": "AI privacy for moms comes down to two moves. Share the details a task needs (ages, allergies, schedules, preferences) without the details that identify your family (full names, birthdays, addresses, account numbers). Then turn off the setting that lets ChatGPT, Claude or Gemini use your chats to train future models. Both take about five minutes, and both work on the free plans."
+    },
+    {
+      "type": "h2",
+      "text": "What Should You Keep Out of Any AI Chat?"
+    },
+    {
+      "type": "p",
+      "text": "Keep these out of every AI app, on any plan, with any setting turned on or off:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Passwords and login codes,** including the one-time code from a text.",
+        "**ID and account numbers:** Social Security numbers, passport and driver’s license numbers, bank and card numbers.",
+        "**Full medical records,** like a lab report or a doctor’s letter with names and dates on it.",
+        "**School records with your child’s name on them:** report cards, IEPs and evaluations.",
+        "**Your kids’ photos and faces.** Once a child’s face is in an AI app or posted online, you can’t control where it goes, and real kids’ photos are being used to make deepfakes, including abusive ones. [UNICEF has called for action](https://www.unicefusa.org/stories/unicef-urges-action-protect-children-ai-generated-sexual-content) to protect children from AI-generated sexual content. One mom in our survey drew the same line: “Photos of my kids I keep private.”",
+        "**Your full name, home address and your child’s school, together.** Any one of them alone says little. The three together point to your family."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The same rule covers other people. Your sister’s divorce, your friend’s diagnosis and a client’s contract are theirs to share."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/ai-privacy-for-moms-square.jpg",
+      "alt": "A woman at her desk holds her phone in one hand and a bank card in the other, the kind of detail that stays out of an AI chat",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "How to Talk About Your Kids Without Naming Them"
+    },
+    {
+      "type": "p",
+      "text": "AI plans just as well with ages and needs as with names. Swap each identifying detail for the part the task depends on:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Instead of",
+        "Try"
+      ],
+      "rows": [
+        [
+          "Her full name and birthday",
+          "“My 7-year-old”"
+        ],
+        [
+          "Your street address",
+          "“A 15-minute drive from school”"
+        ],
+        [
+          "The school’s name",
+          "“Her public elementary school”"
+        ],
+        [
+          "The pediatrician’s letter, pasted in",
+          "“She has a peanut allergy and carries an EpiPen”"
+        ],
+        [
+          "A photo of the report card",
+          "“She’s strong in reading and struggling with fractions”"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The family in this example is invented. Use your own kids’ ages and needs, and leave the rest at home."
+    },
+    {
+      "type": "h2",
+      "text": "How to Turn Off AI Training in ChatGPT, Claude and Gemini"
+    },
+    {
+      "type": "p",
+      "text": "Each app has one setting that decides whether your chats can be used to train future models. Change it once, on the account you use, and it applies to new chats. These steps follow each company’s settings in December 2026. Menu names move, so if yours looks different, search the app’s settings for the name in bold."
+    },
+    {
+      "type": "h3",
+      "text": "ChatGPT"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "On the web, open **Settings**, then **Data controls**. On your phone, tap your profile icon first.",
+        "Turn off **Improve the model for everyone** and tap **Done**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "When you’re signed in, the setting covers your whole account, phone and laptop. Turning it off doesn’t delete your saved chats; you delete those one by one or all at once in settings."
+    },
+    {
+      "type": "h3",
+      "text": "Claude"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Open **Settings**, then **Privacy**.",
+        "Turn off **Help improve Claude**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The setting covers Claude Free, Pro and Max. With it off, Anthropic says new chats aren’t used for training and are kept for 30 days; with it on, new and resumed chats are kept for five years."
+    },
+    {
+      "type": "h3",
+      "text": "Gemini"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Open **Settings**, then **Gemini History**.",
+        "Under **Help train generative AI models with**, leave all three boxes unchecked: **Chat content including text & attachments**, **Audio** and **Gemini Live videos & screenshares**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "With those boxes unchecked, your Gemini chats, voice and Gemini Live sessions aren’t used to train Google’s AI models. Work and school Google accounts follow the admin’s settings."
+    },
+    {
+      "type": "h2",
+      "text": "Use a Temporary Chat for the Sensitive Stuff"
+    },
+    {
+      "type": "p",
+      "text": "For the one question you’d rather not keep, like a symptom you’re checking or a hard conversation you’re planning, start a chat that isn’t saved:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChatGPT Temporary Chat:** doesn’t appear in your history, doesn’t update memory and isn’t used to train models. OpenAI may keep it for up to 30 days for safety.",
+        "**Claude incognito chat:** tap the ghost icon in the top right corner of a new chat (it isn’t available inside a Project). Incognito chats aren’t saved to your chat history or to Claude’s memory, and they aren’t used to train Claude. Anthropic still keeps them for 30 days. Incognito chats are on every plan, Free included."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A temporary chat changes what’s saved. The keep-out list above still applies."
+    },
+    {
+      "type": "h2",
+      "text": "The Privacy Settings Prompt"
+    },
+    {
+      "type": "p",
+      "text": "If you’d rather have someone walk you through it, ask the AI you already use. If you’re still choosing one, our guide to [which AI moms should use](/editorial/which-ai-should-moms-use) compares ChatGPT, Claude and Gemini. This prompt gets you step-by-step directions for your exact app and phone, and it works in ChatGPT, Claude or Gemini."
+    },
+    {
+      "type": "prompt",
+      "label": "The privacy settings prompt",
+      "lines": [
+        "**Role:** You’re a patient friend who knows AI apps and is helping me set up my privacy settings.",
+        "**Context:** I use ==[insert the app: ChatGPT, Claude or Gemini]== on ==[insert device: iPhone, Android or laptop]==, on the ==[insert plan: free or paid]== plan. I’m new to the settings menu.",
+        "**Task:** Walk me through turning off the setting that lets my chats train your models, then show me how to start a chat that isn’t saved. If you’re not sure a menu name is current, say so.",
+        "**Format:** Numbered steps, one tap per step, and wait for me to say “done” before the next one."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Then question it. If the menu on your screen doesn’t match the step, tell the AI exactly what you see: “I don’t have a Privacy tab. I see Account, Appearance and Data.” Ask “Are you sure?” whenever a step feels off. Apps change their menus often, and the AI can be a version behind, so the screen in your hand wins."
+    },
+    {
+      "type": "h2",
+      "text": "Work Files and Connected Apps: Two More Checks"
+    },
+    {
+      "type": "p",
+      "text": "**At work, use the AI your company approves.** Many companies allow only one tool, like Copilot, Gemini or ChatGPT Enterprise, for work files. OpenAI says it doesn’t train on content from ChatGPT Business and Enterprise workspaces by default. Your personal free account follows your own settings, so keep client names, contracts and anything from the company drive out of it, unless your company says otherwise."
+    },
+    {
+      "type": "p",
+      "text": "**Connect only the apps a task needs.** Connectors let Claude and ChatGPT read from apps like Gmail, Google Drive and Canva, and a connected app lets the AI see everything that account can see. Turn on the one the job needs, and disconnect it in settings when you’re done."
+    },
+    {
+      "type": "p",
+      "text": "If you run a business, your business Gmail holds client names and contracts. Check what’s in that inbox before you connect it."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does turning off training delete my old chats?",
+      "a": "No. In ChatGPT and Claude, turning off training applies to new chats and leaves your saved chats in place. Delete old chats separately in settings, and know that chats already used in training stay in the models trained on them."
+    },
+    {
+      "q": "Is a paid plan more private than the free one?",
+      "a": "For personal accounts, the training setting works the same way on free and paid plans: Claude’s covers Free, Pro and Max, and ChatGPT’s covers every signed-in account. Business and enterprise workspaces are where the default changes."
+    },
+    {
+      "q": "Can I upload a photo of my kids to edit it with AI?",
+      "a": "We’d skip it. A photo shows your child’s face and sometimes your home or their school logo, and real kids’ photos are being turned into deepfakes, including abusive ones. Keep your kids’ faces out of AI apps and off public social media. For a card or a photo project, describe what you want in words, or use a photo with no faces in it."
+    },
+    {
+      "q": "Do I need to change these settings on my phone and my laptop?",
+      "a": "For ChatGPT, the setting applies to your whole account once you’re signed in. For Claude and Gemini, check once on each device you use, since it only takes a minute."
+    }
+  ],
+  "closing": {
+    "title": "The Allergy Form, Without Her Name on It",
+    "paragraphs": [
+      "Back to that school medication form. This time the training setting is off and the chat is incognito. You type “7-year-old, peanut allergy, EpiPen in her backpack,” and two minutes later the form is drafted. You fill in her name with a pen, on paper, at the kitchen table, and it goes in her folder for Monday.",
+      "The [Foundations Course](/foundations) starts at this level: one step at a time, with what to share and what to keep out built into every lesson."
+    ]
+  },
+  "sources": [
+    "Education Week, “Moms Across the Political Spectrum Urge Caution on AI in Schools” (March 2026), reporting the Count on Mothers survey of 2,290 U.S. mothers fielded Oct 20 to Nov 30, 2025: [edweek.org](https://www.edweek.org/technology/moms-across-the-political-spectrum-urge-caution-on-ai-in-schools/2026/03)",
+    "Count on Mothers, “AI & Child Safety: Mothers’ Views on a Rising Influence in Kids’ Lives” (2026): [countonmothers.org](https://www.countonmothers.org/research-reports/ai-child-safety)",
+    "OpenAI Help Center, “Data Controls FAQ”: [help.openai.com](https://help.openai.com/en/articles/7730893-data-controls-faq)",
+    "Claude Privacy Center, “What are the model improvement privacy settings?”: [privacy.claude.com](https://privacy.claude.com/en/articles/12109829-what-are-the-model-improvement-privacy-settings)",
+    "Anthropic, “Updates to our consumer terms” (2025): [anthropic.com](https://www.anthropic.com/news/updates-to-our-consumer-terms)",
+    "Claude Help Center, “Use incognito chats” (December 2026): [support.claude.com](https://support.claude.com/en/articles/12260368-use-incognito-chats)",
+    "Gemini Apps Help, “Gemini Apps Privacy Hub”: [support.google.com](https://support.google.com/gemini/answer/13594961); Gemini settings checked in the app, December 2026",
+    "UNICEF USA, “UNICEF Urges Action to Protect Children From AI-Generated Sexual Content”: [unicefusa.org](https://www.unicefusa.org/stories/unicef-urges-action-protect-children-ai-generated-sexual-content)",
+    "ai.moms™ community survey, December 2026 (quoted with permission, anonymously)"
+  ],
+  "faqTitle": "AI Privacy for Moms: Frequently Asked Questions",
+  "authorBio": "ai.moms™ teaches moms to use AI, mainly Claude, so they get their time back. We’re building the #1 destination for moms to learn AI, one workshop and one article at a time.",
+  "disclosure": "Disclosure: ai.moms™ is a listed partner in Anthropic’s Claude Partner Network. We’re an independent company with no relationship with OpenAI or Google, and we cover tools across AI.",
+  "brief": {
+    "h1": "AI Privacy for Moms: What to Share and What to Keep Out",
+    "metaDescription": "AI privacy for moms: what to share, what to keep out of ChatGPT, Claude and Gemini, and the settings that stop AI training on your chats.",
+    "metaTitle": "AI Privacy for Moms: What to Share With ChatGPT and Claude",
+    "primaryKeywords": [
+      "AI privacy for moms"
+    ],
+    "schema": "Article + FAQPage + HowTo",
+    "slugPath": "/editorial/ai-privacy-for-moms",
+    "supportingTerms": [
+      "what not to share with ChatGPT",
+      "turn off ChatGPT training",
+      "Claude privacy settings",
+      "Gemini privacy settings",
+      "is it safe to use AI with kids' information"
+    ]
+  },
+  "jumpLinks": false
+}

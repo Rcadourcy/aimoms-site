@@ -1,0 +1,162 @@
+{
+  "slug": "learn-ai-with-other-moms",
+  "status": "published",
+  "pillar": "Community",
+  "cluster": "Learning AI Together",
+  "title": "Learning AI With Other Moms: Why the Room Makes It Stick",
+  "cardTitle": "Learning AI With Other Moms: Why the Room Makes It Stick",
+  "dek": "Why learning AI next to other moms makes it easier to start and keep going, and a 10-minute prompt to try on your own tonight.",
+  "byline": "The ai.moms™ team",
+  "date": "2026-12-17",
+  "readTime": "5 min",
+  "hero": {
+    "src": "/editorial/img/learn-ai-with-other-moms-hero.jpg",
+    "alt": "Two moms laugh while working side by side on laptops at a coffee shop counter",
+    "credit": {
+      "name": "Emma Dau",
+      "url": "https://unsplash.com/photos/two-women-using-laptops-n_4iTY1KmDE",
+      "site": "Unsplash"
+    }
+  },
+  "takeaways": [
+    "**ai.moms™ experiences bring moms together to learn.** At a hosted workshop, you learn the foundations of AI in a friend’s living room, with wine, snacks and moms at your level.",
+    "**Your circle can be part of your AI learning.** A close friend, your sister or the group chat you already have can be your classroom. Share one prompt a week and see what works for them."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Most moms we talk to are learning AI alone. Four of the six moms who answered our December ai.moms™ community survey said they’ve learned it mostly on their own: by trial and error, from YouTube or by teaching themselves. That’s the hard way to learn anything new."
+    },
+    {
+      "type": "p",
+      "text": "Learning AI with other moms who are trying the same thing makes it easier to start and easier to stick with, because you’re doing it together with other women in a casual, fun room with no judgment. When you and a mom friend learn together, you’re likely to feel more comfortable and less intimidated."
+    },
+    {
+      "type": "p",
+      "text": "We believe moms learn better when they’re with other moms. That’s why we created [ai.moms™ experiences](/experiences). At an [ai.moms™ hosted workshop](/your-town), you’re really just hanging out in your friend’s living room, sipping some wine and snacking from a charcuterie board while you learn the foundations of AI."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/learn-ai-with-other-moms-living-room.jpg",
+      "alt": "Moms with laptops and drinks gather on a sofa in a living room during an ai.moms™ experience",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "Why Is It Easier to Learn AI With Other Moms?"
+    },
+    {
+      "type": "p",
+      "text": "In our workshops, we teach the whole group together. You learn the same foundations at the same time as the mom next to you, then try them on your own real week: the soccer carpool, the school emails, the dinner plan. When your first answer comes back off, we fix the prompt right there, and the whole table learns from it. You also get permission to be bad at AI at first, because everyone around you is learning too."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/learn-ai-with-other-moms-patio.jpg",
+      "alt": "Raquel of ai.moms™ teaches a group of moms on a covered patio at an ai.moms™ workshop",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "What Happens in a Room of Moms Learning AI"
+    },
+    {
+      "type": "p",
+      "text": "We lead the lesson, and every question helps the whole group. One mom asks whether it’s safe to type her kids’ names into a chat, and half the room realizes they wondered the same thing. A mompreneur shares the prompt that finally made her captions sound like her. A mom at home says she’s only asked ChatGPT for dinner ideas, and the mom next to her says that’s exactly where she started."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/learn-ai-with-other-moms-deck.jpg",
+      "alt": "Moms talk over coffee at a long table on a backyard deck at an ai.moms™ experience",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "Talk to AI Like a Friend and Ask More Questions"
+    },
+    {
+      "type": "p",
+      "text": "Learning next to other moms builds a habit: you talk to AI the way you’d talk to the mom beside you. You say what you need in plain words. When the answer is off, you say so: “That’s too much for a Tuesday.” “My daughter won’t eat that.” “Why did you put the dentist on Friday?” AI gets better when you ask more questions, the same way a friend’s advice gets better when you tell her more. Voice dictation apps like Wispr Flow help you talk to your AI instead of typing it all out. You don’t need to worry about making mistakes. Just start and put something in the chat."
+    },
+    {
+      "type": "image",
+      "src": "/editorial/img/learn-ai-with-other-moms-hands-up.jpg",
+      "alt": "Moms around a long table raise their hands during an ai.moms™ workshop",
+      "portrait": true
+    },
+    {
+      "type": "h2",
+      "text": "How Do Moms Get Over Feeling Intimidated by AI?"
+    },
+    {
+      "type": "p",
+      "text": "Most of learning AI is mindset. Start by moving your mouse around and clicking into every area of the AI. Type questions and prompts, and give lots of context. Don’t forget the RCTF Method. A lot of the intimidation comes from not knowing, so the phrase we say most is: just play around and mess with it."
+    },
+    {
+      "type": "h2",
+      "text": "How to Change Your AI Learning “Classroom”"
+    },
+    {
+      "type": "p",
+      "text": "Your AI classroom is closer than you think. It’s the people in your network you see during the week. Chances are, these moms are already using AI or want to learn how to use it better."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Start with a close friend.** A mom from pickup, your sister or a coworker with kids. Two moms learning together is a classroom.",
+        "**Use the group chat you already have.** Ask who else uses AI and share one prompt a week. Swap names, schools and health details for placeholders before you share.",
+        "**Try an in-person guided room.** [ai.moms™ experiences](/experiences) put moms at the same AI level around one table."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 10-Minute Prompt to Try Tonight"
+    },
+    {
+      "type": "p",
+      "text": "Pick one job you want off your plate and paste this in. AI interviews you first, then does the job with you. The prompt works in ChatGPT, Claude or Gemini, on the free plans."
+    },
+    {
+      "type": "prompt",
+      "label": "The 10-minute prompt",
+      "lines": [
+        "**Role:** You’re my patient AI coach. I’m a mom learning to use AI in my real week.",
+        "**Context:** The one job I want off my plate this week is ==[insert one: dinner plans, a school email to answer or a hard text to send]==.",
+        "**Task:** Interview me first. Ask me up to five questions, one at a time, about my family, my week and what makes this job hard. Then do the job for me. Ask me what’s off and fix it until it fits.",
+        "**Format:** Give me the finished result, ready to use, in plain words. End with one short prompt I can save and use again next week."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Answer the questions the way you’d tell a friend, and leave out names, schools and medical details. Save the prompt AI gives you at the end, so next week you’re not starting from scratch."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to be good at AI before I join a group?",
+      "a": "No. Most moms in our rooms start with one-off questions, like a dinner idea or a teacher gift. The room is where you learn the next step."
+    },
+    {
+      "q": "Is it safe to share prompts with other moms?",
+      "a": "Yes, when the prompt has no private details in it. Replace your kids’ names, school and medical details with placeholders like [child’s age] before you send it."
+    },
+    {
+      "q": "What if none of my friends use AI?",
+      "a": "Start on your own with the 10-minute prompt above. When you want company, an ai.moms™ workshop puts you in a room of moms learning right alongside you."
+    }
+  ],
+  "closing": {
+    "title": "Learning AI Sticks When You Do It With Other Moms",
+    "paragraphs": [
+      "You don’t have to learn AI alone. With other moms, it feels more manageable. Start a group chat with an AI-curious friend, or play around with a coworker during a break. When you’re ready for a room full of moms, join an [ai.moms™ experience](/experiences) or [host a workshop](/your-town). In the meantime, share prompts with your friends and get your group chat going with shared ideas. AI is more fun when you’re learning with other moms."
+    ]
+  },
+  "sources": [],
+  "faqTitle": "Learning AI With Other Moms: Frequently Asked Questions",
+  "authorBio": "ai.moms™ teaches moms to use AI, mainly Claude, so they get their time back. We’re building the #1 destination for moms to learn AI, one workshop and one article at a time.",
+  "brief": {
+    "metaDescription": "Why learning AI with other moms makes it easier to start and stick with, where to find your AI classroom and a 10-minute prompt to try tonight.",
+    "slugPath": "/editorial/learn-ai-with-other-moms",
+    "schema": "Article + FAQPage"
+  },
+  "jumpLinks": false
+}
