@@ -7,6 +7,6 @@ declare global {
     _fbqQueue?: unknown[];
     _fbqLoaded?: boolean;
     gtag?: (...args: unknown[]) => void;
-    _gaPurchase?: { name: string; value: number };
+    _gaPurchase?: { name: string; value: number; item?: string; transaction_id?: string; needsSession?: boolean };
   }
 }

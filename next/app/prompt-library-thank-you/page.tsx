@@ -40,7 +40,7 @@ export default async function PromptLibraryThankYouPage({
 
   return (
     <div className="page-workshop-thank-you">
-      <PurchasePixel event="Purchase" contentName="Prompt Library" value={PRICES.promptLibrary} />
+      <PurchasePixel event="Purchase" contentName="Prompt Library" value={PRICES.promptLibrary} transactionId={id} />
 
       <section className="confirm-section">
         <div className="confirm-inner">
