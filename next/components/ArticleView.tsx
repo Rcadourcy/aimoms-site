@@ -166,7 +166,7 @@ export default function ArticleView({
           )}
         </div>
 
-        <p className="article-byline">ai moms&#8482; editorial &mdash; The Edit</p>
+        <p className="article-byline">ai.moms&#8482; editorial &mdash; The AIM</p>
 
         {/* RELATED */}
         {related.length > 0 && (

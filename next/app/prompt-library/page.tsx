@@ -11,11 +11,11 @@ const ALL = prompts as P[];
 export const metadata: Metadata = {
   title: 'The ai.moms™ Prompt Library: 100 Prompts for Moms | ai.moms™',
   description:
-    '100 copy-paste AI prompts for the mom at home, the mom at work and the mompreneur. Dinners, school, the inbox, reviews, your business and more, off your mind. $27.',
+    '100 ready-to-use AI prompts for the mom at home, the mom at work and the mompreneur. Dinners, school, the inbox, reviews, your business and more, off your mind. $27.',
   alternates: { canonical: '/prompt-library' },
   openGraph: {
     title: 'The ai.moms™ Prompt Library',
-    description: '100 copy-paste AI prompts so you carry less and get your time back.',
+    description: '100 ready-to-use AI prompts so you carry less and get your time back.',
     type: 'website',
     url: 'https://aimoms.ai/prompt-library',
     images: ['https://aimoms.ai/og-share.jpg'],
@@ -57,8 +57,8 @@ export default function PromptLibraryPublicPage() {
           <div className="pl-eyebrow">The <span className="nl">ai.moms&#8482;</span> Prompt Library</div>
           <h1>Carry less. Get your <span className="u">time back.</span></h1>
           <p className="pl-lead">
-            100 copy-paste prompts that take dinners, school emails, the work inbox, your review and your business off your mind.
-            Pick the one that fits your day, paste it into Claude, fill in your details and send.
+            100 ready-to-use prompts that take dinners, school emails, the work inbox, your review and your business off your mind.
+            Pick the one that fits your day, add it to Claude, fill in your details and send.
           </p>
           <div className="pl-buy">
             <Buy label={`Get the Prompt Library · $${PRICES.promptLibrary}`} where="hero" />

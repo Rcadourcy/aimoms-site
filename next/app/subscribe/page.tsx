@@ -3,11 +3,11 @@ import NewsletterForm from '@/components/NewsletterForm';
 import '../subscribe.css';
 
 export const metadata: Metadata = {
-  title: 'Subscribe — ai moms™',
-  description: 'Subscribe to ai moms. The smartest AI content for moms, delivered every Friday.',
+  title: 'Subscribe — ai.moms™',
+  description: 'Subscribe to The AIM from ai.moms™. The smartest AI content for moms, delivered every Friday.',
   alternates: { canonical: '/subscribe' },
   openGraph: {
-    title: 'ai moms™ — Retire from Chief Everything Officer.™',
+    title: 'ai.moms™ — Retire from Chief Everything Officer.™',
     description:
       'The #1 destination for mothers to learn AI, eliminate the invisible load, and build their own AI-powered family management team.',
     type: 'website',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ai moms™ — Retire from Chief Everything Officer.™',
+    title: 'ai.moms™ — Retire from Chief Everything Officer.™',
     description:
       'The #1 destination for mothers to learn AI, eliminate the invisible load, and build their own AI-powered family management team.',
     images: ['https://aimoms.ai/og-share.jpg'],

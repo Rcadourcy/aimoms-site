@@ -26,7 +26,7 @@ export default function StarterThankYouPage() {
             <div className="next-headline">Want the next 100 jobs, too?</div>
             <p className="date-sub">
               The Starter Kit gives you 5 prompts. The ai.moms&#8482; Prompt Library has 100, written with the RCTF Method&#8482;:
-              50 for home, 25 for work and 25 for your business. Copy, paste, fill in the white parts.
+              50 for home, 25 for work and 25 for your business. Pick one and fill in the white parts.
             </p>
             <p className="date-sub">
               <a href={STRIPE_LINKS.promptLibrary} style={{ color: 'var(--pink)', fontWeight: 700 }}>

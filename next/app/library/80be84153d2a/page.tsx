@@ -18,7 +18,7 @@ export default function PromptLibraryPage() {
           <h1>Pick what&rsquo;s on your plate <span className="serif-accent">today.</span></h1>
           <ol className="lib-steps">
             <li>Find the prompt that fits your day and tap <b>Copy</b>.</li>
-            <li>Paste it into Claude, Anthropic&rsquo;s AI assistant, or a similar assistant.</li>
+            <li>Add it to Claude, Anthropic&rsquo;s AI assistant, or a similar assistant.</li>
             <li>Replace the <span className="ph">[pink parts]</span> with your own details and send.</li>
           </ol>
           <p className="lib-note">

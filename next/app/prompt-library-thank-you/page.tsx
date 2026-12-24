@@ -47,7 +47,7 @@ export default async function PromptLibraryThankYouPage({
           <div className="confirm-kicker">You&apos;re in</div>
           <h1 className="confirm-title">Your 100 prompts are ready.</h1>
           <p className="confirm-sub">
-            Open your ai.moms<span className="tm">&#8482;</span> Prompt Library, pick the one that fits today, and paste it into Claude.
+            Open your ai.moms<span className="tm">&#8482;</span> Prompt Library, pick the one that fits today, and add it to Claude.
           </p>
 
           <div className="next-block">
