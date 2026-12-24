@@ -70,7 +70,7 @@ export default function GiftPlannerPage() {
             <li><b>Paste the Gift Planner instructions</b> (below) into the Project&rsquo;s <b>Instructions</b> box and save.</li>
             <li><b>Start a chat in the Project</b> and say <b>&ldquo;Let&rsquo;s start.&rdquo;</b> Make sure web search is on, so Claude can find real gifts.</li>
             <li><b>Answer its questions, one at a time:</b> your holidays, who you&rsquo;re gifting, their sizes and what they&rsquo;re into, your budget, and a photo of each kid&rsquo;s wish list plus every idea in your head. Claude reads it all, finds the gifts and builds your dashboard.</li>
-            <li><b>Optional:</b> connect <b>Gmail</b> and <b>Google Calendar</b> in Claude&rsquo;s <b>Settings &rarr; Connectors</b>. That&rsquo;s how Claude finds your order emails and adds your order-by dates. Everything else works without them.</li>
+            <li><b>Optional:</b> connect <b>Gmail</b> and <b>Google Calendar</b> in Claude under <b>Explore &rarr; Plugins &rarr; Connectors</b> (yours may say Plugins or Customize instead of Explore). That&rsquo;s how Claude finds your order emails and adds your order-by dates. Everything else works without them.</li>
           </ol>
           <p className="lib-note">No Projects on your plan? Paste the instructions as your first message in a new chat, then say &ldquo;Let&rsquo;s start.&rdquo; and keep using that same chat all season.</p>
           <p className="lib-note">Tip: talk instead of type. Tap the mic and just say it.</p>

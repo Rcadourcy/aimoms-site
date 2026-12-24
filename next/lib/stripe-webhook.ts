@@ -17,7 +17,7 @@ export const DELIVERY_PRODUCTS = {
   buildAime: {
     label: 'Build Aime',
     kitFormId: 10361525, // "Build Aime Delivery (site only)"
-    paymentLinks: [] as string[], // TODO: plink id of https://buy.stripe.com/6oU9AVguI7sp5EJbBwdZ60m
+    paymentLinks: ['plink_1USVpxQla4s4LgSSI2LtUBeq', 'plink_1Uq2REQla4s4LgSS7qlftoP6'] as string[], // her own copy, and the gift version (/give-aime)
     buyUrl: 'https://buy.stripe.com/6oU9AVguI7sp5EJbBwdZ60m',
     nameMatch: /build\s*aime/i,
     amount: 9700,

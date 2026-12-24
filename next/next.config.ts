@@ -29,6 +29,8 @@ const nextConfig: NextConfig = {
   // Old page addresses that now live elsewhere. The quiz is on the homepage.
   async redirects() {
     return [
+      // Dec 23: gift version of Build Aime. Checkout asks for the friend's email; the Stripe webhook sends her the gift
+      { source: '/give-aime', destination: 'https://buy.stripe.com/14AbJ35Q4eURc370WSdZ60v', permanent: false },
       { source: '/tmp-lived-intelligence', destination: '/themomproject-deck', permanent: false },
       { source: '/off-your-plate', destination: '/ai-coaching-for-moms', permanent: false },
       // Dec 10: the private session page's main address is /ai-coaching-for-moms (readable for people + search); every old address forwards there

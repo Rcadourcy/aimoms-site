@@ -72,7 +72,7 @@
     {
       "type": "ol",
       "items": [
-        "Click **Plugins** in the left sidebar.",
+        "Click **Plugins** in the left sidebar. If you see **Explore** instead, click that, then the **Plugins** tab.",
         "Search for Google Drive in the search bar at the top, or click **Add** at the top right.",
         "Choose Google Drive, click **Connect** and sign in with your Google account.",
         "Do the same for Canva and sign in with your Canva account.",
@@ -93,7 +93,7 @@
     {
       "type": "ol",
       "items": [
-        "Open the Claude app, tap the menu at the top left, then tap **Plugins**.",
+        "Open the Claude app, tap the menu at the top left, then tap **Plugins**. If you see **Explore** instead, tap that, then **Plugins**.",
         "Tap **Search plugins** at the top, or tap the **+** at the top right to add a custom connector. The **Connectors** tab shows only connectors.",
         "Find Canva or Google Drive and tap **Add**, then **Connect**.",
         "Tap **Continue** to open the sign-in page, then sign in."
