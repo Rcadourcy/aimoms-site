@@ -1,0 +1,77 @@
+import { NextRequest, NextResponse } from 'next/server';
+import {
+  addToKitForm,
+  DELIVERY_PRODUCTS,
+  maskEmail,
+  matchProduct,
+  verifyStripeSignature,
+  type CheckoutSession,
+} from '@/lib/stripe-webhook';
+
+export const dynamic = 'force-dynamic';
+
+/**
+ * Stripe calls this after every finished checkout (endpoint: https://aimoms.ai/api/stripe-webhook,
+ * event: checkout.session.completed). For Build Aime and the Prompt Library it adds the email she
+ * paid with to that product's Kit form, so Kit emails her the link even if she closed the
+ * thank-you page.
+ *
+ * Replies: 200 for anything handled or ignored; 400 for a bad signature; 500 when Kit fails, so
+ * Stripe retries later (a retry is harmless: Kit just says she's already on the form).
+ * This only reads what Stripe sends. It never changes a payment or a Payment Link.
+ */
+export async function POST(req: NextRequest) {
+  const secret = process.env.STRIPE_WEBHOOK_SECRET;
+  if (!secret) {
+    console.error('[stripe-webhook] STRIPE_WEBHOOK_SECRET missing');
+    return NextResponse.json({ error: 'not configured' }, { status: 500 });
+  }
+
+  const raw = await req.text();
+  if (!verifyStripeSignature(raw, req.headers.get('stripe-signature'), secret)) {
+    return NextResponse.json({ error: 'bad signature' }, { status: 400 });
+  }
+
+  let event: { id?: string; type?: string; data?: { object?: CheckoutSession } };
+  try {
+    event = JSON.parse(raw);
+  } catch {
+    return NextResponse.json({ error: 'bad json' }, { status: 400 });
+  }
+
+  if (event.type !== 'checkout.session.completed' || !event.data?.object) {
+    return NextResponse.json({ received: true, ignored: event.type });
+  }
+
+  const session = event.data.object;
+  const tag = `[stripe-webhook] ${event.id} ${session.id}`;
+  if (session.payment_status !== 'paid') {
+    console.log(`${tag} not paid yet (${session.payment_status}), skipped`);
+    return NextResponse.json({ received: true, ignored: 'unpaid' });
+  }
+
+  const email = (session.customer_details?.email || session.customer_email || '').trim();
+  if (!email) {
+    console.error(`${tag} paid but no email on the session`);
+    return NextResponse.json({ received: true, ignored: 'no email' });
+  }
+
+  const product = await matchProduct(session);
+  if (!product) {
+    console.log(`${tag} not a delivery product (payment_link=${session.payment_link ?? 'none'}, amount=${session.amount_total})`);
+    return NextResponse.json({ received: true, ignored: 'other product' });
+  }
+
+  const p = DELIVERY_PRODUCTS[product.key];
+  const firstName = (session.customer_details?.name || '').trim().split(/\s+/)[0] || '';
+  try {
+    const result = await addToKitForm(p.kitFormId, email, firstName);
+    console.log(
+      `${tag} ${p.label} (matched by ${product.by}, payment_link=${session.payment_link ?? 'none'}): ${maskEmail(email)} ${result} on Kit form ${p.kitFormId}`,
+    );
+    return NextResponse.json({ received: true, product: product.key, kit: result });
+  } catch (err) {
+    console.error(`${tag} ${p.label}: Kit failed for ${maskEmail(email)}`, String(err));
+    return NextResponse.json({ error: 'kit failed' }, { status: 500 });
+  }
+}

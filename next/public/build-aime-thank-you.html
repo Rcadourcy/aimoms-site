@@ -628,7 +628,17 @@ button.reel:focus-visible,.reel .snd:focus-visible{outline:2px solid #fff;outlin
 <script>
 document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{const t=b.previousElementSibling.textContent;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600)};try{navigator.clipboard.writeText(t).then(done,()=>{})}catch(e){}}));
 </script>
-<script>(function(){ if(typeof fbq!=='undefined'){ try{ fbq('track','Purchase',{content_name:'Build Aime', value:97, currency:'USD'}); }catch(e){} } })();</script>
+<script>
+// Meta Pixel Purchase: only for a real buyer arriving from Stripe (?session_id=cs_live_...), once per session id.
+// eventID = the session id, so Meta can de-duplicate it. GA4's purchase is sent by /ga.js with the same rules.
+(function(){
+  var sid=new URLSearchParams(location.search).get('session_id');
+  if(!sid||!/^cs_live_[A-Za-z0-9_]+$/.test(sid)||typeof fbq==='undefined') return;
+  var key='aim_px_purchase:'+sid;
+  try{ if(localStorage.getItem(key)) return; localStorage.setItem(key,String(Date.now())); }catch(e){}
+  try{ fbq('track','Purchase',{content_name:'Build Aime', value:97, currency:'USD', content_ids:['build-aime'], content_type:'product'},{eventID:sid}); }catch(e){}
+})();
+</script>
 <script>
 (function(){
   function loadMetaPixel(){
