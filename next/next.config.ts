@@ -81,6 +81,8 @@ const nextConfig: NextConfig = {
         { source: '/build-aime-thank-you', destination: '/build-aime-thank-you.html' },
         // Private, unlisted: the button in the Build Aime delivery email (Kit form 10361525) lands here.
         { source: '/aime-plugin/7c4e19a2b05d', destination: '/aime-plugin-7c4e19a2b05d.html' },
+        // Private, unlisted: the link in the gift email her friend gets.
+        { source: '/aime-gift/9d27c5e1a0b4', destination: '/aime-gift-9d27c5e1a0b4.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
         { source: '/experiences', destination: '/experiences-v2.html' },

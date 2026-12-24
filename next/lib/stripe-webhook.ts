@@ -73,7 +73,43 @@ export type CheckoutSession = {
   currency?: string | null;
   customer_details?: { email?: string | null; name?: string | null } | null;
   customer_email?: string | null;
+  custom_fields?: { key?: string; label?: { custom?: string | null } | null; text?: { value?: string | null } | null }[] | null;
 };
+
+/**
+ * Hidden Kit form "GIFT Aime Delivery (site only)". A Kit rule sends everyone added to it the
+ * "GIFT DELIVERY: email to her friend" email, which reads the "Gift from" field (key gift_from).
+ */
+export const GIFT_KIT_FORM_ID = 10377161;
+
+export type GiftDetails = { email: string; firstName: string; from: string };
+
+/** Names go into an email subject line, so keep them short and drop anything that isn't part of a name. */
+function cleanName(v: string): string {
+  return v.replace(/https?:\/\/\S+|www\.\S+/gi, '').replace(/[^\p{L}\p{M}\p{N} .,'’&+-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 40);
+}
+
+/**
+ * The gift checkout asks for the friend's email, the friend's first name and who it's from.
+ * Returns null for a normal purchase, or when the friend's email isn't usable (the buyer then gets
+ * the normal delivery email and can forward it, so nobody pays and gets nothing).
+ */
+export function giftDetails(session: CheckoutSession): GiftDetails | null {
+  const fields = (session.custom_fields ?? []).map((f) => ({
+    name: `${f.key ?? ''} ${f.label?.custom ?? ''}`.toLowerCase(),
+    value: (f.text?.value ?? '').trim(),
+  }));
+  const emailField = fields.find((f) => f.name.includes('email'));
+  if (!emailField || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>".]{2,}$/.test(emailField.value)) return null;
+  const rest = fields.filter((f) => f !== emailField);
+  const fromField = rest.find((f) => f.name.includes('from'));
+  const nameField = rest.find((f) => f !== fromField && f.name.includes('name'));
+  return {
+    email: emailField.value.toLowerCase(),
+    firstName: cleanName(nameField?.value ?? ''),
+    from: cleanName(fromField?.value ?? '') || cleanName(session.customer_details?.name ?? ''),
+  };
+}
 
 /** Product names on the session, read from Stripe. Empty when STRIPE_READ_KEY isn't set or Stripe fails. */
 async function lineItemNames(sessionId: string): Promise<string[]> {
@@ -114,7 +150,12 @@ export async function matchProduct(session: CheckoutSession): Promise<{ key: Pro
  * so this creates or updates her, then adds her to the form. Kit answers 200 instead of 201 when she
  * is already on the form, so a repeated Stripe event is harmless.
  */
-export async function addToKitForm(formId: number, email: string, firstName: string): Promise<'added' | 'already'> {
+export async function addToKitForm(
+  formId: number,
+  email: string,
+  firstName: string,
+  fields?: Record<string, string>,
+): Promise<'added' | 'already'> {
   const key = process.env.KIT_API_KEY;
   if (!key) throw new Error('KIT_API_KEY missing');
   const headers = { 'X-Kit-Api-Key': key, 'Content-Type': 'application/json', Accept: 'application/json' };
@@ -125,6 +166,19 @@ export async function addToKitForm(formId: number, email: string, firstName: str
     body: JSON.stringify(firstName ? { email_address: email, first_name: firstName } : { email_address: email }),
   });
   if (!sub.ok) throw new Error(`Kit create subscriber ${sub.status}: ${(await sub.text()).slice(0, 200)}`);
+
+  // Kit only promises to update the first name of someone it already knows, so set the fields directly.
+  // This has to finish before the form step, because joining the form is what sends the email.
+  if (fields) {
+    const id = ((await sub.json()) as { subscriber?: { id?: number } }).subscriber?.id;
+    if (!id) throw new Error('Kit create subscriber: no id in the reply');
+    const put = await fetch(`https://api.kit.com/v4/subscribers/${id}`, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify({ email_address: email, fields }),
+    });
+    if (!put.ok) throw new Error(`Kit update fields ${put.status}: ${(await put.text()).slice(0, 200)}`);
+  }
 
   const add = await fetch(`https://api.kit.com/v4/forms/${formId}/subscribers`, {
     method: 'POST',

@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import {
   addToKitForm,
   DELIVERY_PRODUCTS,
+  GIFT_KIT_FORM_ID,
+  giftDetails,
   maskEmail,
   matchProduct,
   verifyStripeSignature,
@@ -63,6 +65,20 @@ export async function POST(req: NextRequest) {
   }
 
   const p = DELIVERY_PRODUCTS[product.key];
+
+  // Bought as a gift: the friend gets the gift email instead of the buyer getting the plugin.
+  const gift = product.key === 'buildAime' ? giftDetails(session) : null;
+  if (gift) {
+    try {
+      const result = await addToKitForm(GIFT_KIT_FORM_ID, gift.email, gift.firstName, { gift_from: gift.from || 'A friend' });
+      console.log(`${tag} Aime gift from ${maskEmail(email)}: ${maskEmail(gift.email)} ${result} on Kit form ${GIFT_KIT_FORM_ID}`);
+      return NextResponse.json({ received: true, product: 'aimeGift', kit: result });
+    } catch (err) {
+      console.error(`${tag} Aime gift: Kit failed for ${maskEmail(gift.email)}`, String(err));
+      return NextResponse.json({ error: 'kit failed' }, { status: 500 });
+    }
+  }
+
   const firstName = (session.customer_details?.name || '').trim().split(/\s+/)[0] || '';
   try {
     const result = await addToKitForm(p.kitFormId, email, firstName);
