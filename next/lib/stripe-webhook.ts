@@ -82,6 +82,30 @@ export type CheckoutSession = {
  */
 export const GIFT_KIT_FORM_ID = 10377161;
 
+/**
+ * A private session bought as a gift (/give-session). Kept out of DELIVERY_PRODUCTS on purpose: a
+ * normal private session costs the same, so it must only ever match by Payment Link, never by amount.
+ */
+export const SESSION_GIFT_PAYMENT_LINK = 'plink_1Uq2nIQla4s4LgSSewAzT4gG';
+/** Hidden Kit form "GIFT Session Delivery (site only)"; a Kit rule sends "GIFT SESSION DELIVERY: email to her friend". */
+export const SESSION_GIFT_KIT_FORM_ID = 10377395;
+
+/** Tells Raquel a session gift was bought, because her friend books by email. Never throws: the gift itself matters more. */
+export async function notifySessionGift(sessionId: string, lines: string[]): Promise<void> {
+  const { RESEND_API_KEY: key, RESEND_FROM_EMAIL: from, RESEND_TO_EMAIL: to } = process.env;
+  if (!key || !from || !to) return;
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'Idempotency-Key': `session-gift-${sessionId}` },
+      body: JSON.stringify({ from, to, subject: 'Private session bought as a gift', text: lines.join('\n') }),
+    });
+    if (!res.ok) console.error(`[stripe-webhook] session gift notice: Resend ${res.status}`);
+  } catch (err) {
+    console.error('[stripe-webhook] session gift notice failed', String(err));
+  }
+}
+
 export type GiftDetails = { email: string; firstName: string; from: string };
 
 /** Names go into an email subject line, so keep them short and drop anything that isn't part of a name. */

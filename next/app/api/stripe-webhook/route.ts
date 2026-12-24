@@ -6,6 +6,9 @@ import {
   giftDetails,
   maskEmail,
   matchProduct,
+  notifySessionGift,
+  SESSION_GIFT_KIT_FORM_ID,
+  SESSION_GIFT_PAYMENT_LINK,
   verifyStripeSignature,
   type CheckoutSession,
 } from '@/lib/stripe-webhook';
@@ -56,6 +59,28 @@ export async function POST(req: NextRequest) {
   if (!email) {
     console.error(`${tag} paid but no email on the session`);
     return NextResponse.json({ received: true, ignored: 'no email' });
+  }
+
+  // A private session bought as a gift: her friend gets the gift email and replies to pick a time.
+  if (session.payment_link === SESSION_GIFT_PAYMENT_LINK) {
+    const g = giftDetails(session);
+    if (!g) {
+      console.error(`${tag} session gift: the friend's email isn't usable`);
+      await notifySessionGift(session.id, [`${email} bought a private session as a gift, but her friend's email doesn't work.`, 'Please write to her and ask for it.']);
+      return NextResponse.json({ received: true, ignored: 'bad friend email' });
+    }
+    try {
+      const result = await addToKitForm(SESSION_GIFT_KIT_FORM_ID, g.email, g.firstName, { gift_from: g.from || 'A friend' });
+      console.log(`${tag} session gift from ${maskEmail(email)}: ${maskEmail(g.email)} ${result} on Kit form ${SESSION_GIFT_KIT_FORM_ID}`);
+      await notifySessionGift(session.id, [
+        `${g.from || email} (${email}) gave a private session to ${g.firstName || 'a friend'} (${g.email}).`,
+        result === 'already' ? 'She has had a session gift before, so Kit did not email her again. Please write to her.' : 'She got the gift email and will reply to hello@aimoms.ai with times.',
+      ]);
+      return NextResponse.json({ received: true, product: 'sessionGift', kit: result });
+    } catch (err) {
+      console.error(`${tag} session gift: Kit failed for ${maskEmail(g.email)}`, String(err));
+      return NextResponse.json({ error: 'kit failed' }, { status: 500 });
+    }
   }
 
   const product = await matchProduct(session);

@@ -89,6 +89,16 @@ export default function ShopPage() {
                 <span className="product-price">$97</span>
                 <Link href="/build-aime" className="btn btn-pink">Build Aime</Link>
               </div>
+              {/* /give-aime forwards to the gift checkout, which asks for the friend's email (next.config.ts). */}
+              <TrackedLink
+                href="/give-aime"
+                target="_self"
+                className="gift-link"
+                event="InitiateCheckout"
+                params={{ content_name: 'shop-aime-gift', value: 97, currency: 'USD' }}
+              >
+                Give it as a gift &rarr;
+              </TrackedLink>
             </div>
 
             <div className="product-card">
@@ -117,6 +127,16 @@ export default function ShopPage() {
                 <span className="product-price">$500</span>
                 <a href="/ai-coaching-for-moms" className="btn btn-pink">Pick Your Time</a>
               </div>
+              {/* /give-session forwards to the gift checkout; her friend picks a time by replying to the gift email. */}
+              <TrackedLink
+                href="/give-session"
+                target="_self"
+                className="gift-link"
+                event="InitiateCheckout"
+                params={{ content_name: 'shop-session-gift', value: 500, currency: 'USD' }}
+              >
+                Give it as a gift &rarr;
+              </TrackedLink>
             </div>
 
             <div className="product-card">
