@@ -99,19 +99,6 @@ export default function CareersPage() {
           </div>
           <div className="position-arrow">&rarr;</div>
         </Link>
-
-        <Link href="/ai-product-ops-intern" className="position-row">
-          <div className="position-left">
-            <div className="position-type">Internship &middot; For Academic Credit</div>
-            <div className="position-title">AI Product &amp; Operations Intern</div>
-            <div className="position-pills">
-              <span className="pill">Unpaid &middot; For Course Credit</span>
-              <span className="pill">NY-Based or Remote</span>
-              <span className="pill">Part-Time Volunteer Hours</span>
-            </div>
-          </div>
-          <div className="position-arrow">&rarr;</div>
-        </Link>
       </section>
     </div>
   );
