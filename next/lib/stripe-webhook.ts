@@ -32,11 +32,11 @@ export const DELIVERY_PRODUCTS = {
   },
   // Dec 25: costs the same as the Prompt Library, so it has no amount match. The Payment Link id decides.
   planner2027: {
-    label: '2027 Planner',
+    label: '2027 Planning Dashboard',
     kitFormId: 10384162, // "2027 Planner Buyers (site only)"; its confirmation email holds the link to her planner page
     paymentLinks: ['plink_1UqkzfQla4s4LgSSuD1vitKH'] as string[],
     buyUrl: 'https://buy.stripe.com/7sY5kFguIbIF6INfRMdZ60x',
-    nameMatch: /2027\s*planner/i,
+    nameMatch: /2027\s*plann(er|ing)/i,
     amount: null,
   },
 } as const;
