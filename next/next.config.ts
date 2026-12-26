@@ -89,6 +89,8 @@ const nextConfig: NextConfig = {
         { source: '/aime-gift/9d27c5e1a0b4', destination: '/aime-gift-9d27c5e1a0b4.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
+        // Private, unlisted (community copy of the 2027 Planner, Kit emails only). Not in sitemap or any nav/footer.
+        { source: '/community-planner-c96c7dae97', destination: '/community-planner-c96c7dae97.html' },
         { source: '/experiences', destination: '/experiences-v2.html' },
         { source: '/your-town', destination: '/your-town.html' },
         { source: '/claude-duet', destination: '/claude-duet.html' },
