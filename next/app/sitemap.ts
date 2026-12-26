@@ -35,7 +35,6 @@ const ROUTES = [
   'social-intern',
   'marketing-intern',
   'brand-partnerships-intern',
-  'ai-product-ops-intern',
   'editorial-intern',
   'privacy',
   'terms',

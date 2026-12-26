@@ -48,6 +48,8 @@ const nextConfig: NextConfig = {
       { source: '/curriculum', destination: '/foundations#curriculum', permanent: false },
       { source: '/ues-jan20-fgs5eu', destination: '/aimomsues', permanent: true },
       { source: '/ues-jan20-fgs5eu.html', destination: '/aimomsues', permanent: true },
+      // Dec 26: this role is closed; shared links go to the open roles.
+      { source: '/ai-product-ops-intern', destination: '/careers', permanent: false },
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
