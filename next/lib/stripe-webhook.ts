@@ -25,10 +25,19 @@ export const DELIVERY_PRODUCTS = {
   promptLibrary: {
     label: 'Prompt Library',
     kitFormId: 10155811, // the hidden form behind "Email Me My Link" on /prompt-library-thank-you
-    paymentLinks: [] as string[], // TODO: plink id of STRIPE_LINKS.promptLibrary
+    paymentLinks: ['plink_1UYzNLQla4s4LgSS7ndlJZ7h'] as string[],
     buyUrl: STRIPE_LINKS.promptLibrary,
     nameMatch: /prompt\s*library/i,
     amount: 2700,
+  },
+  // Dec 25: costs the same as the Prompt Library, so it has no amount match. The Payment Link id decides.
+  planner2027: {
+    label: '2027 Planner',
+    kitFormId: 10384162, // "2027 Planner Buyers (site only)"; its confirmation email holds the link to her planner page
+    paymentLinks: ['plink_1UqkzfQla4s4LgSSuD1vitKH'] as string[],
+    buyUrl: 'https://buy.stripe.com/7sY5kFguIbIF6INfRMdZ60x',
+    nameMatch: /2027\s*planner/i,
+    amount: null,
   },
 } as const;
 
@@ -163,7 +172,7 @@ export async function matchProduct(session: CheckoutSession): Promise<{ key: Pro
     return null; // Stripe told us what was bought and it isn't one of ours. Don't guess from the amount.
   }
   if ((session.currency ?? 'usd').toLowerCase() === 'usd') {
-    for (const [key, p] of entries) if (session.amount_total === p.amount) return { key, by: 'amount' };
+    for (const [key, p] of entries) if (p.amount !== null && session.amount_total === p.amount) return { key, by: 'amount' };
   }
   return null;
 }

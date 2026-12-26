@@ -17,7 +17,7 @@ export const dynamic = 'force-dynamic';
 
 /**
  * Stripe calls this after every finished checkout (endpoint: https://aimoms.ai/api/stripe-webhook,
- * event: checkout.session.completed). For Build Aime and the Prompt Library it adds the email she
+ * event: checkout.session.completed). For Build Aime, the Prompt Library and the 2027 Planner it adds the email she
  * paid with to that product's Kit form, so Kit emails her the link even if she closed the
  * thank-you page.
  *

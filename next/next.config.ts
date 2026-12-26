@@ -91,6 +91,9 @@ const nextConfig: NextConfig = {
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
         // Private, unlisted (community copy of the 2027 Planner, Kit emails only). Not in sitemap or any nav/footer.
         { source: '/community-planner-c96c7dae97', destination: '/community-planner-c96c7dae97.html' },
+        // Dec 25: the $27 version sold on Instagram, and the private page buyers land on after Stripe (also in their Kit email).
+        { source: '/2027-planner', destination: '/2027-planner.html' },
+        { source: '/my-2027-planner/09f08cd7efd6', destination: '/my-2027-planner-09f08cd7efd6.html' },
         { source: '/experiences', destination: '/experiences-v2.html' },
         { source: '/your-town', destination: '/your-town.html' },
         { source: '/claude-duet', destination: '/claude-duet.html' },
