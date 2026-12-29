@@ -1,5 +1,5 @@
 {
-  "slug": "claude-connectors-google-drive-canva",
+  "slug": "how-to-use-connectors-claude",
   "status": "published",
   "pillar": "Education",
   "cluster": "Getting Your Apps to Talk",
@@ -196,7 +196,7 @@
       "Claude connectors"
     ],
     "schema": "Article + HowTo + FAQPage",
-    "slugPath": "/editorial/claude-connectors-google-drive-canva",
+    "slugPath": "/editorial/how-to-use-connectors-claude",
     "supportingTerms": [
       "connect Claude to Google Drive",
       "Claude Canva connector",

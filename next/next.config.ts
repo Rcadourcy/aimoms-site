@@ -53,6 +53,9 @@ const nextConfig: NextConfig = {
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
+      // Dec 29: the Claude connectors article moved to a shorter address.
+      { source: '/theaim/claude-connectors-google-drive-canva', destination: '/theaim/how-to-use-connectors-claude', permanent: true },
+      { source: '/editorial/claude-connectors-google-drive-canva', destination: '/theaim/how-to-use-connectors-claude', permanent: true },
       // Dec 29: the holiday articles are archived (Thanksgiving since Dec 18). Their links go to On Mom's Mind, the seasonal section.
       { source: '/theaim/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
       { source: '/editorial/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
