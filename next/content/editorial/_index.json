@@ -1,5 +1,5 @@
 {
-  "lead": "christmas-planning-with-ai-for-moms",
+  "lead": "winter-break-planning-with-ai-for-moms",
   "side": [
     "ai-family-command-center",
     "ai-for-moms-start-here"
@@ -16,7 +16,7 @@
       "mom-guilt-what-research-says"
     ],
     "Seasonal": [
-      "christmas-planning-with-ai-for-moms",
+      "winter-break-planning-with-ai-for-moms",
       "mlk-day-weekend-plans-with-ai",
       "spring-break-planning-with-ai-for-moms"
     ]
@@ -72,13 +72,16 @@
     "ai-travel-prompts-for-moms"
   ],
   "launchHome": {
-    "lead": "christmas-planning-with-ai-for-moms",
+    "lead": "winter-break-planning-with-ai-for-moms",
     "side": [
-      "ai-prompts-for-moms-holiday-gifts",
+      "whats-free-in-ai-for-moms",
       "which-ai-should-moms-use"
     ]
   },
   "archived": [
-    "thanksgiving-planning-with-ai-for-moms"
+    "thanksgiving-planning-with-ai-for-moms",
+    "christmas-planning-with-ai-for-moms",
+    "ai-prompts-for-moms-holiday-gifts",
+    "ai-teacher-gifts-prompt-for-moms"
   ]
 }

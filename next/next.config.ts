@@ -53,9 +53,15 @@ const nextConfig: NextConfig = {
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
-      // Dec 18: Thanksgiving planning is archived; its search traffic goes to the Christmas planning article.
-      { source: '/theaim/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/christmas-planning-with-ai-for-moms', permanent: true },
-      { source: '/editorial/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/christmas-planning-with-ai-for-moms', permanent: true },
+      // Dec 29: the holiday articles are archived (Thanksgiving since Dec 18). Their links go to On Mom's Mind, the seasonal section.
+      { source: '/theaim/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/editorial/thanksgiving-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/theaim/christmas-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/editorial/christmas-planning-with-ai-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/theaim/ai-prompts-for-moms-holiday-gifts', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/editorial/ai-prompts-for-moms-holiday-gifts', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/theaim/ai-teacher-gifts-prompt-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
+      { source: '/editorial/ai-teacher-gifts-prompt-for-moms', destination: '/theaim/whats-on-moms-mind', permanent: true },
       // Dec 13: "Course login" (bottom of the menu) opens the current Foundations course. Switch to 2.0 at the January launch.
       { source: '/course-login', destination: 'https://aimomsfoundationscourse.netlify.app', permanent: false },
       { source: '/article', destination: '/theaim', permanent: true },
