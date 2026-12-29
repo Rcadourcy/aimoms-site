@@ -273,3 +273,8 @@ NEXT STEP:
 - Merge this branch to main so the dates and archive go live; after deploy, spot-check
   /theaim/christmas-planning-with-ai-for-moms forwards to On Mom's Mind.
 - Decide when to archive winter-break-planning-with-ai-for-moms (after school restarts in Jan).
+- Later Dec 29 (all merged + live, PRs #2, #3): connectors article moved to
+  /theaim/how-to-use-connectors-claude (old /theaim + /editorial addresses 301 there; photo files keep
+  the old name). AIM home carousel is now set by the "carousel" list in _index.json (AI news allowed):
+  Winter Break, Claude on Apple Watch, What's Free. Apple Watch is also in the "This week in AI" box.
+  Homebase's connectors brief still shows the old slugPath.
