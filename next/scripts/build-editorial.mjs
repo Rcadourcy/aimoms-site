@@ -472,8 +472,10 @@ function indexPage(list, cfg) {
   const lead = by(cfg.lead) || list[0];
   const news = list.find((a) => a.pillar === 'AI News');
   const side = (cfg.side || []).map(by).filter(Boolean).filter((a) => a !== lead).slice(0, 2);
-  // Lead carousel: the lead plus the launch picks (then other photo stories), up to 3, never the AI news.
-  const slides = [lead, ...((cfg0.launchHome || {}).side || []).map(by), ...side, ...list.filter((a) => a.hero?.src)].filter((a, i, arr) => a && a !== news && a.pillar !== 'AI News' && arr.indexOf(a) === i).slice(0, 3);
+  // Lead carousel: any "carousel" picks from _index.json first (these may be AI news), then the lead and the
+  // launch picks (then other photo stories), up to 3. Other AI news stays out.
+  const pinned = (cfg.carousel || []).map(by).filter((a) => a && a.hero?.src);
+  const slides = [...pinned, lead, ...((cfg0.launchHome || {}).side || []).map(by), ...side, ...list.filter((a) => a.hero?.src)].filter((a, i, arr) => a && (pinned.includes(a) || (a !== news && a.pillar !== 'AI News')) && arr.indexOf(a) === i).slice(0, 3);
   const shown = new Set([lead, ...side, ...slides].filter(Boolean).map((a) => a.slug));
   const pick = (key, n, prefer = []) => {
     const pool = list.filter((a) => a.pillar === key && !shown.has(a.slug)).sort((x, y) => !!y.hero?.src - !!x.hero?.src);
