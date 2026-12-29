@@ -253,3 +253,23 @@ NEXT STEP:
   with the workshop page and nobody noticed until Raquel spotted it on mobile). Also still pending: fix WorkshopRegisterForm InitiateCheckout
   content_name leftover ("Foundations - Form Complete"); run cutover STEP 5b; Raquel to
   set a real ADMIN_PASSWORD in Vercel (currently TEMP 1234).
+
+## 2026-12-29 · The AIM: Batch 5 dates + Christmas archive (branch claude/compassionate-noether-p0nzfz)
+- Publish date set to 2026-12-29 on the five approved Batch 5 articles: ai-privacy-for-moms,
+  whats-free-in-ai-for-moms, claude-connectors-google-drive-canva, claude-apple-watch-ai-news-moms,
+  learn-ai-with-other-moms (the `date` field in next/content/editorial/*.json drives the byline,
+  schema and published_time).
+- Archived christmas-planning-with-ai-for-moms, ai-prompts-for-moms-holiday-gifts,
+  ai-teacher-gifts-prompt-for-moms (archived + archivedTo in the JSON, listed in _index.json
+  "archived", html removed). /theaim + /editorial links 301 to /theaim/whats-on-moms-mind
+  (next.config.ts). Thanksgiving now forwards there too (was Christmas).
+- AIM home lead + featured Seasonal now winter-break-planning-with-ai-for-moms; its Christmas
+  link sentence removed. ai-travel-prompts-for-moms and winter break kept live.
+- Editing earlier (Dec 18-21) happened in Homebase (artifact V5BS6TK9zQ875EJyrvEs4Q,
+  edArticles + reviews/<slug> notes); photo credits still on hold for the Batch 5 articles.
+- Known, not new: which-ai-should-moms-use links claude-projects-for-moms (not live; build
+  renders it as plain text).
+NEXT STEP:
+- Merge this branch to main so the dates and archive go live; after deploy, spot-check
+  /theaim/christmas-planning-with-ai-for-moms forwards to On Mom's Mind.
+- Decide when to archive winter-break-planning-with-ai-for-moms (after school restarts in Jan).
