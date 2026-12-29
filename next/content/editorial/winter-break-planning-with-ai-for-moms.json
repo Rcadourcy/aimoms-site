@@ -179,7 +179,7 @@
     },
     {
       "type": "p",
-      "text": "Traveling over break? Our [family trip planning guide](/editorial/ai-travel-prompts-for-moms) covers the itinerary and packing lists. For Christmas week inside the break, see [our Christmas countdown plan](/editorial/christmas-planning-with-ai-for-moms)."
+      "text": "Traveling over break? Our [family trip planning guide](/editorial/ai-travel-prompts-for-moms) covers the itinerary and packing lists."
     }
   ],
   "faqTitle": "Winter Break Planning: Frequently Asked Questions",
@@ -238,7 +238,6 @@
     "slugPath": "/editorial/winter-break-planning-with-ai-for-moms",
     "internalLinks": [
       "aimoms.ai/theaim/ai-travel-prompts-for-moms (end of the each-mom section)",
-      "aimoms.ai/theaim/christmas-planning-with-ai-for-moms (end of the each-mom section)",
       "aimoms.ai/build-aime (closing)"
     ],
     "externalLinks": [
