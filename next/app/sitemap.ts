@@ -13,6 +13,7 @@ const ROUTES = [
   'build-aime',
   'ai-coaching-for-moms',
   'skill-guide',
+  'reading-list',
   'your-town',
   'membership',
   'shop',

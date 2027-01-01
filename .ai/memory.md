@@ -273,3 +273,8 @@ NEXT STEP:
 - Merge this branch to main so the dates and archive go live; after deploy, spot-check
   /theaim/christmas-planning-with-ai-for-moms forwards to On Mom's Mind.
 - Decide when to archive winter-break-planning-with-ai-for-moms (after school restarts in Jan).
+
+## 2027-01-01: /reading-list page
+- Built next/public/reading-list.html (17 books, summaries, Amazon links, CTA to ai.moms™), share image reading-list-share.jpg, rewrite in next.config.ts, sitemap entry. Header, footer, newsletter form and cookie/Pixel script copied from The AIM home page.
+- Amazon links are plain (no Associates tag). If Raquel gets a tag: add ?tag=... to all 17 links, rel="sponsored", and the "As an Amazon Associate..." line.
+- Next step: Raquel approves the page, merge branch reading-list to main (Vercel deploys), check https://aimoms.ai/reading-list.

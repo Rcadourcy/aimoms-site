@@ -99,6 +99,8 @@ const nextConfig: NextConfig = {
         // Private, unlisted: the link in the gift email her friend gets.
         { source: '/aime-gift/9d27c5e1a0b4', destination: '/aime-gift-9d27c5e1a0b4.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
+        // Jan 1: 2027 reading list with Amazon links, shared in Instagram comments.
+        { source: '/reading-list', destination: '/reading-list.html' },
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
         // Private, unlisted (community copy of the 2027 Planner, Kit emails only). Not in sitemap or any nav/footer.
         { source: '/community-planner-c96c7dae97', destination: '/community-planner-c96c7dae97.html' },
