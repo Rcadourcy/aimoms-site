@@ -51,7 +51,7 @@ const nextConfig: NextConfig = {
       // Dec 26: this role is closed; shared links go to the open roles.
       { source: '/ai-product-ops-intern', destination: '/careers', permanent: false },
       // Jan 1: short address for the 2027 book list, easy to type from an Instagram comment.
-      { source: '/reading-list', destination: '/books-to-read-in-2027', permanent: false },
+      { source: '/reading-list', destination: '/books-to-read-in-2027?utm_source=instagram&utm_medium=comment&utm_campaign=books2027', permanent: false },
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
