@@ -274,8 +274,8 @@ NEXT STEP:
   /theaim/christmas-planning-with-ai-for-moms forwards to On Mom's Mind.
 - Decide when to archive winter-break-planning-with-ai-for-moms (after school restarts in Jan).
 
-## 2027-01-01: /reading-list page
-- Built next/public/reading-list.html (17 books, summaries, Amazon links, CTA to ai.moms™), share image reading-list-share.jpg, rewrite in next.config.ts, sitemap entry. Header, footer, newsletter form and cookie/Pixel script copied from The AIM home page.
-- Amazon links are plain (no Associates tag). If Raquel gets a tag: add ?tag=... to all 17 links, rel="sponsored", and the "As an Amazon Associate..." line.
-- Next step: Raquel approves the page, merge branch reading-list to main (Vercel deploys), check https://aimoms.ai/reading-list.
-- Covers load from covers.openlibrary.org by cover ID (their guidelines allow this on public pages, credit line on the page); The Meaning of Your Life and The Creative Act load from images.penguinrandomhouse.com.
+## 2027-01-01: /books-to-read-in-2027 page (Raquel approved, live)
+- next/public/books-to-read-in-2027.html: 17 books, summaries, covers, Amazon + Barnes & Noble links, CTA to ai.moms™. Share image reading-list-share.jpg. Rewrite + short address /reading-list (redirect) in next.config.ts; in sitemap.ts and llms.txt. Header, footer, newsletter form and cookie/Pixel script copied from The AIM home page.
+- Covers load from covers.openlibrary.org by cover ID (allowed on public pages, credit line on the page) and images.penguinrandomhouse.com.
+- Store links are plain (no affiliate tags). If Raquel gets an Amazon Associates tag: add ?tag=... to all Amazon links (cover + button), rel="sponsored", and the "As an Amazon Associate..." line.
+- Next step: add new books as Raquel sends them; add the Amazon tag if she joins Associates.

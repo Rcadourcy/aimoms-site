@@ -50,6 +50,8 @@ const nextConfig: NextConfig = {
       { source: '/ues-jan20-fgs5eu.html', destination: '/aimomsues', permanent: true },
       // Dec 26: this role is closed; shared links go to the open roles.
       { source: '/ai-product-ops-intern', destination: '/careers', permanent: false },
+      // Jan 1: short address for the 2027 book list, easy to type from an Instagram comment.
+      { source: '/reading-list', destination: '/books-to-read-in-2027', permanent: false },
       { source: '/quiz', destination: '/#quiz', permanent: true },
       { source: '/quiz.html', destination: '/#quiz', permanent: true },
       ...editorialRedirects(),
@@ -99,8 +101,8 @@ const nextConfig: NextConfig = {
         // Private, unlisted: the link in the gift email her friend gets.
         { source: '/aime-gift/9d27c5e1a0b4', destination: '/aime-gift-9d27c5e1a0b4.html' },
         { source: '/skill-guide', destination: '/skill-guide.html' },
-        // Jan 1: 2027 reading list with Amazon links, shared in Instagram comments.
-        { source: '/reading-list', destination: '/reading-list.html' },
+        // Jan 1: 2027 reading list with Amazon and Barnes & Noble links.
+        { source: '/books-to-read-in-2027', destination: '/books-to-read-in-2027.html' },
         { source: '/assistant-builder', destination: '/assistant-builder.html' },
         // Private, unlisted (community copy of the 2027 Planner, Kit emails only). Not in sitemap or any nav/footer.
         { source: '/community-planner-c96c7dae97', destination: '/community-planner-c96c7dae97.html' },

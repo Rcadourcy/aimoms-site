@@ -21,6 +21,7 @@ Founder: Raquel Cadourcy, Approved Claude SMB Trainer. Aime is the personal assi
 
 - [Skill Guide](https://aimoms.ai/skill-guide): All 25 skills in the ai.moms™ plugin for Claude, what each one does and when to use it.
 - [Editorial](https://aimoms.ai/editorial): Articles for moms learning AI.
+- [Books to Read in 2027](https://aimoms.ai/books-to-read-in-2027): Quick summaries of 17 books, with links to buy each one.
 
 ## Contact
 
